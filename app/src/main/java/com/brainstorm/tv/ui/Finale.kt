@@ -118,6 +118,7 @@ private fun Winner(model: AppModel) {
         Page(MenuLook) {
             Title(if (winners.size == 1) "${winners[0]} wins Brainstorm!" else "It's a draw!", 46.sp, Gold, Modifier.testTag("winner"))
             if (winners.size > 1) Txt(winners.joinToString(" and ") + " share the crown", 20.sp, White)
+            if (winners.size == 1 && g.tiebreakWinner != null) Txt("Won in sudden death", 18.sp, White)
             Spacer(Modifier.height(10.dp))
             // Second on the left, champion in the middle, third on the right.
             val podium = listOf(1, 0, 2).mapNotNull { table.getOrNull(it) }

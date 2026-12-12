@@ -320,19 +320,18 @@ class RemoteTest {
         picture("menu-home-continue")
         assertOn("Continue game")
 
-        // Read back from the files, as after the TV has been switched off.
+        // Read back from the files, as after the TV has been switched off. The app saves through its
+        // application context, so look there.
         Thread.sleep(500)
-        val file = java.io.File(rule.activity.filesDir, "game.json")
-        val logs = org.robolectric.shadows.ShadowLog.getLogsForTag("Brainstorm").map { "${it.msg} ${it.throwable}" }
-        val writers = Thread.getAllStackTraces().filterKeys { it.name == "store" }
-            .map { (t, stack) -> "${t.state} ${stack.take(8).joinToString(" < ")}" }
+        val app = rule.activity.application
+        val file = java.io.File(app.filesDir, "game.json")
         assertTrue(
-            "No save file in ${file.parent} (${rule.activity.filesDir.list()?.toList()}); logs $logs; writers $writers",
+            "No save file: app ${app.filesDir} ${app.filesDir.list()?.toList()}, " +
+                "screen ${rule.activity.filesDir}, runner ${RuntimeEnvironment.getApplication().filesDir}",
             file.exists(),
         )
-        assertNotNull("Save not understood: ${file.readText().take(900)}", com.brainstorm.engine.Persist.readGame(file.readText()))
-        val again = AppModel(RuntimeEnvironment.getApplication())
-        assertNotNull(again.savedGame)
+        val again = AppModel(app)
+        assertNotNull("Save not understood: ${file.readText().take(900)}", again.savedGame)
         assertEquals(question, again.savedGame!!.questionId)
         assertEquals(held, again.savedGame!!.timeLeftMs)
 
