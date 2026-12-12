@@ -334,7 +334,12 @@ class RemoteTest {
             file.exists(),
         )
         val again = AppModel(app)
-        assertNotNull("Save not understood: ${file.readText().take(900)}", again.savedGame)
+        val text = file.readText()
+        assertNotNull(
+            "Not restored. parsed=${com.brainstorm.engine.Persist.readGame(text) != null} " +
+                "store=$dir again=${field(field(again, "store"), "dir")} app=${app.filesDir} JSON $text",
+            again.savedGame,
+        )
         assertEquals(question, again.savedGame!!.questionId)
         assertEquals(held, again.savedGame!!.timeLeftMs)
 
