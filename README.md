@@ -59,6 +59,15 @@ The questions, pictures and music were made with Claude (AI). The questions have
 - `app/` the TV app (Kotlin and Jetpack Compose)
 - `tools/` scripts that draw the artwork, make the sounds and check the questions
 
+## Tested so far
+
+Every build runs:
+
+- **Rules** (14 tests): scoring, difficulty by age, equal question counts, ties and sudden death, saving and restoring, and checks on the real question packs.
+- **Remote control** (9 tests) on a simulated 960×540 TV: whole games with 2, 3, 4 and 8 players (ages 4 to 99), all three lengths, with and without timers and with larger text; adding players, settings and player pages; pause, save and continue; time running out.
+
+**Not tested:** anything on a real TV. The presenter's voice, how the sound and music actually come across, speed on the Thomson box and the minified release APK still need trying on the television.
+
 ## Not built yet
 
 Quickfire, Last Brain Standing and Total Chaos modes, the mystery wheel, a statistics screen, achievements, rivalries and a Hall of Fame.
