@@ -23,7 +23,6 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
-import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
@@ -320,26 +319,14 @@ class RemoteTest {
         picture("menu-home-continue")
         assertOn("Continue game")
 
-        // Read back from the files, as after the TV has been switched off. Saving happens on its own
-        // thread, so first wait for that thread to finish what it was given.
-        fun field(owner: Any, name: String): Any =
-            owner.javaClass.getDeclaredField(name).apply { isAccessible = true }.get(owner)!!
-        val store = field(model, "store")
-        (field(store, "writer") as java.util.concurrent.ExecutorService).submit {}.get(10, java.util.concurrent.TimeUnit.SECONDS)
-        val dir = field(store, "dir") as java.io.File
-        val app = rule.activity.application
-        val file = java.io.File(dir, "game.json")
-        assertTrue(
-            "No save file. Store folder $dir holds ${dir.list()?.toList()}; app folder ${app.filesDir}",
-            file.exists(),
-        )
-        val again = AppModel(app)
-        val text = file.readText()
-        assertNotNull(
-            "Not restored. parsed=${com.brainstorm.engine.Persist.readGame(text) != null} " +
-                "store=$dir again=${field(field(again, "store"), "dir")} app=${app.filesDir} JSON $text",
-            again.savedGame,
-        )
+        // Read back from the files, as after the TV has been switched off. The model's own application is
+        // used because Android keeps the first one it was given for the life of the test runner.
+        // Saving happens on its own thread, so wait for it to finish.
+        val store = AppModel::class.java.getDeclaredField("store").apply { isAccessible = true }.get(model)!!
+        val writer = store.javaClass.getDeclaredField("writer").apply { isAccessible = true }.get(store)
+        (writer as java.util.concurrent.ExecutorService).submit {}.get(10, java.util.concurrent.TimeUnit.SECONDS)
+        val again = AppModel(model.getApplication<android.app.Application>())
+        assertNotNull("The saved game was not restored", again.savedGame)
         assertEquals(question, again.savedGame!!.questionId)
         assertEquals(held, again.savedGame!!.timeLeftMs)
 
