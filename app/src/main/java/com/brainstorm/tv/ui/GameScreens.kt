@@ -142,8 +142,8 @@ fun CategoryScreen(model: AppModel) {
         Title("${g.current.name}, pick a category", 38.sp)
         Spacer(Modifier.height(18.dp))
         val columns = if (categories.size <= 8) 4 else 6
-        val wide = if (columns == 4) 190.dp else 134.dp
-        val high = if (categories.size <= 12) 96.dp else if (categories.size <= 18) 84.dp else 74.dp
+        val wide = if (columns == 4) 190.dp else 138.dp
+        val high = if (categories.size <= 12) 100.dp else if (categories.size <= 18) 92.dp else 84.dp
         categories.chunked(columns).forEachIndexed { rowIndex, row ->
             Row(Modifier.padding(vertical = 5.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 row.forEachIndexed { index, category ->
@@ -153,8 +153,8 @@ fun CategoryScreen(model: AppModel) {
                         focus = if (rowIndex == 0 && index == 0) first else null,
                     ) { focused ->
                         Column(Modifier.padding(4.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                            Txt(category.emoji, 22.sp)
-                            Txt(category.title, 13.sp, if (focused) Ink else White, weight = FontWeightBold, align = TextAlign.Center, lines = 2)
+                            Txt(category.emoji, 20.sp)
+                            Txt(category.title, 12.sp, if (focused) Ink else White, weight = FontWeightBold, align = TextAlign.Center, lines = 2, lineHeight = 15.sp)
                         }
                     }
                 }

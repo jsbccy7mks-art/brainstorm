@@ -107,6 +107,7 @@
 3|Who created the detective Sherlock Holmes?|Arthur Conan Doyle|Agatha Christie;Charles Dickens;Ian Fleming|Holmes lives at 221B Baker Street.
 3|Who wrote A Christmas Carol?|Charles Dickens|Thomas Hardy;Jane Austen;Mark Twain|It was first published in 1843.
 @ tech 2
+1|Which company makes the iPhone?|Apple|Samsung;Google;Nokia|The first went on sale in 2007.
 1|What does "Wi-Fi" let devices do?|Connect without cables|Print in colour;Charge by sunlight;Run without power|It uses radio waves.
 1|Which part is often called the brain of a computer?|Processor|Screen;Keyboard;Speaker|It is also called the CPU.
 2|What does "www" stand for in a web address?|World Wide Web|Wide Web Window;World Web Wire;Web World Works|Tim Berners-Lee invented it.

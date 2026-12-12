@@ -58,7 +58,6 @@
 3|What is the main ingredient in a traditional Scottish cullen skink?|Smoked haddock|Lamb;Venison;Mussels|It is a thick soup from the north-east coast.
 @ tech 5
 1|What does the "S" in HTTPS stand for?|Secure|Server;System;Standard|The connection is encrypted.
-1|Which company makes the iPhone?|Apple|Samsung;Google;Nokia|The first went on sale in 2007.
 2|Which unit is larger than a gigabyte?|Terabyte|Megabyte;Kilobyte;Nibble|A petabyte is larger still.
 2|In which decade did the compact disc first go on sale?|1980s|1960s;1970s;1990s|Players launched in 1982.
 3|What does GPS stand for?|Global Positioning System|General Pathfinding Service;Ground Plotting Satellite;Global Pointing Sensor|It uses signals from satellites.

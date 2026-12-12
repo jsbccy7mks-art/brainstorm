@@ -86,7 +86,10 @@ fun SeatsScreen(model: AppModel, seats: Screen.Seats) {
             for (id in seats.chosen) model.profile(id)?.let { Avatar(it.avatar, it.colour, 40.dp) }
         }
         Spacer(Modifier.height(10.dp))
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Column(
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
             val cards: List<String?> = free.map { it.id } + null
             cards.chunked(5).forEachIndexed { rowIndex, row ->
                 Row(Modifier.padding(horizontal = 8.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {

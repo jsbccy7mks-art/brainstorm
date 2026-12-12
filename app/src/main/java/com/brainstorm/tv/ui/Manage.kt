@@ -34,7 +34,10 @@ fun PlayersScreen(model: AppModel) {
         Spacer(Modifier.height(6.dp))
         Txt("Choose a player to see their scores or change them.", 16.sp, Soft)
         Spacer(Modifier.height(18.dp))
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Column(
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
             val cards: List<String?> = model.profiles.map { it.id } + null
             cards.chunked(5).forEachIndexed { rowIndex, row ->
                 Row(Modifier.padding(horizontal = 8.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {

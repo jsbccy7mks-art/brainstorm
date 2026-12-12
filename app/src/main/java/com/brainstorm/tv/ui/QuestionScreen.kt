@@ -116,7 +116,7 @@ fun QuestionScreen(model: AppModel) {
 private fun Header(model: AppModel, look: Look, shown: Boolean) {
     val g = model.game ?: return
     val player = g.current
-    Row(Modifier.fillMaxWidth().height(54.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().height(60.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             val reveal = g.reveal
             if (shown && reveal != null) {

@@ -124,7 +124,7 @@ private fun Winner(model: AppModel) {
             Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 for (standing in podium) {
                     val p = g.players[standing.index]
-                    val block = if (standing.rank == 1) 120.dp else if (standing.rank == 2) 82.dp else 58.dp
+                    val block = if (standing.rank == 1) 124.dp else if (standing.rank == 2) 98.dp else 76.dp
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         if (standing.rank == 1) Art("icon_crown", Modifier.size(46.dp))
                         Avatar(p.avatar, p.colour, if (standing.rank == 1) 112.dp else 78.dp)
@@ -136,8 +136,8 @@ private fun Winner(model: AppModel) {
                             horizontalAlignment = Alignment.CenterHorizontally,
                             verticalArrangement = Arrangement.Center,
                         ) {
-                            Title(ordinal(standing.rank), 28.sp, Ink)
-                            Title(p.score.points(), 22.sp, Ink)
+                            Title(ordinal(standing.rank), 26.sp, Ink)
+                            Title(p.score.points(), 20.sp, Ink)
                         }
                     }
                 }
@@ -161,7 +161,7 @@ private fun cell(s: PlayerSummary, column: Int): String = when (column) {
 }
 
 private val headings = listOf("Score", "Correct", "Streak", "Best subject", "Fastest", "Best round", "Comeback", "Perfect")
-private val widths = listOf(70, 66, 54, 160, 62, 130, 72, 58)
+private val widths = listOf(70, 66, 54, 176, 62, 130, 80, 58)
 
 @Composable
 private fun Figures(model: AppModel) {
@@ -172,7 +172,7 @@ private fun Figures(model: AppModel) {
         Title("Tonight's results", 30.sp)
         Spacer(Modifier.height(10.dp))
         Row(Modifier.padding(horizontal = 8.dp)) {
-            Txt("Player", 12.sp, Soft, Modifier.width(150.dp))
+            Txt("Player", 12.sp, Soft, Modifier.width(166.dp))
             headings.forEachIndexed { i, h -> Txt(h, 12.sp, Soft, Modifier.width(widths[i].dp), align = TextAlign.Center) }
         }
         for (s in rows) {
@@ -183,7 +183,7 @@ private fun Figures(model: AppModel) {
                     .padding(horizontal = 8.dp).height(if (rows.size > 6) 34.dp else 42.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Row(Modifier.width(150.dp), verticalAlignment = Alignment.CenterVertically) {
+                Row(Modifier.width(166.dp), verticalAlignment = Alignment.CenterVertically) {
                     Txt("${s.rank}", 14.sp, Gold, Modifier.width(18.dp), weight = FontWeightBold)
                     Avatar(p.avatar, p.colour, 28.dp)
                     Spacer(Modifier.width(6.dp))
