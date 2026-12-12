@@ -323,7 +323,13 @@ class RemoteTest {
         // Read back from the files, as after the TV has been switched off.
         Thread.sleep(500)
         val file = java.io.File(rule.activity.filesDir, "game.json")
-        assertTrue("No save file; folder has ${rule.activity.filesDir.list()?.toList()}", file.exists())
+        val logs = org.robolectric.shadows.ShadowLog.getLogsForTag("Brainstorm").map { "${it.msg} ${it.throwable}" }
+        val writers = Thread.getAllStackTraces().filterKeys { it.name == "store" }
+            .map { (t, stack) -> "${t.state} ${stack.take(8).joinToString(" < ")}" }
+        assertTrue(
+            "No save file in ${file.parent} (${rule.activity.filesDir.list()?.toList()}); logs $logs; writers $writers",
+            file.exists(),
+        )
         assertNotNull("Save not understood: ${file.readText().take(900)}", com.brainstorm.engine.Persist.readGame(file.readText()))
         val again = AppModel(RuntimeEnvironment.getApplication())
         assertNotNull(again.savedGame)
