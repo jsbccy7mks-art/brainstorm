@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="150dp" android:height="100dp" android:viewportWidth="150" android:viewportHeight="100">
+    <path android:pathData="M0,0 L150,0 L150,100 L0,100 Z" android:fillColor="#EE1C25" />
+    <path android:pathData="M25,10 L28.53,20.15 L39.27,20.36 L30.71,26.85 L33.82,37.14 L25,31 L16.18,37.14 L19.29,26.85 L10.73,20.36 L21.47,20.15 Z" android:fillColor="#FFFF00" />
+    <path android:pathData="M45.3,11.71 L48.08,9.45 L46.92,6.06 L49.93,8 L52.8,5.85 L51.88,9.32 L54.81,11.38 L51.23,11.58 L50.17,15 L48.88,11.66 Z" android:fillColor="#FFFF00" />
+    <path android:pathData="M55.08,19.13 L58.61,18.56 L59.3,15.05 L60.94,18.23 L64.49,17.81 L61.97,20.35 L63.47,23.6 L60.28,21.98 L57.65,24.41 L58.2,20.88 Z" android:fillColor="#FFFF00" />
+    <path android:pathData="M60,30 L61.18,33.38 L64.76,33.45 L61.9,35.62 L62.94,39.05 L60,37 L57.06,39.05 L58.1,35.62 L55.24,33.45 L58.82,33.38 Z" android:fillColor="#FFFF00" />
+    <path android:pathData="M52.5,40.67 L51.83,44.19 L54.89,46.04 L51.34,46.49 L50.52,49.97 L49,46.73 L45.43,47.03 L48.04,44.58 L46.65,41.28 L49.79,43.01 Z" android:fillColor="#FFFF00" />
+</vector>

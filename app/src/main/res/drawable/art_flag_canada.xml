@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="150dp" android:height="100dp" android:viewportWidth="150" android:viewportHeight="100">
+    <path android:pathData="M0,0 L150,0 L150,100 L0,100 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M0,0 L37.5,0 L37.5,100 L0,100 Z" android:fillColor="#D80621" />
+    <path android:pathData="M112.5,0 L150,0 L150,100 L112.5,100 Z" android:fillColor="#D80621" />
+    <path android:pathData="M75,15 L81,27 L88,24 L85,44 L95,34 L97,40 L108,38 L103,52 L108,55 L90,68 L92,74 L77,72 L78,87 L72,87 L73,72 L58,74 L60,68 L42,55 L47,52 L42,38 L53,40 L55,34 L65,44 L62,24 L69,27 Z" android:fillColor="#D80621" />
+</vector>

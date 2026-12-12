@@ -1,0 +1,216 @@
+!pack little
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ animals 0
+1|Which animal says moo?|🐄 Cow|🦆 Duck;🐑 Sheep;🐖 Pig|Cows moo to call each other.
+1|Which animal says woof?|🐕 Dog|🐈 Cat;🐟 Fish;🐄 Cow|Dogs bark to say hello or to warn us.
+1|Which animal says meow?|🐈 Cat|🐕 Dog;🐎 Horse;🦆 Duck|Cats meow to get our attention.
+1|Which animal says quack?|🦆 Duck|🐖 Pig;🐁 Mouse;🦁 Lion|Ducks quack and love the water.
+1|Which animal says baa?|🐑 Sheep|🐄 Cow;🐕 Dog;🐓 Chicken|Sheep say baa, and their wool keeps them warm.
+1|Which animal says oink?|🐖 Pig|🐑 Sheep;🐈 Cat;🦉 Owl|Pigs oink and snort.
+1|Which animal has a very long trunk?|🐘 Elephant|🦒 Giraffe;🐅 Tiger;🐒 Monkey|An elephant uses its trunk to drink and pick things up.
+1|Which animal has a very long neck?|🦒 Giraffe|🐘 Elephant;🐖 Pig;🐇 Rabbit|Giraffes reach leaves high up in trees.
+1|Which animal has black and white stripes?|🦓 Zebra|🦁 Lion;🐸 Frog;🐻 Bear|Every zebra has its own stripe pattern.
+1|Which animal hops and has long ears?|🐇 Rabbit|🐢 Turtle;🐄 Cow;🐍 Snake|Rabbits have strong back legs for hopping.
+1|Which animal carries its house on its back?|🐌 Snail|🐕 Dog;🦆 Duck;🐒 Monkey|A snail can tuck right inside its shell.
+1|Which animal lives in water?|🐟 Fish|🐈 Cat;🐓 Chicken;🐎 Horse|Fish use gills to breathe under water.
+1|Which animal can fly?|🐦 Bird|🐖 Pig;🐕 Dog;🐘 Elephant|Birds flap their wings to fly.
+1|Which animal gives us milk on a farm?|🐄 Cow|🐅 Tiger;🐍 Snake;🦊 Fox|Lots of the milk we drink comes from cows.
+1|Which animal lays the eggs we have for breakfast?|🐓 Hen|🐄 Cow;🐖 Pig;🐕 Dog|A hen is a female chicken.
+1|Who is called the king of the jungle?|🦁 Lion|🐒 Monkey;🐇 Rabbit;🐢 Turtle|Male lions have a big furry mane.
+1|Which animal loves to eat bananas?|🐒 Monkey|🐟 Fish;🦉 Owl;🐌 Snail|Monkeys are very good climbers too.
+1|What do bees make?|🍯 Honey|🧀 Cheese;🍞 Bread;🥛 Milk|Bees make honey from the nectar in flowers.
+1|What is a baby dog called?|Puppy|Kitten;Lamb;Chick|A puppy grows up to be a dog.
+1|What is a baby cat called?|Kitten|Puppy;Calf;Foal|A kitten grows up to be a cat.
+1|Which animal is green and says ribbit?|🐸 Frog|🐖 Pig;🐄 Cow;🐑 Sheep|Frogs can jump a long way.
+1|Which animal has eight legs?|🕷️ Spider|🐕 Dog;🐓 Hen;🐟 Fish|Spiders spin webs with silk.
+2|What is a baby sheep called?|Lamb|Cub;Chick;Piglet|Lambs are born in spring.
+2|What is a baby cow called?|Calf|Puppy;Duckling;Kid|A calf drinks milk from its mum.
+2|What is a baby frog called?|Tadpole|Kitten;Cub;Foal|Tadpoles grow legs and turn into frogs.
+2|What is a baby horse called?|Foal|Lamb;Puppy;Chick|A foal can stand up very soon after it is born.
+2|What is a baby duck called?|Duckling|Gosling;Calf;Cub|Ducklings can swim almost straight away.
+2|What does a caterpillar turn into?|🦋 Butterfly|🐝 Bee;🐸 Frog;🕷️ Spider|It changes inside a chrysalis.
+2|Which bird cannot fly but loves to swim?|🐧 Penguin|🦅 Eagle;🦜 Parrot;🦉 Owl|Penguins use their wings like flippers.
+2|Which animal comes out at night and says twit twoo?|🦉 Owl|🐄 Cow;🐖 Pig;🐎 Horse|Owls can turn their heads a very long way.
+2|Which animal keeps her baby in a pouch?|🦘 Kangaroo|🐅 Tiger;🐖 Pig;🐟 Fish|A baby kangaroo is called a joey.
+2|Where does a fish live?|Water|Tree;Nest;Cave|Fish swim in ponds, rivers and seas.
+2|Where does a bird lay its eggs?|Nest|Bed;Box;Shoe|Many birds build nests from twigs and moss.
+2|Which animal is very slow and has a hard shell?|🐢 Tortoise|🐆 Cheetah;🐇 Rabbit;🐒 Monkey|Tortoises can live for a very long time.
+3|Which animal is the tallest?|🦒 Giraffe|🐘 Elephant;🐎 Horse;🐻 Bear|A grown giraffe is taller than a double-decker bus is.
+3|Which animal is the biggest?|🐋 Blue whale|🐘 Elephant;🦁 Lion;🐻 Bear|The blue whale is the biggest animal of all.
+3|Where do polar bears live?|Snowy places|Jungle;Desert;Farm|Polar bears live in the frozen Arctic.
+@ colours 0
+1|What colour is a banana?|🟡 Yellow|🔵 Blue;🟣 Purple;🔴 Red|A ripe banana is yellow.
+1|What colour is grass?|🟢 Green|🔴 Red;🔵 Blue;🟣 Purple|Grass is green.
+1|What colour is a sunny sky?|🔵 Blue|🟢 Green;🟤 Brown;⚫ Black|On a clear day the sky looks blue.
+1|What colour is snow?|⚪ White|⚫ Black;🔴 Red;🟢 Green|Fresh snow looks white.
+1|What colour is a strawberry?|🔴 Red|🔵 Blue;⚫ Black;🟣 Purple|Ripe strawberries are red.
+1|What colour is a carrot?|🟠 Orange|🔵 Blue;🟣 Purple;⚪ White|Most carrots in shops are orange.
+1|What colour is a frog in a picture book?|🟢 Green|🩷 Pink;🔵 Blue;⚪ White|Many frogs are green to hide in plants.
+1|What colour is chocolate?|🟤 Brown|🟢 Green;🔵 Blue;🟡 Yellow|Milk chocolate is brown.
+1|What colour is a pig in a storybook?|🩷 Pink|🟢 Green;🔵 Blue;🟣 Purple|Storybook pigs are usually pink.
+1|What colour is the sun in most drawings?|🟡 Yellow|🟢 Green;🟤 Brown;⚫ Black|People usually colour the sun yellow.
+2|Mix red and yellow paint. What do you get?|🟠 Orange|🟢 Green;🔵 Blue;🟣 Purple|Red and yellow make orange.
+2|Mix blue and yellow paint. What do you get?|🟢 Green|🟠 Orange;🔴 Red;🟤 Brown|Blue and yellow make green.
+2|Mix red and blue paint. What do you get?|🟣 Purple|🟢 Green;🟠 Orange;🟡 Yellow|Red and blue make purple.
+2|Mix red and white paint. What do you get?|🩷 Pink|🟢 Green;🟠 Orange;🔵 Blue|Adding white makes red paler.
+2|Which colour is at the top of a rainbow?|🔴 Red|🔵 Blue;🟢 Green;🟣 Purple|A rainbow starts with red on top.
+2|What does a red traffic light mean?|🛑 Stop|🏃 Run;💤 Sleep;🎵 Sing|Red means stop and wait.
+2|What does a green traffic light mean?|Go|Stop;Sit down;Turn off|Green means go if the way is clear.
+3|Mix black and white paint. What do you get?|Grey|Pink;Green;Orange|Black and white make grey.
+1|Which shape is round like a ball?|⚪ Circle|🟥 Square;🔺 Triangle;⭐ Star|A circle has no corners.
+1|Which one is the triangle?|@shape_triangle=Triangle|@shape_square=Square;@shape_circle=Circle;@shape_star=Star|A triangle has three sides.
+1|Which one is the square?|@shape_square=Square|@shape_triangle=Triangle;@shape_circle=Circle;@shape_heart=Heart|A square has four equal sides.
+1|Which one is the circle?|@shape_circle=Circle|@shape_square=Square;@shape_triangle=Triangle;@shape_diamond=Diamond|A circle is perfectly round.
+1|Which one is the star?|@shape_star=Star|@shape_circle=Circle;@shape_heart=Heart;@shape_square=Square|This star has five points.
+1|Which one is the heart?|@shape_heart=Heart|@shape_star=Star;@shape_triangle=Triangle;@shape_hexagon=Hexagon|We draw hearts to show love.
+2|Which one is the rectangle?|@shape_rectangle=Rectangle|@shape_circle=Circle;@shape_triangle=Triangle;@shape_star=Star|A rectangle has two long sides and two short sides.
+2|How many sides does a triangle have?|3|2;4;5|Tri means three.
+2|How many sides does a square have?|4|3;5;6|All four sides are the same length.
+2|How many corners does a circle have?|0|1;2;4|A circle is one smooth curve.
+3|Which one has the most sides?|@shape_hexagon=Hexagon|@shape_triangle=Triangle;@shape_square=Square;@shape_pentagon=Pentagon|A hexagon has six sides.
+@ maths 0
+1|What is 1 add 1?|2|1;3;4|One and one more makes two.
+1|What is 2 add 1?|3|2;4;5|Count on one from two.
+1|What is 2 add 2?|4|3;5;6|Two pairs make four.
+1|What is 3 add 1?|4|2;5;6|One more than three is four.
+1|What comes after 3?|4|2;5;7|Three, then four.
+1|What comes after 5?|6|4;7;9|Five, then six.
+1|What comes before 3?|2|1;4;5|Two comes just before three.
+1|How many fingers are on one hand?|5|4;6;10|Four fingers and a thumb make five.
+1|How many eyes do you have?|2|1;3;4|We have two eyes to see with.
+1|How many legs does a dog have?|4|2;3;6|Dogs walk on four legs.
+1|How many noses do you have?|1|2;3;4|Just the one!
+2|What is 2 add 3?|5|4;6;7|Count three on from two.
+2|What is 4 add 1?|5|3;6;8|One more than four is five.
+2|What is 3 add 3?|6|5;7;8|Double three is six.
+2|What is 4 add 2?|6|5;7;9|Count two on from four.
+2|What is 5 take away 1?|4|3;5;6|One less than five is four.
+2|What is 3 take away 1?|2|1;3;4|Take one from three and two are left.
+2|What is 4 take away 2?|2|1;3;6|Half of four is two.
+2|What comes after 9?|10|8;11;12|Ten comes after nine.
+2|How many toes do you have altogether?|10|5;8;12|Five on each foot.
+2|How many legs does a bird have?|2|3;4;6|Birds hop and walk on two legs.
+2|How many wheels does a bicycle have?|2|1;3;4|Bi means two.
+2|How many wheels does a car usually have?|4|2;3;5|There is often a spare one too.
+2|Which number is the biggest?|9|2;5;7|Nine is more than the others.
+2|Which number is the smallest?|1|3;6;8|One is the smallest of these.
+3|What is 5 add 2?|7|6;8;9|Count two on from five.
+3|What is 5 add 5?|10|8;9;11|Two hands of fingers make ten.
+3|What is 4 add 4?|8|6;7;9|Double four is eight.
+3|What is 6 add 3?|9|8;10;11|Count three on from six.
+3|What is 7 take away 2?|5|4;6;9|Count back two from seven.
+3|What is 10 take away 1?|9|8;10;11|One less than ten is nine.
+3|You have 2 sweets and get 2 more. How many?|4|2;3;5|Two and two make four.
+3|How many legs does a ladybird have?|6|4;8;10|Insects have six legs.
+3|How many days are there in a week?|7|5;6;10|Monday to Sunday makes seven.
+@ everyday 0
+1|What do you wear on your feet?|👟 Shoes|🧢 Hat;🧤 Gloves;👓 Glasses|Shoes keep our feet safe.
+1|What do you wear on your head?|🧢 Hat|👟 Shoes;🧦 Socks;🧤 Gloves|A hat keeps your head warm or shady.
+1|What do you wear on your hands when it is cold?|🧤 Gloves|🧦 Socks;👟 Shoes;🧢 Hat|Gloves keep your fingers warm.
+1|What do you use when it rains?|☂️ Umbrella|🕶️ Sunglasses;🪁 Kite;🧸 Teddy|An umbrella keeps the rain off.
+1|What do you brush your teeth with?|🪥 Toothbrush|🥄 Spoon;🖍️ Crayon;🧦 Sock|Brush in the morning and at night.
+1|Where do you sleep?|🛏️ Bed|🛁 Bath;🚗 Car;🪑 Chair|Sleep helps you grow.
+1|Where do you have a wash with bubbles?|🛁 Bath|🛏️ Bed;🛋️ Sofa;🚪 Door|Splash, splash!
+1|What do you eat soup with?|🥄 Spoon|✏️ Pencil;🪥 Toothbrush;🔑 Key|A spoon holds runny food.
+1|What shines in the sky in the daytime?|☀️ Sun|🌙 Moon;⭐ Stars;🎈 Balloon|The sun gives us light and warmth.
+1|What can you see in the sky at night?|🌙 Moon|🌈 Rainbow;🌳 Tree;🚗 Car|The moon and stars show up at night.
+1|What do you read?|📖 Book|🥄 Spoon;👟 Shoe;🧼 Soap|Books are full of stories.
+1|What do you use to draw?|🖍️ Crayon|🥄 Spoon;🧦 Sock;🍞 Bread|Crayons come in lots of colours.
+1|Which one can you ride on?|🚲 Bike|📖 Book;🍎 Apple;🕰️ Clock|You pedal a bike to make it go.
+1|Which one flies in the sky?|✈️ Plane|🚗 Car;🚂 Train;⛵ Boat|Planes have wings.
+1|Which one floats on water?|⛵ Boat|🚗 Car;🚲 Bike;🚜 Tractor|Boats float on rivers and seas.
+1|Which one runs on tracks?|🚂 Train|🚗 Car;🚁 Helicopter;⛵ Boat|Trains travel along rails.
+1|Which vehicle helps put out fires?|🚒 Fire engine|🚜 Tractor;🚌 Bus;🚕 Taxi|Firefighters use hoses to spray water.
+1|What does a farmer drive in the fields?|🚜 Tractor|🚁 Helicopter;🚂 Train;🚀 Rocket|Tractors pull heavy things.
+1|What do you use to open a locked door?|🔑 Key|🥄 Spoon;🧸 Teddy;🍌 Banana|The key turns the lock.
+1|What tells you the time?|🕰️ Clock|🧸 Teddy;🪑 Chair;🥕 Carrot|Clocks have numbers and hands.
+2|Who helps you when your teeth hurt?|🦷 Dentist|✈️ Pilot;👨‍🍳 Chef;👨‍🌾 Farmer|Dentists look after teeth.
+2|Who flies an aeroplane?|Pilot|Baker;Nurse;Vet|The pilot sits at the front.
+2|Who looks after poorly animals?|Vet|Pilot;Chef;Builder|A vet is an animal doctor.
+2|Who makes bread and cakes?|Baker|Dentist;Pilot;Vet|Bakers start work very early.
+2|Who brings the letters to your house?|Postman|Chef;Doctor;Painter|The post goes through the letterbox.
+2|What do you hear with?|👂 Ears|👀 Eyes;👃 Nose;👅 Tongue|Ears catch sounds.
+2|What do you smell with?|👃 Nose|👂 Ears;🖐️ Hand;🦶 Foot|Your nose picks up smells.
+2|What do you see with?|👀 Eyes|👂 Ears;👃 Nose;👄 Mouth|Eyes let in light so we can see.
+2|Which one is cold?|🧊 Ice|🔥 Fire;☀️ Sun;☕ Hot drink|Ice is frozen water.
+2|Which one is hot?|🔥 Fire|🧊 Ice;⛄ Snowman;🍦 Ice cream|Never touch fire.
+2|Where do you go to see books you can borrow?|Library|Pool;Garage;Farm|A library lends books for free.
+2|Where do you go to swim?|🏊 Pool|📚 Library;🏥 Hospital;🏦 Bank|Always swim with a grown-up nearby.
+2|What season is the coldest?|❄️ Winter|☀️ Summer;🌷 Spring;🍂 Autumn|In winter the days are short and cold.
+2|Which season do leaves fall from trees?|🍂 Autumn|🌷 Spring;☀️ Summer;❄️ Winter|Leaves turn orange and brown first.
+3|What day comes after Monday?|Tuesday|Sunday;Friday;Thursday|Monday, then Tuesday.
+3|How many seasons are there in a year?|4|2;3;7|Spring, summer, autumn and winter.
+3|Which month is Christmas in?|December|June;March;September|Christmas Day is the 25th of December.
+@ food 0
+1|Which one is a fruit?|🍎 Apple|🍞 Bread;🧀 Cheese;🥚 Egg|Apples grow on trees.
+1|Which one is a vegetable?|🥕 Carrot|🍪 Biscuit;🍦 Ice cream;🍬 Sweet|Carrots grow under the ground.
+1|Which one is long and yellow?|🍌 Banana|🍇 Grapes;🍓 Strawberry;🥦 Broccoli|Peel a banana before you eat it.
+1|Which one is a cold treat?|🍦 Ice cream|🍲 Soup;🍞 Toast;🥔 Potato|Ice cream melts if it gets warm.
+1|What do we drink that comes from a cow?|🥛 Milk|🧃 Juice;🥤 Cola;🫖 Tea|Milk helps build strong bones.
+1|What goes on a birthday cake?|🕯️ Candles|🥕 Carrots;🧦 Socks;🔑 Keys|Make a wish and blow them out.
+1|Which food does a rabbit like to munch?|🥕 Carrot|🍕 Pizza;🍫 Chocolate;🍦 Ice cream|Real rabbits mostly eat grass and hay.
+2|What is bread made from?|Flour|Sand;Paper;Wool|Flour comes from wheat.
+2|What are chips made from?|🥔 Potatoes|🍎 Apples;🍞 Bread;🥚 Eggs|Chips are cut from potatoes.
+2|What grows in bunches on a vine?|🍇 Grapes|🍌 Bananas;🥔 Potatoes;🥕 Carrots|Dried grapes are called raisins.
+2|Which one looks like a little green tree?|🥦 Broccoli|🍅 Tomato;🌽 Corn;🍓 Strawberry|Broccoli is full of goodness.
+2|Which meal do you usually eat first in the day?|Breakfast|Lunch;Tea;Supper|Breakfast breaks your overnight fast.
+2|Which fruit is orange and has its colour as its name?|🍊 Orange|🍎 Apple;🍐 Pear;🍋 Lemon|An orange is full of vitamin C.
+2|Which fruit is very sour and yellow?|🍋 Lemon|🍌 Banana;🍓 Strawberry;🍉 Melon|Lemons make you pull a face!
+3|Which one comes from a hen?|🥚 Egg|🥛 Milk;🍯 Honey;🧀 Cheese|Hens lay eggs.
+3|Which fruit is green outside and red inside?|🍉 Watermelon|🍌 Banana;🍊 Orange;🍋 Lemon|Watermelons are mostly water.
+3|What is cheese made from?|Milk|Flour;Water;Fruit|Cheese is made by thickening milk.
+@ logic 0
+1|Big, bigger, ... what comes next?|Biggest|Small;Tiny;Blue|Biggest is the largest of all.
+1|Which one is not an animal?|🚗 Car|🐕 Dog;🐈 Cat;🐄 Cow|A car is a machine.
+1|Which one is not a food?|👟 Shoe|🍎 Apple;🍞 Bread;🍌 Banana|You wear shoes, you don't eat them.
+1|Which one is not a fruit?|🥕 Carrot|🍎 Apple;🍌 Banana;🍇 Grapes|A carrot is a vegetable.
+1|Which one is not something you wear?|🍕 Pizza|🧢 Hat;🧦 Socks;🧥 Coat|Pizza is for eating.
+1|What is the opposite of up?|Down|Left;Big;Fast|Up and down are opposites.
+1|What is the opposite of hot?|Cold|Wet;Soft;Red|Hot and cold are opposites.
+1|What is the opposite of big?|Small|Tall;Long;Loud|Big and small are opposites.
+2|What is the opposite of day?|Night|Morning;Sun;Week|Day is light and night is dark.
+2|What is the opposite of happy?|Sad|Glad;Funny;Kind|Everyone feels sad sometimes.
+2|What is the opposite of fast?|Slow|Quick;High;New|A snail is slow.
+2|Red, blue, red, blue. What comes next?|🔴 Red|🟢 Green;🟡 Yellow;🟣 Purple|The colours take turns.
+2|1, 2, 3, 4. What comes next?|5|1;6;8|Counting goes up by one.
+2|Which one is the odd one out?|🐟 Fish|🐕 Dog;🐈 Cat;🐎 Horse|The fish has no legs.
+3|Cat, dog, cat, dog. What comes next?|🐈 Cat|🐕 Dog;🐄 Cow;🐖 Pig|They take turns.
+3|Which is heaviest?|🐘 Elephant|🐁 Mouse;🐈 Cat;🦆 Duck|An elephant is very heavy.
+3|A glove goes on a hand. A sock goes on a...?|Foot|Head;Nose;Ear|Socks keep feet warm.
+3|Bird is to nest as dog is to...?|Kennel|Web;Pond;Hive|A dog's little house is a kennel.
+@ books 0
+1|How many little pigs built houses?|3|2;4;7|One used straw, one sticks and one bricks.
+1|Which animal blew the houses down?|🐺 Wolf|🐻 Bear;🦁 Lion;🐸 Frog|The wolf huffed and puffed.
+1|Who ate the porridge in the bears' house?|Goldilocks|Cinderella;Snow White;Little Bo Peep|She liked the little bear's bowl best.
+1|How many bears are in the Goldilocks story?|3|1;2;5|Daddy, Mummy and Baby Bear.
+2|What did Cinderella lose at the ball?|👠 Shoe|🧢 Hat;🧤 Glove;👓 Glasses|The prince found her glass slipper.
+2|What did Jack plant that grew up to the sky?|Beans|Carrots;Apples;Daisies|The magic beans made a giant beanstalk.
+2|Who did Little Red Riding Hood go to visit?|Grandma|Teacher;Baker;Doctor|She took a basket of food.
+2|What sat on a wall and had a great fall?|🥚 Humpty Dumpty|🐈 A cat;🐕 A dog;🧸 A teddy|He is usually drawn as an egg.
+2|Which puppet's nose grew when he told fibs?|Pinocchio|Peter Pan;Paddington;Pooh|Pinocchio was carved from wood.
+2|What kind of animal is Winnie-the-Pooh?|🐻 Bear|🐖 Pig;🐅 Tiger;🐇 Rabbit|Pooh loves honey.
+3|Which bear likes marmalade sandwiches?|Paddington|Baloo;Pooh;Rupert|Paddington came from Peru.
+3|Who never wanted to grow up?|Peter Pan|Harry Potter;Aladdin;Robin Hood|Peter Pan lives in Neverland.
+@ screen 0
+1|What kind of animal is Peppa?|🐖 Pig|🐑 Sheep;🐕 Dog;🐈 Cat|Peppa loves jumping in muddy puddles.
+1|What kind of animal is Bluey?|🐕 Dog|🐈 Cat;🐖 Pig;🐻 Bear|Bluey is a Blue Heeler puppy.
+1|In Paw Patrol, who are the heroes?|🐕 Puppies|🐟 Fish;🐝 Bees;🦖 Dinosaurs|Ryder leads the team of pups.
+1|What is the snowman in Frozen called?|⛄ Olaf|Sven;Hans;Buzz|Olaf loves warm hugs.
+2|In Toy Story, what kind of toy is Woody?|Cowboy|Robot;Pirate;Clown|Woody is a cowboy doll.
+2|What kind of fish is Nemo?|Clownfish|Shark;Goldfish;Eel|Clownfish are orange with white stripes.
+2|Which show has Upsy Daisy and Igglepiggle?|In the Night Garden|Fireman Sam;Postman Pat;Bob the Builder|It is a bedtime favourite.
+2|What colour is Fireman Sam's fire engine?|🔴 Red|🔵 Blue;🟢 Green;🟣 Purple|Its name is Jupiter.
+3|What is Postman Pat's cat called?|Jess|Tom;Felix;Salem|Jess is black and white.
+3|In The Lion King, who is the young lion?|Simba|Baloo;Dumbo;Bambi|Simba grows up to be king.
+@ music 0
+1|Which one has black and white keys?|🎹 Piano|🥁 Drum;🎺 Trumpet;🎸 Guitar|Pressing a key makes a note.
+1|Which one do you bang to make a beat?|🥁 Drum|🎻 Violin;🎹 Piano;🎤 Microphone|Boom, boom!
+1|Which one has strings you can strum?|🎸 Guitar|🥁 Drum;🎺 Trumpet;🔔 Bell|Plucked strings wobble and make sound.
+1|Which one do you sing into?|🎤 Microphone|🔔 Bell;🥄 Spoon;🧦 Sock|A microphone makes your voice louder.
+2|Which one do you blow to play?|🎺 Trumpet|🎸 Guitar;🥁 Drum;🎹 Piano|You buzz your lips into a trumpet.
+2|Which animal jumped over the moon in the rhyme?|🐄 Cow|🐖 Pig;🐈 Cat;🐕 Dog|It happens in Hey Diddle Diddle.
+2|In the rhyme, what climbed up the clock?|🐁 Mouse|🐈 Cat;🐕 Dog;🐓 Hen|The clock struck one.
+2|Who lost her sheep in the nursery rhyme?|Little Bo Peep|Miss Muffet;Old King Cole;Jack Horner|Bo Peep was a shepherdess.
+3|What frightened Little Miss Muffet?|🕷️ Spider|🐁 Mouse;🐍 Snake;🐝 Bee|She was eating curds and whey.
+3|Which two children went up the hill?|Jack and Jill|Tom and Jerry;Hansel and Gretel;Bill and Ben|They went to fetch water.

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp" android:height="120dp" android:viewportWidth="160" android:viewportHeight="120">
+    <path android:pathData="M0,0 L160,0 L160,120 L0,120 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="120" android:startColor="#2A1B6B" android:endColor="#E36BAE" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M119,28 A11,11 0 1,0 141,28 A11,11 0 1,0 119,28 Z" android:fillColor="#FFE9A8" />
+    <path android:pathData="M0,106 L160,106 L160,120 L0,120 Z" android:fillColor="#1E1446" />
+    <path android:pathData="M6,106 L64,32 Q80,26 96,32 L154,106 Z" android:fillColor="#3B3F8F" />
+    <path android:pathData="M64,32 Q80,26 96,32 L110,50 L98,46 L90,56 L80,46 L70,56 L62,46 L50,50 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M16,100 A14,8 0 1,0 44,100 A14,8 0 1,0 16,100 Z" android:fillColor="#FF8FC0" />
+    <path android:pathData="M120,100 A16,9 0 1,0 152,100 A16,9 0 1,0 120,100 Z" android:fillColor="#FF8FC0" />
+    <path android:pathData="M28,102 L32,102 L32,108 L28,108 Z" android:fillColor="#140C30" />
+    <path android:pathData="M134,102 L138,102 L138,108 L134,108 Z" android:fillColor="#140C30" />
+</vector>

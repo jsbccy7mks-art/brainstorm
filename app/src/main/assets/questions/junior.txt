@@ -1,0 +1,166 @@
+!pack junior
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ animals 1
+1|What is the fastest land animal?|Cheetah|Lion;Horse;Greyhound|A cheetah can sprint at around 60 miles per hour or more.
+1|Which animal is famous for building dams?|Beaver|Otter;Badger;Mole|Beavers cut down small trees with their teeth.
+1|What do pandas mostly eat?|Bamboo|Fish;Meat;Bananas|A giant panda eats bamboo for many hours a day.
+1|What is a group of lions called?|A pride|A herd;A flock;A swarm|Lionesses in a pride hunt together.
+1|Which mammal can truly fly?|Bat|Flying squirrel;Ostrich;Penguin|Flying squirrels glide, but bats really flap.
+2|How many legs does an insect have?|6|4;8;10|Spiders have eight, so they are not insects.
+2|What is a baby swan called?|Cygnet|Gosling;Duckling;Chick|Young swans are fluffy and grey.
+2|Which of these is a herbivore, eating only plants?|Cow|Lion;Shark;Eagle|Herbivores have teeth for grinding plants.
+2|What does a frog start life as, after the egg?|Tadpole|Caterpillar;Larva of a fly;Froglet with wings|Tadpoles have tails and gills.
+2|What is the largest bird in the world?|Ostrich|Eagle;Swan;Emu|An ostrich cannot fly, but it runs very fast.
+2|Which animal changes colour to blend in?|Chameleon|Rhino;Giraffe;Badger|Chameleons also change colour to show their mood.
+3|What do you call an animal that is awake at night?|Nocturnal|Migratory;Amphibious;Extinct|Badgers, owls and foxes are often nocturnal.
+3|Which of these animals is an amphibian?|Newt|Lizard;Snake;Tortoise|Amphibians can live both in water and on land.
+3|What is a female fox called?|Vixen|Doe;Sow;Ewe|A male fox is called a dog fox.
+@ science 1
+1|What do plants need from the sun?|Light|Sand;Noise;Smoke|Plants use light to make their own food.
+1|What is frozen water called?|Ice|Steam;Mist;Foam|Water freezes at 0 degrees Celsius.
+1|What gas do we need to breathe to stay alive?|Oxygen|Helium;Steam;Hydrogen|About a fifth of the air is oxygen.
+1|Which part of a plant takes in water from the soil?|Roots|Petals;Leaves;Fruit|Roots also hold the plant in the ground.
+1|What pulls things down to the ground?|Gravity|Magnetism;Wind;Electricity|Gravity also keeps the Moon going round the Earth.
+1|Which organ pumps blood around your body?|Heart|Brain;Lungs;Stomach|Your heart beats about 100,000 times a day.
+2|At what temperature does water boil, in Celsius?|100|0;50;200|That is at normal air pressure at sea level.
+2|What do you call water when it becomes a gas?|Water vapour|Ice;Dew;Frost|Heating water makes it evaporate.
+2|Which material would a magnet stick to?|Iron|Wood;Plastic;Glass|Iron is strongly magnetic.
+2|What organs do you use to breathe?|Lungs|Kidneys;Liver;Stomach|Lungs take oxygen into the blood.
+2|What is the hard frame of bones inside your body called?|Skeleton|Muscle;Skin;Nervous system|An adult has 206 bones.
+2|What do caterpillars form before becoming butterflies?|Chrysalis|Nest;Cobweb;Eggshell|Big changes happen inside it.
+3|What is the process by which plants make food?|Photosynthesis|Digestion;Evaporation;Respiration|It uses light, water and carbon dioxide.
+3|How many senses are we usually said to have?|5|3;4;7|Sight, hearing, smell, taste and touch.
+3|Which of these is a solid?|Rock|Milk;Steam;Juice|Solids keep their own shape.
+@ space 1
+1|Which planet do we live on?|Earth|Mars;Venus;Jupiter|Earth is the third planet from the Sun.
+1|What is the closest star to Earth?|The Sun|The Pole Star;Sirius;The Moon|The Sun is a star, though it looks different.
+1|What goes around the Earth and lights the night?|The Moon|The Sun;Mars;A comet|The Moon reflects sunlight.
+1|Which planet is known as the Red Planet?|Mars|Venus;Saturn;Neptune|Rusty dust makes Mars look red.
+2|Which planet is famous for its big rings?|Saturn|Mars;Mercury;Earth|The rings are made of ice and rock.
+2|Which is the biggest planet in our solar system?|Jupiter|Saturn;Earth;Neptune|More than 1,000 Earths could fit inside Jupiter.
+2|How many planets are in our solar system?|8|7;9;12|Pluto is now called a dwarf planet.
+2|What do you call a person who travels into space?|Astronaut|Astronomer;Pilot;Diver|Astronomers study space from Earth.
+3|Which planet is closest to the Sun?|Mercury|Venus;Earth;Mars|Mercury is also the smallest planet.
+3|Who was the first person to walk on the Moon?|Neil Armstrong|Buzz Aldrin;Yuri Gagarin;Tim Peake|He stepped onto the Moon in 1969.
+3|Roughly how long does Earth take to go round the Sun?|One year|One day;One month;One week|It takes about 365 and a quarter days.
+@ maths 1
+1|What is 6 + 7?|13|12;14;15|Double six is twelve, and one more.
+1|What is 15 - 8?|7|6;8;9|Count up from 8 to 15.
+1|What is 5 × 4?|20|16;24;25|Five lots of four.
+1|What is half of 18?|9|8;10;12|Two nines make eighteen.
+1|How many minutes are in an hour?|60|30;100;24|The minute hand goes all the way round.
+1|How many pence are in one pound?|100|10;50;1000|One hundred pennies make a pound.
+2|What is 8 × 6?|48|42;54;56|Eight lots of six.
+2|What is 63 ÷ 9?|7|6;8;9|Nine sevens are sixty-three.
+2|What is 36 + 47?|83|73;84;93|Add the tens, then the ones.
+2|What is 100 - 37?|63|73;67;53|37 and 63 make 100.
+2|How many sides does a hexagon have?|6|5;7;8|Honeycomb cells are hexagons.
+2|What is a quarter of 40?|10|4;8;20|Split 40 into four equal parts.
+2|How many days are in a leap year?|366|365;364;360|There is an extra day in February.
+3|What is 12 × 12?|144|124;132;154|A dozen dozens.
+3|What is 7 × 9?|63|56;72;54|The digits add up to nine.
+3|What is 250 + 375?|625|525;615;635|250 and 350 make 600, plus 25.
+3|How many degrees are in a right angle?|90|45;180;360|The corner of a square is a right angle.
+3|If a film starts at 2:45 and lasts 30 minutes, when does it end?|3:15|3:00;3:45;2:75|Fifteen minutes to three, then fifteen more.
+@ geography 1
+1|What is the capital city of England?|London|Manchester;Birmingham;York|The River Thames runs through London.
+1|What is the capital of Scotland?|Edinburgh|Glasgow;Aberdeen;Dundee|Edinburgh has a castle on a great rock.
+1|What is the capital of Wales?|Cardiff|Swansea;Newport;Bangor|Cardiff is in the south of Wales.
+1|What is the capital of France?|Paris|Lyon;Rome;Madrid|The Eiffel Tower is in Paris.
+1|How many countries make up the United Kingdom?|4|2;3;5|England, Scotland, Wales and Northern Ireland.
+1|Which of these is the largest ocean?|Pacific|Atlantic;Indian;Arctic|The Pacific covers about a third of the planet.
+2|What is the capital of Northern Ireland?|Belfast|Derry;Dublin;Armagh|Belfast is where the Titanic was built.
+2|What is the capital of Italy?|Rome|Venice;Milan;Naples|Rome is home to the Colosseum.
+2|What is the capital of Spain?|Madrid|Barcelona;Seville;Lisbon|Madrid is near the middle of Spain.
+2|On which continent is Egypt?|Africa|Europe;South America;Australia|A small part of Egypt also reaches into Asia.
+2|Which is the largest hot desert in the world?|Sahara|Gobi;Kalahari;Arabian|The Sahara stretches across North Africa.
+2|Where do kangaroos come from?|Australia|Africa;India;Canada|Australia is both a country and part of a continent.
+3|How many continents are usually counted in the world?|7|5;6;9|Africa, Antarctica, Asia, Europe, Oceania and the two Americas.
+3|Which is the longest river in the UK?|River Severn|River Thames;River Trent;River Clyde|The Severn starts in the Welsh hills.
+3|Which mountain is the highest in the world?|Mount Everest|K2;Ben Nevis;Kilimanjaro|Everest is nearly 9 kilometres above sea level.
+3|What is the highest mountain in the UK?|Ben Nevis|Snowdon;Scafell Pike;Slieve Donard|Ben Nevis is in the Scottish Highlands.
+@ screen 1
+1|In Frozen, what is the name of Anna's sister?|Elsa|Belle;Ariel;Moana|Elsa can make ice and snow.
+1|What colour are the Minions?|Yellow|Blue;Green;Pink|Kevin, Stuart and Bob are three of them.
+1|Who lives in a pineapple under the sea?|SpongeBob SquarePants|Nemo;Sebastian;Patrick|Patrick lives under a rock.
+1|What is the name of the cowboy in Toy Story?|Woody|Buzz;Rex;Hamm|Buzz Lightyear is the space ranger.
+2|In The Simpsons, what is the dad called?|Homer|Bart;Ned;Barney|Homer is married to Marge.
+2|Which wizard goes to Hogwarts?|Harry Potter|Merlin;Gandalf;Dumbledore's cat|Harry is sorted into Gryffindor.
+2|What kind of creature is Shrek?|Ogre|Troll;Giant;Goblin|Shrek lives in a swamp.
+2|In Finding Nemo, what is the forgetful blue fish called?|Dory|Marlin;Gill;Bruce|Dory gets her own film later.
+3|What is the name of the girl in Moana's ocean adventure?|Moana|Mulan;Merida;Raya|Moana sails beyond the reef.
+3|In How to Train Your Dragon, what is Hiccup's dragon called?|Toothless|Stormfly;Meatlug;Smaug|Toothless is a Night Fury.
+@ music 1
+1|How many strings does a standard guitar have?|6|4;5;8|A bass guitar usually has four.
+1|Which family does the violin belong to?|Strings|Brass;Percussion;Woodwind|You play it with a bow.
+2|Which family does the trumpet belong to?|Brass|Strings;Percussion;Woodwind|Brass players buzz their lips.
+2|What do you call a group of singers who sing together?|Choir|Band of brass;Team;Crew|Choirs often sing in parts.
+2|Who leads an orchestra with a small stick?|Conductor|Composer;Drummer;Singer|The stick is called a baton.
+3|What do you call a person who writes music?|Composer|Conductor;Author;Sculptor|Mozart was a famous composer.
+3|Which instrument has pedals, keys and pipes?|Organ|Harp;Cello;Flute|Big church organs have thousands of pipes.
+@ gaming 1
+1|What is the name of Nintendo's plumber hero?|Mario|Sonic;Link;Kirby|His brother is called Luigi.
+1|What colour is Sonic the Hedgehog?|Blue|Red;Green;Yellow|Sonic is famous for running fast.
+1|In Minecraft, what green creature explodes?|Creeper|Zombie;Skeleton;Villager|Creepers hiss just before they blow up.
+2|What is the name of Mario's dinosaur friend?|Yoshi|Toad;Bowser;Wario|Yoshi can gobble things with a long tongue.
+2|Which yellow creature is famous among Pokémon?|Pikachu|Eevee;Snorlax;Meowth|Pikachu is an Electric type.
+2|In Minecraft, what do you craft first from a log?|Planks|Glass;Iron;Wool|Planks then make a crafting table.
+3|Who is the main villain in most Mario games?|Bowser|Waluigi;Ganon;Eggman|Bowser keeps kidnapping Princess Peach.
+3|In chess, which piece moves in an L shape?|Knight|Bishop;Rook;Pawn|Knights can jump over other pieces.
+@ sports 1
+1|How many rings are on the Olympic flag?|5|4;6;7|They stand for the joining of the continents.
+1|In which sport do you use a racket and a shuttlecock?|Badminton|Tennis;Squash;Golf|A shuttlecock has feathers or a plastic skirt.
+1|Which sport takes place in a pool?|Swimming|Rowing;Skiing;Cycling|Butterfly and backstroke are swimming strokes.
+2|Which sport is played at Wimbledon?|Tennis|Golf;Cricket;Rugby|Wimbledon is played on grass courts.
+2|In which sport can you score a try?|Rugby|Football;Hockey;Netball|You ground the ball over the line.
+2|How often are the Summer Olympics usually held?|Every 4 years|Every year;Every 2 years;Every 5 years|Winter Olympics fall two years in between.
+3|How many players are in a netball team on court?|7|5;9;11|Each has a set position.
+3|What is it called when a bowler knocks over all ten pins at once?|Strike|Spare;Split;Birdie|A spare takes two goes.
+@ football 1
+1|How many players from one team are on the pitch at the start?|11|9;10;12|Ten outfield players and a goalkeeper.
+1|Which player can use their hands inside their own penalty area?|Goalkeeper|Striker;Defender;Captain|Everyone else must use feet, head or body.
+1|What colour card sends a player off?|Red|Yellow;Green;Blue|A yellow card is a warning.
+2|How long is a normal football match, without added time?|90 minutes|60 minutes;80 minutes;100 minutes|There are two halves of 45 minutes.
+2|What is it called when one player scores three goals in a game?|Hat-trick|Treble chance;Triple play;Clean sheet|The scorer often keeps the match ball.
+3|Where is England's national stadium?|Wembley|Old Trafford;Anfield;Hampden Park|Wembley is in north-west London.
+3|What do you call it when a team lets in no goals?|A clean sheet|A dry match;A shut door;A blank card|Goalkeepers love a clean sheet.
+@ food 1
+1|What is the main ingredient of an omelette?|Eggs|Rice;Potatoes;Flour|The eggs are beaten before cooking.
+1|Which food is a pizza base made from?|Dough|Pastry cream;Rice;Jelly|Dough is flour, water and usually yeast.
+2|From which plant does chocolate come?|Cacao|Coffee;Vanilla;Sugar beet|Cacao beans grow in large pods.
+2|Which of these is a dairy food?|Yoghurt|Bread;Carrot;Rice|Dairy foods are made from milk.
+2|What are raisins before they are dried?|Grapes|Plums;Cherries;Dates|Dried plums are called prunes.
+3|Which country does sushi come from?|Japan|China;Thailand;Mexico|Sushi is made with vinegared rice.
+3|Which of these is a source of vitamin C?|Kiwi fruit|Butter;Bacon;Sugar|Vitamin C helps your body heal.
+@ books 1
+1|Who wrote Matilda?|Roald Dahl|J.K. Rowling;Enid Blyton;Julia Donaldson|Matilda loves reading and has special powers.
+1|What creature is the Gruffalo afraid of in the end?|A mouse|A fox;An owl;A snake|The clever mouse tricks everyone.
+2|In which Roald Dahl story does Charlie win a golden ticket?|The Chocolate Factory|The BFG;The Giant Peach;The Twits|It is Charlie and the Chocolate Factory.
+2|What does the BFG stand for?|Big Friendly Giant|Big Funny Goblin;Bold Frightening Ghost;Best Friend George|The BFG catches dreams.
+2|Who is Peter Pan's fairy friend?|Tinker Bell|Silvermist;The Tooth Fairy;Wendy|Tinker Bell leaves a trail of fairy dust.
+3|Who wrote the Harry Potter books?|J.K. Rowling|Roald Dahl;C.S. Lewis;Jacqueline Wilson|There are seven main books.
+3|Which lion appears in The Lion, the Witch and the Wardrobe?|Aslan|Simba;Alex;Leo|The book is by C.S. Lewis.
+@ logic 1
+1|What comes next: 2, 4, 6, 8?|10|9;12;16|The numbers go up in twos.
+1|Which word is the odd one out?|Carrot|Apple;Banana;Pear|A carrot is a vegetable.
+1|What comes next: 5, 10, 15, 20?|25|22;30;35|It is the five times table.
+2|What comes next: 1, 2, 4, 8?|16|10;12;14|Each number doubles.
+2|If today is Friday, what day is it in three days?|Monday|Sunday;Tuesday;Saturday|Saturday, Sunday, Monday.
+2|Tom is taller than Sam. Sam is taller than Jo. Who is shortest?|Jo|Tom;Sam;They are equal|Tom, then Sam, then Jo.
+2|What has hands but cannot clap?|A clock|A glove;A baby;A tree|Clocks have an hour hand and a minute hand.
+3|What gets wetter the more it dries?|A towel|The sun;A sponge cake;A kettle|A towel soaks up water.
+3|What comes next: 1, 4, 9, 16?|25|20;24;32|They are square numbers.
+3|What has a neck but no head?|A bottle|A giraffe;A worm;A spoon|The top part of a bottle is its neck.
+@ everyday 1
+1|Which number do you ring in an emergency in the UK?|999|123;555;100|112 also works.
+1|What should you do before crossing a road?|Stop, look and listen|Close your eyes;Run fast;Shout|Use a crossing when you can.
+2|How many months are there in a year?|12|10;11;13|January to December.
+2|Which month has the fewest days?|February|April;June;November|It has 28 days, or 29 in a leap year.
+2|What do you use to measure temperature?|Thermometer|Ruler;Compass;Scales|Some are digital.
+3|Which tool shows you where north is?|Compass|Barometer;Thermometer;Telescope|Its needle lines up with the Earth's magnetism.
+3|What do you call money you keep to use later?|Savings|Change;Debt;Fees|Banks can look after savings.
+@ colours 1
+1|How many colours are in a rainbow, as usually counted?|7|5;6;9|Red, orange, yellow, green, blue, indigo and violet.
+2|Which three are the primary colours in paint?|Red, yellow, blue|Green, orange, pink;Black, white, grey;Red, green, purple|Primary colours mix to make others.
+3|What is a shape with eight sides called?|Octagon|Hexagon;Pentagon;Heptagon|A stop sign in many countries is an octagon.

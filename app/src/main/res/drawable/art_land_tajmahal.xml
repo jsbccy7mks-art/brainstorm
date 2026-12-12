@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp" android:height="120dp" android:viewportWidth="160" android:viewportHeight="120">
+    <path android:pathData="M0,0 L160,0 L160,120 L0,120 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="120" android:startColor="#2A1B6B" android:endColor="#E36BAE" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M119,28 A11,11 0 1,0 141,28 A11,11 0 1,0 119,28 Z" android:fillColor="#FFE9A8" />
+    <path android:pathData="M0,106 L160,106 L160,120 L0,120 Z" android:fillColor="#1E1446" />
+    <path android:pathData="M34,66 L126,66 L126,106 L34,106 Z" android:fillColor="#F6EEF6" />
+    <path android:pathData="M58,66 Q52,40 80,22 Q108,40 102,66 Z" android:fillColor="#F6EEF6" />
+    <path android:pathData="M80,12 L80,24" android:strokeColor="#FFC530" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M38,66 Q36,54 48,48 Q60,54 58,66 Z" android:fillColor="#F6EEF6" />
+    <path android:pathData="M102,66 Q100,54 112,48 Q124,54 122,66 Z" android:fillColor="#F6EEF6" />
+    <path android:pathData="M14,36 L20,36 L20,106 L14,106 Z" android:fillColor="#F6EEF6" />
+    <path android:pathData="M140,36 L146,36 L146,106 L140,106 Z" android:fillColor="#F6EEF6" />
+    <path android:pathData="M12,35 A5,5 0 1,0 22,35 A5,5 0 1,0 12,35 Z" android:fillColor="#F6EEF6" />
+    <path android:pathData="M138,35 A5,5 0 1,0 148,35 A5,5 0 1,0 138,35 Z" android:fillColor="#F6EEF6" />
+    <path android:pathData="M70,106 L70,84 Q80,70 90,84 L90,106 Z" android:fillColor="#8E6B9E" />
+    <path android:pathData="M42,106 L42,90 Q48,82 54,90 L54,106 Z" android:fillColor="#8E6B9E" />
+    <path android:pathData="M106,106 L106,90 Q112,82 118,90 L118,106 Z" android:fillColor="#8E6B9E" />
+</vector>

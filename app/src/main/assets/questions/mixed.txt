@@ -1,0 +1,62 @@
+!pack mixed
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ animals 3
+1|What is the largest species of big cat?|Tiger|Lion;Leopard;Jaguar|Siberian tigers can be enormous.
+2|What is a marsupial?|A mammal with a pouch|A fish that walks on land;A bird that cannot fly;A reptile with no legs|Kangaroos and koalas are marsupials.
+2|How many legs does a crab have, counting its claws?|10|6;8;12|Crabs are decapods.
+3|What is the only continent with no native ant species?|Antarctica|Australia;Europe;South America|It is too cold for them.
+3|Which animal's black skin lies under its white-looking fur?|Polar bear|Arctic fox;Snowy owl;Harp seal|Its hairs are actually see-through.
+@ animals 4
+1|What is the study of animals called?|Zoology|Botany;Geology;Ecology|Botany is the study of plants.
+2|Which of these is a cold-blooded animal?|Lizard|Rabbit;Robin;Dolphin|It warms itself in the sun.
+3|What is the term for animals sleeping through the winter?|Hibernation|Migration;Pollination;Germination|Dormice are famous for it.
+@ maths 2
+1|How many sides do two octagons have altogether?|16|12;14;18|Eight each.
+2|What is £5 minus £2.35?|£2.65|£3.65;£2.75;£2.35|Count up from £2.35.
+3|What is 1,000 ÷ 8?|125|120;150;108|8 × 125 = 1,000.
+@ maths 4
+1|What is 40% of 250?|100|90;110;125|10% is 25.
+2|Solve: 5x − 7 = 3x + 9. What is x?|8|2;1;16|2x = 16.
+3|What is the gradient of the line y = 4x − 3?|4|−3;3;−4|In y = mx + c, m is the gradient.
+@ science 2
+2|Which of these is a source of renewable energy?|Wind|Coal;Oil;Natural gas|Wind will not run out.
+3|What do we call animals that eat both plants and meat?|Omnivores|Carnivores;Herbivores;Insectivores|Humans are omnivores.
+@ science 4
+2|What is the process that releases energy from glucose in cells?|Respiration|Photosynthesis;Fermentation;Osmosis|It happens in mitochondria.
+3|What is the movement of water through a partly permeable membrane called?|Osmosis|Diffusion of gas;Filtration;Transpiration|It goes from dilute to concentrated solutions.
+@ history 2
+1|Which Egyptian king's tomb was found by Howard Carter in 1922?|Tutankhamun|Ramesses II;Khufu;Akhenaten|It was in the Valley of the Kings.
+3|Which invention is William Caxton known for bringing to England?|Printing press|Steam engine;Telescope;Telephone|He set up in Westminster in the 1470s.
+@ history 4
+2|Which war was fought between the North and South of the United States?|American Civil War|War of Independence;War of 1812;Spanish-American War|It ran from 1861 to 1865.
+3|Who was Henry VIII's last wife, who outlived him?|Catherine Parr|Catherine Howard;Anne of Cleves;Jane Seymour|She married him in 1543.
+@ geography 3
+2|What is the capital of Greece?|Athens|Sparta;Thessaloniki;Corinth|The Acropolis overlooks it.
+2|Which is the largest island in the world, not counting continents?|Greenland|New Guinea;Borneo;Madagascar|It is part of the Kingdom of Denmark.
+@ geography 4
+2|Which country has a maple leaf on its flag?|Canada|Switzerland;Austria;Peru|The design dates from 1965.
+3|What is the imaginary line at 0 degrees latitude?|Equator|Prime Meridian;Tropic of Cancer;Arctic Circle|The Prime Meridian is 0 degrees longitude.
+@ general 2
+2|What do you call a shape with three equal sides?|Equilateral triangle|Isosceles triangle;Scalene triangle;Right-angled triangle|All its angles are 60 degrees.
+3|Which month is named after the Roman god Janus?|January|June;July;March|Janus had two faces.
+@ general 3
+2|What is the Braille system used for?|Reading by touch|Sending radio signals;Counting votes;Drawing maps only|Louis Braille developed it.
+2|What does a botanist study?|Plants|Rocks;Stars;Insects|A geologist studies rocks.
+@ general 4
+2|Which punctuation mark is used to show possession?|Apostrophe|Semicolon;Hyphen;Colon|As in "the dog's bone".
+3|What is the term for a government run by the people's elected representatives?|Democracy|Monarchy;Oligarchy;Theocracy|The word comes from Greek.
+@ sports 3
+3|Which body governs Formula One?|The FIA|FIFA;The IOC;The ICC|It is based in Paris and Geneva.
+@ sports 2
+2|In which sport do players use a puck?|Ice hockey|Lacrosse;Curling;Polo|The puck is made of hard rubber.
+@ screen 2
+2|What is the name of the meerkat in The Lion King?|Timon|Pumbaa;Rafiki;Zazu|Pumbaa is the warthog.
+@ screen 4
+2|Which family lives at Downton Abbey?|The Crawleys|The Bridgertons;The Forsytes;The Lannisters|Julian Fellowes created the series.
+@ music 4
+2|What does a metronome help a musician keep?|A steady beat|The right pitch;Their place on the page;The volume|It ticks at a set speed.
+@ tech 2
+2|What do you call a secret word used to log in?|Password|Username;Bookmark;Cursor|Keep it to yourself.
+@ tech 4
+3|Which programming language shares its name with a type of snake?|Python|Cobra;Viper;Mamba|It was named after a comedy group, not the snake.

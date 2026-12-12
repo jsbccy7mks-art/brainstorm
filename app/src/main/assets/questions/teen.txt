@@ -1,0 +1,109 @@
+!pack teen
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ general 3
+1|What is the Roman numeral for 50?|L|V;C;D|C is 100 and D is 500.
+1|How many sides does a dodecagon have?|12|10;11;20|"Dodeca" means twelve.
+2|What is a group of crows traditionally called?|A murder|A parliament;A gaggle;A pod|Owls gather in a parliament.
+2|Which colour is created on screens by mixing red and green light?|Yellow|Brown;Purple;Cyan|Light mixes differently from paint.
+3|What does the Latin phrase "carpe diem" mean?|Seize the day|Love conquers all;Time flies;Buyer beware|It comes from the poet Horace.
+3|Which is the only letter not used in any US state name?|Q|J;X;Z|Arizona has a Z and Texas has an X.
+@ science 3
+1|What is the chemical symbol for sodium?|Na|So;Sd;S|Na comes from the Latin natrium.
+1|What is the unit of force?|Newton|Joule;Watt;Pascal|It is named after Isaac Newton.
+1|Which organ filters waste from the blood to make urine?|Kidneys|Lungs;Heart;Spleen|Most people have two.
+2|What is the most common gas in Earth's atmosphere?|Nitrogen|Oxygen;Carbon dioxide;Argon|About 78% of air is nitrogen.
+2|Which particle in an atom carries a negative charge?|Electron|Proton;Neutron;Nucleus|Protons are positive.
+2|What is the pH of pure water at room temperature?|7|0;5;14|7 is neutral.
+2|Who proposed the theory of evolution by natural selection, with Alfred Russel Wallace?|Charles Darwin|Isaac Newton;Gregor Mendel;Louis Pasteur|Darwin published On the Origin of Species in 1859.
+3|What is the powerhouse of the cell?|Mitochondrion|Ribosome;Nucleus;Golgi body|Mitochondria release energy from food.
+3|Which element has the atomic number 6?|Carbon|Oxygen;Nitrogen;Boron|Carbon has six protons.
+3|What type of energy does a stretched elastic band store?|Elastic potential|Kinetic;Thermal;Nuclear|It turns into movement when released.
+3|Roughly how fast does light travel in a vacuum?|300,000 km per second|3,000 km per second;30,000 km per second;3 million km per second|Sunlight takes about 8 minutes to reach us.
+@ space 3
+1|Which planet is furthest from the Sun?|Neptune|Uranus;Saturn;Pluto|Pluto was reclassified as a dwarf planet in 2006.
+2|What is a light year a measure of?|Distance|Time;Brightness;Speed|It is how far light travels in a year.
+2|Which planet has the shortest day?|Jupiter|Earth;Mars;Venus|Jupiter spins once in about 10 hours.
+3|What was the first artificial satellite, launched in 1957?|Sputnik 1|Apollo 1;Voyager 1;Hubble|It was launched by the Soviet Union.
+@ maths 3
+1|What is 30% of 90?|27|30;33;24|10% is 9, so 30% is 27.
+1|Solve: 3x + 5 = 20. What is x?|5|3;15;8|Take 5 from 20, then divide by 3.
+2|What is the square root of 144?|12|11;14;72|12 × 12 = 144.
+2|What is 2 to the power of 6?|64|12;32;36|2 × 2 × 2 × 2 × 2 × 2.
+2|What is the median of 3, 9, 4, 7, 5?|5|4;7;9|Put them in order: 3, 4, 5, 7, 9.
+3|A shirt costs £40 and is reduced by 15%. What is the new price?|£34|£25;£35;£36|15% of £40 is £6.
+3|What is the area of a triangle with base 10 cm and height 7 cm?|35 cm²|70 cm²;17 cm²;24 cm²|Half of base times height.
+3|What is the value of π to two decimal places?|3.14|3.41;3.12;2.72|2.72 is close to the number e.
+@ geography 3
+1|What is the capital of Egypt?|Cairo|Alexandria;Luxor;Giza|Cairo stands on the Nile.
+1|Which is the longest river in Africa?|Nile|Congo;Niger;Zambezi|It flows north to the Mediterranean.
+2|What is the capital of Turkey?|Ankara|Istanbul;Izmir;Antalya|Istanbul is larger but is not the capital.
+2|What is the capital of Brazil?|Brasília|Rio de Janeiro;São Paulo;Salvador|Brasília was purpose built.
+2|Which mountain range separates Europe from Asia?|Urals|Alps;Andes;Pyrenees|The Urals run through Russia.
+3|What is the capital of New Zealand?|Wellington|Auckland;Christchurch;Queenstown|Wellington is at the foot of the North Island.
+3|Which country has the city of Marrakech?|Morocco|Tunisia;Jordan;Egypt|Marrakech is famous for its markets.
+3|Which strait separates Spain from Africa?|Strait of Gibraltar|Strait of Hormuz;Bering Strait;Bosphorus|It links the Atlantic and Mediterranean.
+@ history 3
+1|In which year did the Second World War end?|1945|1939;1918;1950|Victory in Europe Day was 8 May 1945.
+1|Who was Britain's prime minister for most of the Second World War?|Winston Churchill|Neville Chamberlain;Clement Attlee;Anthony Eden|He took office in May 1940.
+2|In which year did the Berlin Wall fall?|1989|1961;1979;1999|Germany reunified the next year.
+2|Which Roman leader was killed on the Ides of March?|Julius Caesar|Augustus;Nero;Mark Antony|That was 15 March, 44 BC.
+2|Which document did King John agree to in 1215?|Magna Carta|Domesday Book;Bill of Rights;Act of Union|It limited the power of the king.
+3|Which ship carried the Pilgrims to America in 1620?|Mayflower|Santa Maria;Endeavour;Golden Hind|It sailed from England.
+3|Which civilisation was based at Tenochtitlan?|Aztec|Inca;Maya;Olmec|Mexico City now stands there.
+3|Who was the first woman to fly solo across the Atlantic?|Amelia Earhart|Amy Johnson;Bessie Coleman;Valentina Tereshkova|She did it in 1932.
+@ screen 3
+1|In which fictional land is Black Panther set?|Wakanda|Narnia;Genovia;Latveria|Wakanda's technology uses vibranium.
+2|Which TV show is set in the town of Hawkins?|Stranger Things|Riverdale;Wednesday;Dark|The show is set in the 1980s.
+2|Which film features a ship that sinks after hitting an iceberg?|Titanic|Jaws;The Perfect Storm;Poseidon|James Cameron directed it.
+3|Who directed Jurassic Park?|Steven Spielberg|George Lucas;James Cameron;Tim Burton|It came out in 1993.
+3|In which film series does Katniss Everdeen appear?|The Hunger Games|Divergent;Twilight;The Maze Runner|The books are by Suzanne Collins.
+@ music 3
+1|Which singer is known for the Eras Tour?|Taylor Swift|Adele;Billie Eilish;Dua Lipa|The tour began in 2023.
+2|Which band was Freddie Mercury the singer of?|Queen|Genesis;The Who;Oasis|Brian May played guitar.
+2|How many notes are in an octave, counting both ends of a major scale?|8|7;10;12|"Octave" comes from the word for eight.
+3|What does the musical term "allegro" mean?|Fast and lively|Very soft;Slow;Getting louder|Adagio means slow.
+3|Which singer is known as the "King of Pop"?|Michael Jackson|Elvis Presley;Prince;Elton John|Elvis is often called the King of Rock and Roll.
+@ gaming 3
+1|Which game features a battle royale where players build forts?|Fortnite|Minecraft;Roblox;Overwatch|The last player or team standing wins.
+2|What is the name of Sonic's young fox friend?|Tails|Knuckles;Shadow;Amy|His nickname comes from his two tails.
+2|Which company created the Mario series?|Nintendo|Sega;Sony;Capcom|Mario first appeared in Donkey Kong.
+3|In which city was Tetris first created?|Moscow|Tokyo;London;Seattle|Alexey Pajitnov made it in 1984.
+3|What was Mario first called when he appeared in Donkey Kong?|Jumpman|Plumberman;Luigi;Jumping Joe|The name Mario came soon after.
+@ sports 3
+1|How many players are on a basketball court for one team?|5|6;7;4|Volleyball has six.
+2|In which sport is the Ryder Cup played?|Golf|Tennis;Sailing;Rugby|Europe plays the United States.
+2|Which country does the All Blacks rugby team represent?|New Zealand|Australia;South Africa;Fiji|They perform the haka before matches.
+3|In which city were the 2012 Summer Olympics held?|London|Beijing;Rio de Janeiro;Athens|Much of it was in Stratford, east London.
+3|What is the maximum score with three darts?|180|150;170;200|Three treble twenties.
+@ football 3
+1|What does VAR stand for?|Video Assistant Referee|Virtual Action Replay;Verified Attacking Rule;Video Action Review|It helps officials check key decisions.
+2|Which country hosted the 2022 men's World Cup?|Qatar|Russia;Brazil;Japan|It was held in November and December.
+2|Which team won the women's Euro in 2022?|England|Germany;Spain;Sweden|The Lionesses beat Germany at Wembley.
+3|Which country won the first men's World Cup in 1930?|Uruguay|Brazil;Argentina;Italy|Uruguay was also the host.
+@ tech 3
+1|What does "CPU" stand for?|Central Processing Unit|Computer Power Unit;Central Program Utility;Core Printing Unit|It carries out instructions.
+1|How many bits are in a byte?|8|4;10;16|Each bit is a 0 or a 1.
+2|What number system uses only 0 and 1?|Binary|Decimal;Hexadecimal;Roman|Computers use it for everything.
+2|Who is credited with inventing the World Wide Web?|Tim Berners-Lee|Bill Gates;Steve Jobs;Alan Turing|He proposed it in 1989.
+3|Which mathematician's work helped break the Enigma code?|Alan Turing|Ada Lovelace;Charles Babbage;Isaac Newton|He worked at Bletchley Park.
+3|What does "HTML" stand for?|HyperText Markup Language|High Tech Modern Language;Home Tool Markup Language;HyperTransfer Machine Language|It describes web pages.
+@ food 3
+1|Which food is made by fermenting milk with bacteria?|Yoghurt|Butter;Cream;Custard|The bacteria turn lactose into lactic acid.
+2|Which country does paella come from?|Spain|Italy;Portugal;Mexico|It is linked with Valencia.
+3|What is the main ingredient of tofu?|Soya beans|Rice;Milk;Chickpeas|Soya milk is set into curds.
+@ books 3
+1|Who wrote Romeo and Juliet?|William Shakespeare|Charles Dickens;John Milton;Christopher Marlowe|It is set in Verona.
+2|Who wrote The Hobbit?|J.R.R. Tolkien|C.S. Lewis;Terry Pratchett;Philip Pullman|Bilbo Baggins is the hero.
+3|Who wrote Frankenstein?|Mary Shelley|Bram Stoker;Jane Austen;Emily Brontë|She began it as a teenager.
+@ landmarks 3
+1|In which city is the Sagrada Família?|Barcelona|Madrid;Lisbon;Rome|Antoni Gaudí designed it.
+2|Which famous statue overlooks Rio de Janeiro?|Christ the Redeemer|The Statue of Unity;The Angel of the North;The Motherland Calls|It stands on Corcovado mountain.
+2|The Angel of the North stands near which town?|Gateshead|Sunderland;Durham;Middlesbrough|Antony Gormley created it.
+3|In which country is Petra?|Jordan|Lebanon;Egypt;Israel|Much of it is carved from rose-coloured rock.
+@ logic 3
+1|What comes next: 2, 3, 5, 7, 11?|13|12;14;15|These are prime numbers.
+2|If all bloops are razzies and all razzies are lazzies, are all bloops lazzies?|Yes|No;Only some;Cannot tell|Each group sits inside the next.
+2|How many months of the year have at least 28 days?|12|1;2;6|Every month has at least 28.
+3|A bat and ball cost £1.10. The bat costs £1 more than the ball. How much is the ball?|5p|10p;1p;15p|The bat is £1.05.
+3|What comes next: J, F, M, A, M?|J|A;S;N|The months: June is next.

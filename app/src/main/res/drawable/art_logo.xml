@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+    <path android:pathData="M46,14 C38,8 26,11 24,20 C14,20 8,29 12,38 C4,43 4,56 12,61 C9,71 17,80 27,78 C29,87 40,90 47,84 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="10" android:endX="50" android:endY="90" android:startColor="#38D6FF" android:endColor="#4C63FF" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M54,14 C62,8 74,11 76,20 C86,20 92,29 88,38 C96,43 96,56 88,61 C91,71 83,80 73,78 C71,87 60,90 53,84 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="50" android:startY="10" android:endX="100" android:endY="90" android:startColor="#B56BFF" android:endColor="#FF4FB0" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M24,22 Q34,24 33,34 M13,40 Q24,38 27,47 Q30,55 22,58 M28,76 Q28,66 39,66 M38,18 Q36,26 44,30" android:fillAlpha="0.75" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:strokeAlpha="0.75" />
+    <path android:pathData="M76,22 Q66,24 67,34 M87,40 Q76,38 73,47 Q70,55 78,58 M72,76 Q72,66 61,66 M62,18 Q64,26 56,30" android:fillAlpha="0.75" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:strokeAlpha="0.75" />
+    <path android:pathData="M60,2 L31,55 L47,55 L38,98 L71,41 L53,41 Z" android:strokeColor="#1B0B45" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="40" android:startY="0" android:endX="60" android:endY="100" android:startColor="#FFF27A" android:endColor="#FF9D1E" />
+        </aapt:attr>
+    </path>
+</vector>

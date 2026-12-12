@@ -1,0 +1,82 @@
+!pack adult-c
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ general 5
+1|Which is the odd one out: oak, ash, beech or daffodil?|Daffodil|Oak;Ash;Beech|The others are trees.
+1|What is the opposite of "nocturnal"?|Diurnal|Dormant;Seasonal;Nomadic|Diurnal animals are active by day.
+1|How many cards are in a standard deck, without jokers?|52|48;54;56|There are four suits of thirteen.
+2|What is the international distress signal in Morse code?|SOS|MAYDAY;PAN;HELP|Three dots, three dashes, three dots.
+2|Which gemstone is traditionally the birthstone for April?|Diamond|Emerald;Sapphire;Opal|Emerald is May's.
+2|What is measured on the Beaufort scale?|Wind force|Earthquake size;Rainfall;Heat|It runs from 0 to 12.
+2|What do the letters "e.g." stand for, in Latin?|Exempli gratia|Ergo gratis;Et gratia;Exemplum generis|It means "for the sake of example".
+3|What is the name for a word formed from the letters of another word?|Anagram|Acronym;Antonym;Palindrome|"Listen" and "silent" are a pair.
+3|Which is the smallest unit of these: metre, micrometre, nanometre or millimetre?|Nanometre|Micrometre;Millimetre;Metre|A nanometre is a billionth of a metre.
+@ science 5
+1|Which layer of the atmosphere absorbs most of the Sun's ultraviolet light?|Ozone layer|Ionosphere;Cloud layer;Magnetosphere|It sits in the stratosphere.
+1|What is the main gas in natural gas?|Methane|Propane;Butane;Hydrogen|Its formula is CH4.
+2|What is the chemical symbol for lead?|Pb|Ld;Le;Pl|From the Latin plumbum.
+2|Which organ is affected by hepatitis?|Liver|Kidney;Lung;Heart|"Hepar" is Greek for liver.
+2|What is the name for animals with backbones?|Vertebrates|Invertebrates;Arthropods;Molluscs|Fish, birds and mammals are all vertebrates.
+2|What type of wave is sound?|Longitudinal|Transverse;Electromagnetic;Standing only|It travels as squeezes and stretches.
+3|What is the name of the effect behind the change in pitch of a passing siren?|Doppler effect|Coriolis effect;Faraday effect;Photoelectric effect|The waves bunch up as it approaches.
+3|Which acid is the main one found in the stomach?|Hydrochloric acid|Sulphuric acid;Citric acid;Nitric acid|It helps digest food.
+3|What is the chemical symbol for tungsten?|W|Tu;Tg;Tn|W comes from its other name, wolfram.
+@ history 5
+1|Which city was destroyed by the eruption of Vesuvius in AD 79?|Pompeii|Sparta;Carthage;Troy|Herculaneum was buried too.
+1|What was the name of the period of bombing raids on Britain in 1940 and 1941?|The Blitz|The Phoney War;D-Day;The Dunkirk Spirit|London was hit night after night.
+2|What was the codename for the Allied landings in Normandy on D-Day?|Operation Overlord|Operation Dynamo;Operation Barbarossa;Operation Market Garden|Dynamo was the Dunkirk evacuation.
+2|Which explorer led the first expedition to reach the South Pole?|Roald Amundsen|Robert Scott;Ernest Shackleton;Vivian Fuchs|He arrived in December 1911.
+2|Who was Lord Protector of England in the 1650s?|Oliver Cromwell|Thomas Cromwell;John Pym;Thomas Fairfax|He died in 1658.
+3|In which century was the Black Death's great outbreak in Europe?|14th|12th;16th;17th|It reached England in 1348.
+3|Which queen led the Iceni against the Romans?|Boudica|Cartimandua;Aethelflaed;Matilda|Her revolt was around AD 60.
+3|In what year did women in the UK gain the vote on the same terms as men?|1928|1918;1945;1903|1918 gave it to some women over 30.
+3|Which battle in 1805 cost Admiral Nelson his life?|Trafalgar|The Nile;Copenhagen;Jutland|His column stands in London.
+@ geography 5
+1|Which is the smallest of the four UK nations by area?|Northern Ireland|Wales;Scotland;England|Wales is larger.
+1|What is the capital of Austria?|Vienna|Salzburg;Innsbruck;Zurich|It lies on the Danube.
+2|Which US state is the largest by area?|Alaska|Texas;California;Montana|It is more than twice the size of Texas.
+2|What is the capital of Morocco?|Rabat|Casablanca;Marrakech;Fez|Casablanca is the largest city.
+2|What is the capital of Vietnam?|Hanoi|Ho Chi Minh City;Da Nang;Hue|Ho Chi Minh City is larger.
+2|Which city stands on two continents, Europe and Asia?|Istanbul|Cairo;Moscow;Athens|The Bosphorus divides it.
+3|What is the capital of Myanmar?|Naypyidaw|Yangon;Mandalay;Bagan|It became the capital in the 2000s.
+3|Which country is completely surrounded by South Africa?|Lesotho|Eswatini;Botswana;Namibia|Eswatini also borders Mozambique.
+3|Which is the largest island in the Mediterranean?|Sicily|Sardinia;Cyprus;Crete|It sits off the toe of Italy.
+@ maths 5
+1|What is one quarter plus one eighth?|3/8|2/12;1/6;2/8|A quarter is two eighths.
+2|What is the next square number after 64?|81|72;100;80|9 squared.
+2|How many minutes are there in three and three-quarter hours?|225|215;235;375|3 × 60 is 180, plus 45.
+3|What is 999 × 7?|6,993|6,893;7,003;6,997|7,000 take away 7.
+3|A car uses 5 litres of fuel per 100 km. How much for 260 km?|13 litres|12 litres;14 litres;15 litres|2.6 × 5.
+@ screen 5
+1|Which animated family lives in Springfield?|The Simpsons|The Griffins;The Flintstones;The Jetsons|The show began in 1989.
+2|Which actress played the nanny Mary Poppins in 1964?|Julie Andrews|Audrey Hepburn;Angela Lansbury;Deborah Kerr|She won an Oscar for it.
+2|Which quiz show is famous for the phrase "I've started so I'll finish"?|Mastermind|University Challenge;The Chase;Pointless|Magnus Magnusson first hosted it.
+3|Which film trilogy was directed by Peter Jackson and filmed in New Zealand?|The Lord of the Rings|The Matrix;The Godfather;Pirates of the Caribbean|It was based on Tolkien's book.
+@ music 5
+1|Which band performed Bohemian Rhapsody?|Queen|The Who;Genesis;Muse|It was released in 1975.
+2|Which singer's real name is Reginald Dwight?|Elton John|Cliff Richard;Sting;Rod Stewart|Sting's real name is Gordon Sumner.
+2|Which instrument does a percussionist strike that is tuned with pedals?|Timpani|Snare drum;Cymbals;Triangle|Also called kettle drums.
+3|Which decade saw the first UK official singles chart?|1950s|1930s;1940s;1960s|It began in 1952.
+@ sports 5
+1|In golf, what is one shot under par called?|Birdie|Eagle;Bogey;Albatross|Two under is an eagle.
+2|In boxing, what is the heaviest weight division called?|Heavyweight|Cruiserweight;Middleweight;Welterweight|There is no upper limit.
+3|Which horse won the Grand National three times in the 1970s?|Red Rum|Shergar;Desert Orchid;Arkle|He won in 1973, 1974 and 1977.
+@ food 5
+1|Which vegetable is used to make sauerkraut?|Cabbage|Turnip;Beetroot;Leek|It is finely shredded and fermented.
+2|Which cheese is traditionally used on a pizza Margherita?|Mozzarella|Cheddar;Feta;Gruyère|It shares the plate with tomato and basil.
+3|What is the main ingredient of a meringue, along with sugar?|Egg white|Egg yolk;Cream;Flour|Air is whisked into it.
+@ everyday 5
+1|What does a flashing amber light at a UK pelican crossing mean for drivers?|Give way to people crossing|Speed up;Stop for a full minute;The lights are broken|Go only if the crossing is clear.
+2|Which UK organisation collects Vehicle Excise Duty?|DVLA|DVSA;HMRC only;Highways England|People often call it road tax.
+3|On a UK plug, what colour is the earth wire?|Green and yellow|Blue;Brown;Black|Brown is live and blue is neutral.
+@ animals 5
+2|Which tiny bird is famous for flying backwards?|Hummingbird|Swift;Kestrel;Kingfisher|Its wings move in a figure of eight.
+3|What is a badger's home called?|Sett|Drey;Holt;Form|A drey belongs to a squirrel.
+@ tech 5
+1|Which key combination usually copies selected text in Windows?|Ctrl + C|Ctrl + V;Ctrl + X;Alt + C|Ctrl + V pastes.
+2|What does "PDF" stand for?|Portable Document Format|Printed Data File;Public Document Folder;Page Design Form|It keeps the layout the same everywhere.
+3|What does "URL" stand for?|Uniform Resource Locator|Universal Reference Link;United Routing Line;User Request Log|It is a web address.
+@ books 5
+1|Who wrote the novel Dracula?|Bram Stoker|Mary Shelley;Edgar Allan Poe;Wilkie Collins|It was published in 1897.
+2|Who wrote Great Expectations?|Charles Dickens|Anthony Trollope;Thomas Hardy;George Eliot|Pip is the hero.
+3|Who wrote the poem "Daffodils"?|William Wordsworth|John Keats;Lord Byron;William Blake|He was a Lake District poet.

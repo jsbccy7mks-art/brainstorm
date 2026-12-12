@@ -1,0 +1,101 @@
+!pack adult-a
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ general 5
+1|How many sides does a heptagon have?|7|6;8;9|"Hepta" is Greek for seven.
+1|What is the currency of Switzerland?|Swiss franc|Euro;Krone;Florin|Switzerland is not in the eurozone.
+1|What is the traditional gift for a 25th wedding anniversary?|Silver|Gold;Pearl;Ruby|Gold marks 50 years.
+1|Which colour is traditionally produced by mixing cyan and yellow inks?|Green|Orange;Violet;Brown|Printers use cyan, magenta, yellow and black.
+2|What is the study of flags called?|Vexillology|Heraldry;Numismatics;Philately|It comes from the Latin vexillum.
+2|What does a numismatist collect?|Coins|Stamps;Butterflies;Postcards|Stamp collectors are philatelists.
+2|Which is the NATO phonetic alphabet word for the letter P?|Papa|Peter;Pilot;Panama|Q is Quebec.
+2|What is the traditional gift for a 40th wedding anniversary?|Ruby|Emerald;Sapphire;Pearl|Sapphire marks 45 years.
+2|In the UK, which animal appears with the lion on the royal coat of arms?|Unicorn|Dragon;Eagle;Stag|The unicorn represents Scotland.
+3|What is the collective noun for a group of jellyfish?|A smack|A shoal;A bloom of eels;A drift of nets|"Bloom" is also used for large numbers.
+3|Which number is represented by the Roman numerals MCMXC?|1990|1890;1910;1980|M is 1000, CM 900 and XC 90.
+3|What is the only number whose letters are in alphabetical order in English?|Forty|Eight;Six;One|F, O, R, T, Y.
+3|What is the dot over a lowercase i or j called?|Tittle|Serif;Diacritic jot;Cedilla|It is where "to a T" may come from.
+@ science 5
+1|What is the chemical symbol for iron?|Fe|Ir;In;I|Fe comes from the Latin ferrum.
+1|Which vitamin does skin make in sunlight?|Vitamin D|Vitamin A;Vitamin C;Vitamin K|It helps the body absorb calcium.
+1|What is the hardest natural material on the Mohs scale?|Diamond|Quartz;Topaz;Corundum|Diamond scores 10.
+1|How many chambers does a human heart have?|4|2;3;6|Two atria and two ventricles.
+2|Which element has the symbol Sn?|Tin|Silver;Antimony;Selenium|Sn is from the Latin stannum.
+2|What is the SI unit of energy?|Joule|Watt;Newton;Calorie|A watt is one joule per second.
+2|Which gland produces insulin?|Pancreas|Thyroid;Adrenal;Pituitary|Insulin lowers blood sugar.
+2|What is the longest bone in the human body?|Femur|Tibia;Humerus;Fibula|It is the thigh bone.
+2|Which scientist discovered penicillin in 1928?|Alexander Fleming|Joseph Lister;Howard Florey;Edward Jenner|He noticed mould killing bacteria.
+2|What is the chemical name for table salt?|Sodium chloride|Sodium bicarbonate;Potassium nitrate;Calcium carbonate|Its formula is NaCl.
+3|Which element has the highest electrical conductivity at room temperature?|Silver|Copper;Gold;Aluminium|Copper is used more because it is cheaper.
+3|Who is credited with discovering the structure of DNA with Watson, using X-ray images by Rosalind Franklin?|Francis Crick|Linus Pauling;Louis Pasteur;Gregor Mendel|Their model was published in 1953.
+3|What is the approximate value of Avogadro's number?|6.02 × 10²³|3.14 × 10⁸;9.81 × 10³;1.60 × 10⁻¹⁹|It counts particles in one mole.
+3|Which is the smallest bone in the human body?|Stapes|Incus;Malleus;Coccyx|It is in the middle ear.
+3|What is the study of fungi called?|Mycology|Phycology;Entomology;Virology|Phycology is the study of algae.
+3|Which noble gas is used in most signs that glow reddish-orange?|Neon|Argon;Xenon;Krypton|Other gases give other colours.
+3|Absolute zero is approximately what temperature in Celsius?|−273|−100;−373;−459|−459 is the Fahrenheit figure.
+@ space 5
+1|Which planet is often called Earth's twin?|Venus|Mars;Mercury;Neptune|It is similar in size and mass.
+2|What is the largest moon in the solar system?|Ganymede|Titan;Callisto;Our Moon|It orbits Jupiter and is bigger than Mercury.
+2|In which year did humans first land on the Moon?|1969|1961;1965;1972|Apollo 11 landed that July.
+2|Which NASA probe became the first to reach interstellar space?|Voyager 1|Pioneer 10;New Horizons;Cassini|It launched in 1977.
+3|What are the two moons of Mars?|Phobos and Deimos|Titan and Rhea;Io and Europa;Oberon and Ariel|Their names mean fear and dread.
+3|Which galaxy is the nearest large neighbour of the Milky Way?|Andromeda|Triangulum;Whirlpool;Sombrero|It is about 2.5 million light years away.
+3|Who was the first British astronaut in space, in 1991?|Helen Sharman|Tim Peake;Michael Foale;Piers Sellers|She visited the Mir space station.
+@ maths 5
+1|What is 17 × 6?|102|96;112;104|17 × 5 is 85, plus 17.
+1|What is 15% of £60?|£9|£6;£12;£15|10% is £6 and 5% is £3.
+1|What is the square root of 225?|15|13;25;14|15 × 15 = 225.
+2|What is 13 squared minus 12 squared?|25|1;24;13|169 − 144.
+2|A train travels 150 miles in 2 hours 30 minutes. What is its average speed?|60 mph|55 mph;65 mph;75 mph|150 ÷ 2.5.
+2|What is 3/8 of 640?|240|210;256;270|640 ÷ 8 is 80, times 3.
+2|What is the next number: 2, 6, 12, 20, 30?|42|36;40;44|The gaps grow by two each time.
+2|How many seconds are there in a day?|86,400|3,600;64,800;100,000|60 × 60 × 24.
+3|A price rises by 20% and then falls by 20%. What is the overall change?|4% lower|No change;4% higher;2% lower|1.2 × 0.8 = 0.96.
+3|How many different ways can four people stand in a line?|24|8;12;16|4 × 3 × 2 × 1.
+3|What is the sum of all the whole numbers from 1 to 100?|5,050|5,000;5,500;10,100|50 pairs, each adding to 101.
+3|What is the probability of getting two heads from two fair coin tosses?|1/4|1/2;1/3;3/4|One of four equally likely results.
+@ geography 5
+1|What is the capital of Norway?|Oslo|Bergen;Stockholm;Copenhagen|Oslo sits at the head of a fjord.
+1|Which English county is Land's End in?|Cornwall|Devon;Dorset;Kent|It is the westernmost tip of mainland England.
+1|Which river forms much of the border between Devon and Cornwall?|Tamar|Exe;Fal;Dart|The Tamar flows into Plymouth Sound.
+2|What is the capital of Iceland?|Reykjavík|Akureyri;Tórshavn;Nuuk|It is the most northerly capital of a sovereign state.
+2|Which is the largest lake in the UK by area?|Lough Neagh|Loch Lomond;Windermere;Loch Ness|It is in Northern Ireland.
+2|What is the capital of Peru?|Lima|Cusco;Quito;La Paz|Lima is on the Pacific coast.
+2|Which country is made up of more than 17,000 islands?|Indonesia|Philippines;Japan;Greece|It straddles the equator.
+2|Which river flows through Budapest?|Danube|Rhine;Vltava;Elbe|It separates Buda from Pest.
+2|What is the capital of Thailand?|Bangkok|Phuket;Hanoi;Manila|Its Thai name is Krung Thep.
+3|What is the capital of Mongolia?|Ulaanbaatar|Astana;Tashkent;Thimphu|It is one of the coldest capitals.
+3|Which country has the most natural lakes?|Canada|Russia;Finland;United States|It holds a huge share of the world's lakes.
+3|Which is the only sea with no land coastline?|Sargasso Sea|Coral Sea;Arabian Sea;Weddell Sea|It is bounded by ocean currents.
+3|What is the capital of Bhutan?|Thimphu|Kathmandu;Dhaka;Vientiane|Bhutan is in the eastern Himalayas.
+3|Which two countries share the longest land border?|Canada and the United States|Russia and Kazakhstan;Argentina and Chile;China and Mongolia|It is nearly 9,000 km long.
+3|Which is the highest capital city in the world, in terms of government seat?|La Paz|Quito;Bogotá;Addis Ababa|It is over 3,500 metres up.
+@ history 5
+1|Who was the first Tudor queen to rule England in her own right?|Mary I|Elizabeth I;Anne Boleyn;Matilda|She came to the throne in 1553.
+1|In which year did the Titanic sink?|1912|1905;1915;1923|It struck an iceberg in April.
+1|Which emperor was defeated at Waterloo?|Napoleon|Nicholas I;Franz Joseph;Kaiser Wilhelm|The battle was in 1815.
+1|In what year did Elizabeth II become queen?|1952|1945;1956;1960|Her coronation followed in 1953.
+2|Who was the first President of the United States?|George Washington|Thomas Jefferson;John Adams;Benjamin Franklin|He took office in 1789.
+2|Which Scottish king won the Battle of Bannockburn in 1314?|Robert the Bruce|William Wallace;David II;Macbeth|He defeated Edward II.
+2|Who became the UK's first female prime minister?|Margaret Thatcher|Theresa May;Barbara Castle;Liz Truss|She took office in 1979.
+2|The Wars of the Roses were fought between which two houses?|York and Lancaster|Tudor and Stuart;Windsor and Hanover;Percy and Neville only|The red and white roses are their symbols.
+2|In which year did Britain decimalise its currency?|1971|1966;1973;1980|Decimal Day was 15 February.
+3|In which year was the Battle of Agincourt?|1415|1346;1485;1314|Henry V's army won.
+3|Who was the last Tsar of Russia?|Nicholas II|Alexander III;Ivan VI;Peter III|He abdicated in 1917.
+3|Which treaty formally ended the First World War with Germany?|Treaty of Versailles|Treaty of Utrecht;Treaty of Paris;Treaty of Rome|It was signed in 1919.
+3|Who was the only British prime minister to be assassinated?|Spencer Perceval|William Pitt;Robert Peel;Lord Palmerston|He was shot in the Commons lobby in 1812.
+3|Which English king was executed in 1649?|Charles I|James II;Charles II;Richard II|A republic followed.
+3|The Rosetta Stone helped scholars decipher which script?|Egyptian hieroglyphs|Linear A;Norse runes;Cuneiform only|Champollion made the breakthrough in the 1820s.
+@ geography 5
+1|Which city is known as the Big Apple?|New York|Chicago;Los Angeles;Boston|The nickname became popular in the 1920s.
+2|Which desert covers much of southern Mongolia and northern China?|Gobi|Atacama;Namib;Thar|It is a cold desert.
+@ logic 5
+1|What comes next: 100, 95, 85, 70?|50|55;60;45|The steps are 5, 10, 15, then 20.
+1|Which word is the odd one out?|Violin|Flute;Clarinet;Oboe|The others are woodwind.
+2|Some months have 31 days, some 30. How many have exactly 30?|4|5;6;7|April, June, September and November.
+2|If you overtake the person in second place, what place are you in?|Second|First;Third;Last|You take their place.
+2|What comes next: M, V, E, M, J, S, U?|N|P;M;E|The planets in order from the Sun.
+3|A father is three times his daughter's age. In 12 years he will be twice her age. How old is she now?|12|10;14;16|36 and 12 become 48 and 24.
+3|You fill a 5 litre jug, then fill a 3 litre jug from it. How much is left in the 5?|2 litres|1 litre;3 litres;4 litres|5 take away 3 leaves 2.
+3|What number comes next: 3, 7, 15, 31?|63|47;62;55|Double and add one.
+3|How many squares of any size are on a standard chessboard?|204|64;128;196|Add the squares from 1² to 8².

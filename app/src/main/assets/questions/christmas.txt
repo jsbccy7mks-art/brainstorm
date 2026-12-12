@@ -1,0 +1,76 @@
+!pack christmas
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ christmas 0
+1|Who brings presents on Christmas Eve?|🎅 Father Christmas|🐰 Easter Bunny;🧚 Tooth Fairy;🧙 A wizard|He is also called Santa Claus.
+1|What colour is Father Christmas's coat?|🔴 Red|🔵 Blue;🟢 Green;🟣 Purple|It has a fluffy white trim.
+1|Which animals pull Santa's sleigh?|🦌 Reindeer|🐕 Dogs;🐎 Horses;🐄 Cows|Reindeer live in cold northern lands.
+1|What do we decorate at Christmas?|🎄 Tree|🚗 Car;🥕 Carrot;👟 Shoe|Baubles and lights make it sparkle.
+1|What goes on the very top of many Christmas trees?|⭐ Star|🍌 Banana;🧦 Sock;🥄 Spoon|Some people put an angel there.
+1|Who is made of snow and often has a carrot nose?|⛄ Snowman|🎅 Santa;🦌 Reindeer;🐧 Penguin|Roll big balls of snow to make one.
+1|What do you hang up for presents?|🧦 Stocking|👟 Shoe;🧢 Hat;🧤 Glove|Leave it where Santa can find it.
+2|What is the name of the reindeer with a red nose?|Rudolph|Dasher;Comet;Blitzen|His nose lights the way.
+2|What might you leave out for Santa's reindeer?|🥕 Carrot|🧀 Cheese;🍕 Pizza;🍬 Sweets|Reindeer like a crunchy snack.
+2|What do you pull apart with a bang at Christmas dinner?|Cracker|Balloon;Parcel;Curtain|There is often a paper hat inside.
+2|Where does Santa usually come in, in stories?|Chimney|Drain;Fridge;Letterbox|Down he goes!
+2|What date is Christmas Day?|25 December|1 January;31 October;14 February|It is celebrated every year.
+3|Who helps Santa make toys?|Elves|Pirates;Robots;Mermaids|They work at the North Pole.
+3|What was the name of Jesus's mother in the Christmas story?|Mary|Martha;Sarah;Ruth|She travelled to Bethlehem with Joseph.
+@ christmas 1
+1|In which town was Jesus born, in the Christmas story?|Bethlehem|Nazareth;Jerusalem;Rome|Mary and Joseph travelled there.
+1|What do people wear from a Christmas cracker?|Paper crown|Scarf;Mask;Cape|It rarely fits!
+2|Who visited the baby Jesus after following a star?|The wise men|The elves;The soldiers;The fishermen|They brought gifts.
+2|What plant with white berries do people kiss under?|Mistletoe|Holly;Ivy;Fir|Holly has red berries.
+2|What is the day after Christmas called in the UK?|Boxing Day|New Year's Day;Parcel Day;Bonus Day|It is on 26 December.
+2|What is the last day of the year called?|New Year's Eve|Christmas Eve;Twelfth Night;Boxing Day|It is 31 December.
+3|Which small green vegetable is often served with Christmas dinner?|Brussels sprout|Courgette;Cucumber;Pepper|They look like tiny cabbages.
+3|What does a child open each day before Christmas, to count down?|Advent calendar|Atlas;Cracker;Stocking|It usually starts on 1 December.
+@ christmas 2
+1|What is the traditional roast bird for a modern British Christmas dinner?|Turkey|Chicken;Pheasant;Pigeon|Goose used to be more common.
+1|Which grumpy character stole Christmas in Dr. Seuss's story?|The Grinch|Scrooge;Jack Frost;The Lorax|His heart grew by the end.
+2|Who is the miser in A Christmas Carol?|Scrooge|Marley;Fagin;Grinch|Three spirits visit him.
+2|What were the three gifts of the wise men?|Gold, frankincense and myrrh|Gold, silver and bronze;Toys, sweets and coins;Bread, wine and oil|Myrrh is a fragrant resin.
+2|How many days of Christmas are in the well-known carol?|12|7;10;24|The first gift is a partridge in a pear tree.
+3|What are Christmas songs sung door to door called?|Carols|Ballads;Chants;Lullabies|Singers go "carolling".
+3|What is the flaming dessert served at Christmas in Britain?|Christmas pudding|Trifle;Yule log;Mince pie|Brandy is poured over and lit.
+@ christmas 3
+1|What is the night before Christmas Day called?|Christmas Eve|Twelfth Night;Boxing Night;Advent|It is on 24 December.
+2|Which country traditionally gives London the Trafalgar Square Christmas tree?|Norway|Sweden;Denmark;Finland|It is a thank you for wartime support.
+2|What is inside a traditional British mince pie today?|Dried fruit filling|Minced beef;Cheese;Cream only|Old recipes did include meat.
+3|Which saint is the figure of Santa Claus largely based on?|Saint Nicholas|Saint Patrick;Saint George;Saint Francis|His feast day is 6 December.
+3|On what date does Twelfth Night usually fall in England?|5 January|1 January;12 December;31 January|Decorations traditionally come down by then.
+@ christmas 4
+1|What is a Yule log usually, as eaten today?|A chocolate roll cake|A fruit loaf;A cheese;A pastry pie|It is shaped to look like wood.
+2|In which 1990 film is a boy left behind when his family flies to Paris?|Home Alone|Elf;The Santa Clause;Jingle All the Way|Kevin defends the house.
+2|What is the name of the period leading up to Christmas in the Christian calendar?|Advent|Lent;Epiphany;Pentecost|It begins four Sundays before Christmas.
+3|Which monarch gave the first televised royal Christmas message, in 1957?|Elizabeth II|George VI;George V;Edward VIII|The first radio one was in 1932.
+@ christmas 5
+1|Which drink of hot spiced red wine is popular at Christmas?|Mulled wine|Sangria;Port;Eggnog|Cinnamon and cloves flavour it.
+1|In the film Elf, what is Buddy's job at the start?|Making toys with the elves|Delivering post;Selling trees;Looking after reindeer|He then travels to New York.
+2|What is the surname of the clerk who works for Scrooge?|Cratchit|Fezziwig;Marley;Pickwick|Tiny Tim is his son.
+2|What is the name of Scrooge's dead business partner?|Jacob Marley|Bob Cratchit;Fezziwig;Fred|Marley appears in chains.
+2|Which Prince is often credited with popularising the Christmas tree in Britain?|Prince Albert|Prince Regent;Prince Rupert;Prince Edward|Queen Victoria's husband came from Germany.
+2|In which country did the Christmas market tradition mainly begin?|Germany|Spain;Australia;Japan|German markets date back centuries.
+3|Which Christian feast on 6 January marks the visit of the Magi?|Epiphany|Candlemas;Ascension;Michaelmas|It follows Twelfth Night.
+3|What did a British confectioner, Tom Smith, invent in the 1840s?|The Christmas cracker|The Advent calendar;Tinsel;The Christmas card|The bang was added later.
+3|Who is credited with commissioning the first commercial Christmas card in 1843?|Henry Cole|Rowland Hill;Tom Smith;John Cadbury|John Callcott Horsley designed it.
+3|In Frank Capra's 1946 festive film, what is the hero's name?|George Bailey|Harry Bailey;Clarence Odbody;Sam Wainwright|The film is It's a Wonderful Life.
+@ christmas 0
+1|Which one is something we see at Christmas?|🎁 Present|🏖️ Sandcastle;🌻 Sunflower;🪁 Kite|Presents are wrapped in bright paper.
+2|What do you use to wrap a present?|🎁 Wrapping paper|🧦 Socks;🍞 Bread;🍃 Leaves|Sticky tape holds it together.
+2|What noise do sleigh bells make?|🔔 Jingle|Moo;Splash;Beep|Jingle all the way!
+@ christmas 1
+1|In the film The Snowman, what do the boy and the Snowman do at night?|Fly through the sky|Go fishing;Bake a cake;Play football|They soar over the snowy countryside.
+3|Where is Santa's home often said to be?|The North Pole|The desert;The jungle;The Moon|Some say Lapland.
+3|What do people often build outside when it snows?|A snowman|A sandcastle;A campfire;A treehouse|Don't forget the carrot.
+@ christmas 2
+2|What is the name of the Christmas tree's traditional sparkly strands?|Tinsel|Ribbon;Bunting;Confetti|It comes in many colours.
+3|What is eggnog's main ingredient, along with eggs?|Milk|Orange juice;Vinegar;Tea|It is often spiced with nutmeg.
+@ christmas 3
+2|What Italian sweet bread is popular at Christmas and shaped like a tall dome?|Panettone|Focaccia;Ciabatta;Brioche loaf|It comes from Milan.
+3|Which plant with red leaf-like bracts is a popular Christmas houseplant?|Poinsettia|Orchid;Geranium;Camellia|It comes originally from Mexico.
+@ christmas 5
+2|In which country did the carol Silent Night originate?|Austria|England;France;Norway|It was first sung in 1818.
+2|Which Band Aid charity single topped the UK chart at Christmas 1984?|Do They Know It's Christmas?|Last Christmas;Mistletoe and Wine;Stay Another Day|Bob Geldof and Midge Ure wrote it.
+3|Which Wham! song was released at Christmas 1984 and reached number one decades later?|Last Christmas|Club Tropicana;Freedom;Wake Me Up|It finally topped the chart in 2021.
+3|In Sweden, which saint's day on 13 December is marked with candles?|Saint Lucia|Saint Agnes;Saint Clare;Saint Brigid|A girl wears a crown of candles.

@@ -1,0 +1,85 @@
+!pack youth
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ general 4
+1|What does the acronym "UN" stand for?|United Nations|Universal Network;United Neighbours;Union of Nations|It was founded in 1945.
+1|Which is the currency of Japan?|Yen|Won;Yuan;Ringgit|Won is used in Korea.
+2|What is the fear of spiders called?|Arachnophobia|Agoraphobia;Claustrophobia;Acrophobia|Acrophobia is a fear of heights.
+2|What is the minimum age to vote in a UK general election?|18|16;17;21|It was lowered from 21 in 1969.
+3|What is a palindrome?|A word that reads the same backwards|A word with no vowels;Two words that rhyme;A word with two meanings|"Level" is one example.
+@ science 4
+1|What is the chemical symbol for potassium?|K|P;Po;Pt|K comes from the Latin kalium.
+1|What is the unit of electrical resistance?|Ohm|Volt;Ampere;Coulomb|Its symbol is Ω.
+2|Which blood type is known as the universal red cell donor?|O negative|AB positive;A positive;B negative|AB positive can receive from anyone.
+2|What is the process of a solid turning straight into a gas?|Sublimation|Condensation;Evaporation;Deposition|Dry ice does this.
+2|Which molecule carries genetic information in humans?|DNA|ATP;Insulin;Glucose|It forms a double helix.
+3|What is the name for a substance that speeds up a reaction without being used up?|Catalyst|Reagent;Solvent;Precipitate|Enzymes are biological catalysts.
+3|Which part of the brain is mainly responsible for balance and coordination?|Cerebellum|Cerebrum;Medulla;Hypothalamus|It sits at the back of the head.
+3|What is Newton's third law about?|Equal and opposite reactions|Gravity between planets;Objects at rest;Force equals mass times speed|Forces come in pairs.
+3|Which subatomic particle has no electric charge?|Neutron|Proton;Electron;Positron|It sits in the nucleus.
+@ space 4
+1|Which planet has a feature called the Great Red Spot?|Jupiter|Mars;Saturn;Neptune|It is a giant storm.
+2|What is at the centre of our galaxy?|A supermassive black hole|A giant planet;A second Sun;A comet|It is called Sagittarius A*.
+3|Which is Saturn's largest moon?|Titan|Europa;Io;Ganymede|Titan has a thick atmosphere.
+@ maths 4
+1|What is 7/8 as a decimal?|0.875|0.78;0.87;0.925|One eighth is 0.125.
+1|What is the next prime number after 31?|37|33;35;39|33, 35 and 39 all have factors.
+2|If f(x) = 2x² − 3, what is f(4)?|29|13;61;5|2 × 16 is 32, minus 3.
+2|How many degrees are the interior angles of a pentagon in total?|540|360;450;720|(5 − 2) × 180.
+2|What is the probability of rolling an even number on a fair six-sided die?|1/2|1/3;1/6;2/3|Three of the six faces are even.
+3|A right-angled triangle has shorter sides of 9 and 12. How long is the longest side?|15|17;21;14|81 + 144 = 225.
+3|What is 3⁴ − 4³?|17|0;7;25|81 minus 64.
+3|£200 grows by 10% a year. What is it worth after 2 years?|£242|£240;£220;£244|10% of £220 is £22.
+@ geography 4
+1|What is the capital of Portugal?|Lisbon|Porto;Faro;Madrid|It sits on the Tagus estuary.
+1|Which country has the largest population in Africa?|Nigeria|Egypt;South Africa;Ethiopia|It has well over 200 million people.
+2|What is the capital of Switzerland, in practice?|Bern|Zurich;Geneva;Basel|Bern is called the federal city.
+2|Which is the deepest ocean trench?|Mariana Trench|Java Trench;Tonga Trench;Puerto Rico Trench|It is in the western Pacific.
+3|What is the capital of Kazakhstan?|Astana|Almaty;Tashkent;Bishkek|The city was called Nur-Sultan from 2019 to 2022.
+3|Which country is both in the Alps and has the capital Ljubljana?|Slovenia|Slovakia;Austria;Croatia|Lake Bled is there.
+3|Which African lake is the largest by area?|Lake Victoria|Lake Tanganyika;Lake Malawi;Lake Chad|It is shared by Uganda, Kenya and Tanzania.
+@ history 4
+1|Which English dynasty began with Henry VII?|Tudor|Stuart;Plantagenet;Windsor|He won at Bosworth in 1485.
+2|In which year was the Act of Union that created Great Britain?|1707|1603;1801;1660|It joined the parliaments of England and Scotland.
+2|Which revolution began with the storming of the Bastille?|French Revolution|American Revolution;Russian Revolution;Glorious Revolution|It happened in 1789.
+2|Which campaign group, led by Emmeline Pankhurst, fought for votes for women?|The suffragettes|The Chartists;The Luddites;The Levellers|The group was the WSPU.
+3|Who was Britain's prime minister when the NHS began in 1948?|Clement Attlee|Winston Churchill;Harold Macmillan;Anthony Eden|Aneurin Bevan was health minister.
+3|Which empire was ruled from Constantinople until 1453?|Byzantine|Persian;Mongol;Holy Roman|The Ottomans took the city.
+3|In which country did the Industrial Revolution begin?|Great Britain|France;Germany;United States|Steam power drove much of it.
+@ screen 4
+1|Which TV series features the fictional chemistry teacher Walter White?|Breaking Bad|Ozark;Dexter;The Wire|It ran from 2008 to 2013.
+2|Which film won the Oscar for Best Picture for 2019, the first non-English language winner?|Parasite|Roma;1917;Joker|Bong Joon-ho directed it.
+3|Who played Iron Man in the Marvel films?|Robert Downey Jr.|Chris Evans;Chris Hemsworth;Mark Ruffalo|His first Iron Man film was in 2008.
+@ music 4
+1|Which British singer released the albums 19, 21 and 25?|Adele|Amy Winehouse;Ellie Goulding;Florence Welch|The titles were her ages.
+2|Which band released the album Abbey Road?|The Beatles|Pink Floyd;The Kinks;Led Zeppelin|The cover shows a zebra crossing.
+3|How many semitones are there in an octave?|12|7;8;10|That counts every black and white key.
+@ tech 4
+1|What does "AI" stand for?|Artificial Intelligence|Automatic Internet;Advanced Interface;Applied Information|It covers many kinds of software.
+2|What does "RAM" stand for?|Random Access Memory|Rapid Action Memory;Read And Modify;Remote Access Mode|It is cleared when the power goes off.
+3|In computing, what is 1010 in binary as a decimal number?|10|8;12;5|8 + 2.
+3|Who is often described as the first computer programmer?|Ada Lovelace|Grace Hopper;Alan Turing;Charles Babbage|She wrote notes on Babbage's Analytical Engine.
+@ sports 4
+1|How many players are in a rugby union team?|15|11;13;7|Rugby league has 13.
+2|Which tennis Grand Slam is played on clay?|French Open|Wimbledon;US Open;Australian Open|It is held at Roland Garros.
+3|In snooker, what is the maximum break without fouls or free balls?|147|155;100;180|15 reds, 15 blacks and all the colours.
+@ football 4
+1|Which club has the nickname "The Gunners"?|Arsenal|Aston Villa;West Ham;Newcastle United|The club began at the Woolwich arsenal.
+2|What trophy do English clubs compete for that dates from 1871?|FA Cup|League Cup;Community Shield;Premier League|It is the oldest national football competition.
+3|In which year did the English Premier League begin?|1992|1988;1996;2000|It replaced the old First Division at the top.
+@ books 4
+1|Who wrote the dystopian novel Nineteen Eighty-Four?|George Orwell|Aldous Huxley;Ray Bradbury;H.G. Wells|Big Brother comes from it.
+2|Who wrote Pride and Prejudice?|Jane Austen|Charlotte Brontë;George Eliot;Elizabeth Gaskell|Elizabeth Bennet is the heroine.
+3|Which Shakespeare play features the characters Rosencrantz and Guildenstern?|Hamlet|Macbeth;Othello;King Lear|They are old friends of the prince.
+@ food 4
+1|Which country is feta cheese from?|Greece|Italy;Turkey;France|It is usually made from sheep's milk.
+3|What is the name of the Japanese paste made from fermented soya beans?|Miso|Wasabi;Tempura;Mirin|It is used in soup.
+@ landmarks 4
+1|In which city are the Spanish Steps?|Rome|Madrid;Seville;Valencia|They are named after the Spanish embassy nearby.
+2|In which country is Angkor Wat?|Cambodia|Thailand;Vietnam;Myanmar|It appears on the national flag.
+3|Which city is home to the Brandenburg Gate?|Berlin|Vienna;Munich;Prague|It became a symbol of reunification.
+@ logic 4
+1|What comes next: 1, 8, 27, 64?|125|100;81;128|They are cube numbers.
+2|A clock shows 3:00. What is the angle between the hands?|90 degrees|45 degrees;180 degrees;30 degrees|A quarter of the full circle.
+3|If it takes 5 machines 5 minutes to make 5 toys, how long do 100 machines take to make 100?|5 minutes|100 minutes;20 minutes;1 minute|Each machine makes one toy in 5 minutes.
+3|What comes next: O, T, T, F, F, S, S?|E|N;T;S|First letters of One, Two, Three and so on.

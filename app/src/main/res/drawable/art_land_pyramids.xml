@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp" android:height="120dp" android:viewportWidth="160" android:viewportHeight="120">
+    <path android:pathData="M0,0 L160,0 L160,120 L0,120 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="120" android:startColor="#2A1B6B" android:endColor="#E36BAE" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M119,28 A11,11 0 1,0 141,28 A11,11 0 1,0 119,28 Z" android:fillColor="#FFE9A8" />
+    <path android:pathData="M0,106 L160,106 L160,120 L0,120 Z" android:fillColor="#8A5A2A" />
+    <path android:pathData="M8,106 L56,34 L104,106 Z" android:fillColor="#E8B25A" />
+    <path android:pathData="M56,34 L104,106 L70,106 Z" android:fillColor="#B9823A" />
+    <path android:pathData="M78,106 L118,52 L158,106 Z" android:fillColor="#D9A04C" />
+    <path android:pathData="M118,52 L158,106 L128,106 Z" android:fillColor="#A66F2E" />
+    <path android:pathData="M0,106 L20,80 L40,106 Z" android:fillColor="#C78F3F" />
+</vector>

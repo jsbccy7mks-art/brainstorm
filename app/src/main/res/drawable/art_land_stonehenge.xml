@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp" android:height="120dp" android:viewportWidth="160" android:viewportHeight="120">
+    <path android:pathData="M0,0 L160,0 L160,120 L0,120 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="120" android:startColor="#2A1B6B" android:endColor="#E36BAE" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M119,28 A11,11 0 1,0 141,28 A11,11 0 1,0 119,28 Z" android:fillColor="#FFE9A8" />
+    <path android:pathData="M0,106 L160,106 L160,120 L0,120 Z" android:fillColor="#2E6B3A" />
+    <path android:pathData="M17,62 L24,62 A3,3 0 0,1 27,65 L27,103 A3,3 0 0,1 24,106 L17,106 A3,3 0 0,1 14,103 L14,65 A3,3 0 0,1 17,62 Z" android:fillColor="#A9A6B8" />
+    <path android:pathData="M39,62 L46,62 A3,3 0 0,1 49,65 L49,103 A3,3 0 0,1 46,106 L39,106 A3,3 0 0,1 36,103 L36,65 A3,3 0 0,1 39,62 Z" android:fillColor="#A9A6B8" />
+    <path android:pathData="M65,62 L72,62 A3,3 0 0,1 75,65 L75,103 A3,3 0 0,1 72,106 L65,106 A3,3 0 0,1 62,103 L62,65 A3,3 0 0,1 65,62 Z" android:fillColor="#A9A6B8" />
+    <path android:pathData="M87,62 L94,62 A3,3 0 0,1 97,65 L97,103 A3,3 0 0,1 94,106 L87,106 A3,3 0 0,1 84,103 L84,65 A3,3 0 0,1 87,62 Z" android:fillColor="#A9A6B8" />
+    <path android:pathData="M115,62 L122,62 A3,3 0 0,1 125,65 L125,103 A3,3 0 0,1 122,106 L115,106 A3,3 0 0,1 112,103 L112,65 A3,3 0 0,1 115,62 Z" android:fillColor="#A9A6B8" />
+    <path android:pathData="M135,62 L142,62 A3,3 0 0,1 145,65 L145,103 A3,3 0 0,1 142,106 L135,106 A3,3 0 0,1 132,103 L132,65 A3,3 0 0,1 135,62 Z" android:fillColor="#A9A6B8" />
+    <path android:pathData="M15,52 L49,52 A3,3 0 0,1 52,55 L52,60 A3,3 0 0,1 49,63 L15,63 A3,3 0 0,1 12,60 L12,55 A3,3 0 0,1 15,52 Z" android:fillColor="#86839A" />
+    <path android:pathData="M62,52 L97,52 A3,3 0 0,1 100,55 L100,60 A3,3 0 0,1 97,63 L62,63 A3,3 0 0,1 59,60 L59,55 A3,3 0 0,1 62,52 Z" android:fillColor="#86839A" />
+    <path android:pathData="M113,52 L144,52 A3,3 0 0,1 147,55 L147,60 A3,3 0 0,1 144,63 L113,63 A3,3 0 0,1 110,60 L110,55 A3,3 0 0,1 113,52 Z" android:fillColor="#86839A" />
+    <path android:pathData="M54,88 L58,88 A2,2 0 0,1 60,90 L60,104 A2,2 0 0,1 58,106 L54,106 A2,2 0 0,1 52,104 L52,90 A2,2 0 0,1 54,88 Z" android:fillColor="#86839A" />
+</vector>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp" android:height="120dp" android:viewportWidth="160" android:viewportHeight="120">
+    <path android:pathData="M0,0 L160,0 L160,120 L0,120 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="120" android:startColor="#2A1B6B" android:endColor="#E36BAE" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M119,28 A11,11 0 1,0 141,28 A11,11 0 1,0 119,28 Z" android:fillColor="#FFE9A8" />
+    <path android:pathData="M0,106 L160,106 L160,120 L0,120 Z" android:fillColor="#17427A" />
+    <path android:pathData="M16,92 L144,92 L144,106 L16,106 Z" android:fillColor="#B08A80" />
+    <path android:pathData="M28,92 Q34,56 70,44 Q60,70 66,92 Z" android:fillColor="#FBF7FF" />
+    <path android:pathData="M52,92 Q60,40 100,26 Q86,62 92,92 Z" android:fillColor="#E9E2F5" />
+    <path android:pathData="M80,92 Q92,50 124,42 Q112,68 116,92 Z" android:fillColor="#FBF7FF" />
+    <path android:pathData="M118,92 Q130,70 100,62 Q112,78 104,92 Z" android:fillColor="#DCD3EE" />
+    <path android:pathData="M0,106 L160,106 L160,120 L0,120 Z" android:fillColor="#17427A" />
+    <path android:pathData="M10,112 L50,112" android:strokeColor="#4F8DD0" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M90,115 L140,115" android:strokeColor="#4F8DD0" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

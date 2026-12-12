@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+    <path android:pathData="M10,54 A18,18 0 1,0 46,54 A18,18 0 1,0 10,54 Z" android:fillColor="#8FE3FF" android:fillAlpha="0.55" />
+    <path android:pathData="M54,54 A18,18 0 1,0 90,54 A18,18 0 1,0 54,54 Z" android:fillColor="#8FE3FF" android:fillAlpha="0.55" />
+    <path android:pathData="M10,54 A18,18 0 1,0 46,54 A18,18 0 1,0 10,54 Z" android:strokeColor="#FFC530" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M54,54 A18,18 0 1,0 90,54 A18,18 0 1,0 54,54 Z" android:strokeColor="#FFC530" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M46,52 Q50,44 54,52" android:strokeColor="#FFC530" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M10,52 L3,38 M90,52 L97,38" android:strokeColor="#FFC530" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

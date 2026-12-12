@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+    <path android:pathData="M10,50 A40,40 0 1,0 90,50 A40,40 0 1,0 10,50 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M50,37 L62.36,45.98 L57.64,60.52 L42.36,60.52 L37.64,45.98 Z" android:fillColor="#221E36" />
+    <path android:pathData="M50,37 L50,21.4" android:strokeColor="#221E36" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M50,20.75 L43.82,16.26 L46.18,8.99 L53.82,8.99 L56.18,16.26 Z" android:fillColor="#221E36" />
+    <path android:pathData="M62.36,45.98 L77.2,41.16" android:strokeColor="#221E36" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M84,45.45 L77.82,40.96 L80.18,33.69 L87.82,33.69 L90.18,40.96 Z" android:fillColor="#221E36" />
+    <path android:pathData="M57.64,60.52 L66.81,73.14" android:strokeColor="#221E36" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M71.01,85.42 L64.83,80.93 L67.19,73.66 L74.83,73.66 L77.2,80.93 Z" android:fillColor="#221E36" />
+    <path android:pathData="M42.36,60.52 L33.19,73.14" android:strokeColor="#221E36" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M28.99,85.42 L22.8,80.93 L25.17,73.66 L32.81,73.66 L35.17,80.93 Z" android:fillColor="#221E36" />
+    <path android:pathData="M37.64,45.98 L22.8,41.16" android:strokeColor="#221E36" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M16,45.45 L9.82,40.96 L12.18,33.69 L19.82,33.69 L22.18,40.96 Z" android:fillColor="#221E36" />
+</vector>

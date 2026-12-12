@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+    <path android:pathData="M60,2 L20,58 L46,58 L36,98 L80,40 L54,40 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="40" android:startY="0" android:endX="60" android:endY="100" android:startColor="#FFF27A" android:endColor="#FF9D1E" />
+        </aapt:attr>
+    </path>
+</vector>

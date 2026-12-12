@@ -1,0 +1,134 @@
+!pack tween
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ general 2
+1|How many days are there in a fortnight?|14|7;10;15|The word comes from "fourteen nights".
+1|What is a baby goat called?|Kid|Calf;Lamb;Foal|It is also where the slang word for a child comes from.
+2|Which metal is liquid at room temperature?|Mercury|Iron;Gold;Aluminium|It was once used in thermometers.
+2|How many letters are in the English alphabet?|26|24;25;28|Five of them are usually called vowels.
+2|What is the Roman numeral for ten?|X|V;L;C|V is five and L is fifty.
+3|How many years are there in a millennium?|1,000|10;100;10,000|A century is 100 years.
+3|What does a cartographer make?|Maps|Carts;Films;Medicines|Carto comes from a word for map or paper.
+@ science 2
+1|What is the chemical formula for water?|H2O|CO2;O2;NaCl|Two hydrogen atoms and one oxygen.
+1|Which force slows a sliding object?|Friction|Gravity;Upthrust;Magnetism|Rough surfaces create more friction.
+1|What is the largest organ of the human body?|Skin|Liver;Brain;Lungs|Skin protects everything inside.
+2|Which gas do plants take in from the air?|Carbon dioxide|Oxygen;Nitrogen;Helium|They release oxygen in return.
+2|What is the centre of an atom called?|Nucleus|Electron;Shell;Core plate|Electrons move around the nucleus.
+2|Which blood cells help fight infection?|White blood cells|Red blood cells;Platelets;Plasma cells only|Red cells carry oxygen.
+2|What type of rock is formed from cooled lava?|Igneous|Sedimentary;Metamorphic;Fossil|Basalt is a common example.
+3|What is the chemical symbol for gold?|Au|Ag;Gd;Go|It comes from the Latin word aurum.
+3|Which part of the cell contains most of its DNA?|Nucleus|Membrane;Cytoplasm;Vacuole|DNA carries genetic instructions.
+3|What is the boiling point of water on the Fahrenheit scale?|212|100;180;232|Water freezes at 32 on that scale.
+@ space 2
+1|What is the name of our galaxy?|The Milky Way|Andromeda;The Plough;Orion|It holds hundreds of billions of stars.
+2|Which planet spins on its side?|Uranus|Jupiter;Venus;Mars|Its axis is tilted by about 98 degrees.
+2|What causes the Moon's phases?|How much of its lit side we see|Earth's shadow each night;Clouds covering it;The Moon changing shape|Half the Moon is always lit by the Sun.
+3|Which is the hottest planet?|Venus|Mercury;Mars;Jupiter|Its thick atmosphere traps heat.
+3|Who was the first person in space?|Yuri Gagarin|Neil Armstrong;John Glenn;Alan Shepard|He orbited the Earth in 1961.
+@ maths 2
+1|What is 25% of 200?|50|25;40;75|25% means a quarter.
+1|What is 9 × 8?|72|64;81;76|Eight nines are seventy-two.
+1|What is 0.5 written as a fraction?|1/2|1/5;5/1;1/4|Five tenths is the same as a half.
+2|What is the next prime number after 7?|11|9;10;13|9 is divisible by 3.
+2|What is the perimeter of a square with sides of 6 cm?|24 cm|12 cm;36 cm;18 cm|Perimeter is the distance all the way round.
+2|What is 3/4 of 80?|60|40;55;70|A quarter is 20, so three quarters is 60.
+2|How many degrees are there in a triangle's angles added together?|180|90;270;360|That is true of every flat triangle.
+3|What is 15 × 14?|210|200;196;225|15 × 10 is 150, plus 15 × 4.
+3|What is the average of 4, 8 and 12?|8|6;9;12|Add them to get 24, then divide by 3.
+3|What is 7 squared?|49|14;42;77|Squared means multiplied by itself.
+@ geography 2
+1|What is the capital of Germany?|Berlin|Munich;Hamburg;Vienna|Berlin was once divided by a wall.
+1|Which river flows through London?|Thames|Severn;Mersey;Tyne|The Thames Barrier protects the city from floods.
+1|What is the capital of the United States?|Washington, D.C.|New York;Los Angeles;Chicago|The White House is there.
+2|What is the capital of Japan?|Tokyo|Kyoto;Osaka;Seoul|Kyoto was the old capital.
+2|Which country is shaped like a boot?|Italy|Greece;Portugal;Chile|Sicily sits by the toe.
+2|What is the capital of Australia?|Canberra|Sydney;Melbourne;Perth|Canberra was planned as a compromise.
+2|Which is the smallest country in the world?|Vatican City|Monaco;Malta;San Marino|It sits inside Rome.
+3|What is the capital of Canada?|Ottawa|Toronto;Vancouver;Montreal|Ottawa is in Ontario.
+3|Which English city is famous for the Beatles?|Liverpool|Manchester;Sheffield;Leeds|The band formed there around 1960.
+3|Through which country does the Amazon mostly flow?|Brazil|Argentina;Mexico;Chile|The Amazon basin holds vast rainforest.
+3|Which is the largest country by area?|Russia|Canada;China;United States|Russia spans 11 time zones.
+@ history 2
+1|Which queen reigned over Britain for most of the 1800s after 1837?|Victoria|Elizabeth I;Anne;Mary II|She reigned for over 63 years.
+1|Who had six wives?|Henry VIII|Charles II;George III;Richard III|He reigned from 1509 to 1547.
+1|Which people built the pyramids at Giza?|Ancient Egyptians|Romans;Greeks;Vikings|They were built as royal tombs.
+2|In what year did the Great Fire of London happen?|1666|1066;1605;1766|It began at a bakery in Pudding Lane.
+2|Which people sailed from Scandinavia in longships?|Vikings|Romans;Normans from Spain;Aztecs|They raided and also settled in Britain.
+2|Who tried to blow up Parliament in 1605 and is remembered each November?|Guy Fawkes|Oliver Cromwell;Robin Hood;Dick Turpin|Bonfire Night marks the failed plot.
+3|In what year did the Battle of Hastings take place?|1066|1215;966;1415|William of Normandy won it.
+3|In which year did the First World War begin?|1914|1918;1939;1905|It lasted until 1918.
+3|Which wall did the Romans build across northern England?|Hadrian's Wall|Antonine Fence;Offa's Wall;The Great Wall|Much of it can still be walked.
+@ screen 2
+1|In The Lion King, who is Simba's uncle?|Scar|Mufasa;Zazu;Rafiki|Scar wants to be king.
+1|Which superhero is bitten by a spider?|Spider-Man|Batman;Superman;The Flash|Peter Parker gains his powers that way.
+2|What is the name of the school for young wizards in Harry Potter?|Hogwarts|Narnia;Rivendell;Camp Half-Blood|It has four houses.
+2|Which British show features a time-travelling Doctor?|Doctor Who|Casualty;Holby City;Doctors|The Doctor travels in the TARDIS.
+2|In Star Wars, what colour is Yoda's skin?|Green|Blue;Grey;Red|Yoda trains Luke on Dagobah.
+3|Which film studio made Toy Story?|Pixar|DreamWorks;Aardman;Illumination|It was the first full-length computer-animated film.
+3|Which British studio makes Wallace and Gromit?|Aardman|Pixar;Ghibli;Laika|Aardman is based in Bristol.
+@ music 2
+1|How many keys does a full-size piano usually have?|88|61;76;100|52 white and 36 black.
+2|Which band had members John, Paul, George and Ringo?|The Beatles|Queen;Oasis;The Rolling Stones|They came from Liverpool.
+2|What does "forte" mean in music?|Loud|Slow;Soft;Fast|Piano means soft.
+3|Which composer wrote music after becoming deaf?|Beethoven|Mozart;Bach;Vivaldi|His Ninth Symphony was written when he could not hear it.
+3|How many lines are there on a musical stave?|5|4;6;8|Notes sit on the lines and in the spaces.
+@ gaming 2
+1|In which game do you catch creatures in Poké Balls?|Pokémon|Zelda;Animal Crossing;Splatoon|The first games came out in the 1990s.
+1|What is the name of the hero in The Legend of Zelda?|Link|Zelda;Ganon;Epona|Zelda is the princess.
+2|Which game has falling blocks made of four squares?|Tetris|Snake;Pong;Pac-Man|The shapes are called tetrominoes.
+2|What does Pac-Man eat as he goes round the maze?|Dots|Coins;Rings;Mushrooms|Ghosts chase him as he eats.
+3|Which company makes the PlayStation?|Sony|Nintendo;Microsoft;Sega|Microsoft makes the Xbox.
+3|In which game do players build and survive in a world of blocks?|Minecraft|Fortnite;FIFA;Mario Kart|It first appeared in 2009.
+@ sports 2
+1|How many holes are played in a full round of golf?|18|9;12;20|A short round is often nine.
+1|In which sport would you perform a slam dunk?|Basketball|Volleyball;Netball;Tennis|The hoop is 10 feet high.
+2|What is the score called when both tennis players have 40?|Deuce|Love;Advantage;Set point|A player must then win two points in a row.
+2|How long is an Olympic swimming pool?|50 metres|25 metres;100 metres;33 metres|It usually has 8 lanes in use.
+3|In cricket, how many balls are in a standard over?|6|4;5;8|Then a different bowler takes the other end.
+3|How long is a marathon, to the nearest mile?|26 miles|13 miles;20 miles;31 miles|The exact distance is 26 miles 385 yards.
+@ football 2
+1|Which country did England beat in the 1966 World Cup final?|West Germany|Brazil;Italy;Argentina|England won 4-2 after extra time.
+1|What do players use to take a throw-in?|Both hands|One foot;Their head;One hand|The ball must go over the head from behind.
+2|Which English club is nicknamed the Red Devils?|Manchester United|Liverpool;Arsenal;Nottingham Forest|Their home is Old Trafford.
+2|Which club plays its home games at Anfield?|Liverpool|Everton;Chelsea;Leeds United|The Kop is its famous stand.
+3|Which country has won the most men's World Cups?|Brazil|Germany;Italy;Argentina|Brazil has won it five times.
+3|How far from goal is the penalty spot?|12 yards|10 yards;18 yards;6 yards|That is about 11 metres.
+@ food 2
+1|Which vegetable is the main ingredient in guacamole?|Avocado|Cucumber;Pea;Courgette|Avocado is botanically a fruit.
+2|Which country is famous for croissants and baguettes?|France|Germany;Greece;Sweden|Bakeries there are called boulangeries.
+2|What is the main ingredient of hummus?|Chickpeas|Lentils;Potatoes;Butter beans|It also usually has tahini and lemon.
+3|Which spice is made from the dried stigmas of a crocus flower?|Saffron|Turmeric;Paprika;Cinnamon|It is very expensive by weight.
+3|What makes bread dough rise?|Yeast|Salt;Flour;Oil|Yeast gives off carbon dioxide.
+@ books 2
+1|Who wrote The Tale of Peter Rabbit?|Beatrix Potter|Enid Blyton;A.A. Milne;Roald Dahl|She also drew the pictures.
+2|Who wrote the Narnia stories?|C.S. Lewis|J.R.R. Tolkien;Philip Pullman;Lewis Carroll|There are seven Narnia books.
+2|Who wrote Alice's Adventures in Wonderland?|Lewis Carroll|Edward Lear;Charles Dickens;J.M. Barrie|It was published in 1865.
+3|Who created the detective Sherlock Holmes?|Arthur Conan Doyle|Agatha Christie;Charles Dickens;Ian Fleming|Holmes lives at 221B Baker Street.
+3|Who wrote A Christmas Carol?|Charles Dickens|Thomas Hardy;Jane Austen;Mark Twain|It was first published in 1843.
+@ tech 2
+1|What does "Wi-Fi" let devices do?|Connect without cables|Print in colour;Charge by sunlight;Run without power|It uses radio waves.
+1|Which part is often called the brain of a computer?|Processor|Screen;Keyboard;Speaker|It is also called the CPU.
+2|What does "www" stand for in a web address?|World Wide Web|Wide Web Window;World Web Wire;Web World Works|Tim Berners-Lee invented it.
+2|Which key usually deletes the letter before the cursor?|Backspace|Shift;Tab;Caps Lock|Shift makes capital letters.
+3|What do the letters USB stand for?|Universal Serial Bus|United System Box;Universal Screen Board;Useful Storage Bank|USB connects many kinds of device.
+@ landmarks 2
+1|In which city is the Statue of Liberty?|New York|Washington;Boston;Paris|It was a gift from France.
+1|In which country is the Taj Mahal?|India|Egypt;China;Turkey|It was built in Agra as a tomb.
+2|Which ancient stone circle stands on Salisbury Plain?|Stonehenge|Avebury Tower;The Giant's Causeway;Skara Brae|It is thousands of years old.
+2|Big Ben is the nickname of which thing?|The great bell|The clock face;The whole palace;The river bridge|The tower is called Elizabeth Tower.
+3|In which city is the Colosseum?|Rome|Athens;Venice;Istanbul|It could hold tens of thousands of spectators.
+3|Which country is home to the ancient city of Machu Picchu?|Peru|Mexico;Bolivia;Spain|The Inca built it in the 1400s.
+@ logic 2
+1|What comes next: 3, 6, 9, 12?|15|13;16;18|The numbers go up in threes.
+1|What comes next: Z, Y, X, W?|V|U;A;T|The alphabet is going backwards.
+2|What comes next: 1, 1, 2, 3, 5?|8|6;7;10|Add the last two numbers.
+2|A farmer has 10 sheep and all but 3 run away. How many are left?|3|7;10;0|"All but 3" means 3 stayed.
+2|Which is heavier: a kilogram of feathers or a kilogram of bricks?|They weigh the same|The bricks;The feathers;It depends on the day|A kilogram is a kilogram.
+3|What has keys but opens no locks?|A piano|A map;A river;A sandwich|Piano keys make notes.
+3|What comes next: 81, 27, 9, 3?|1|0;2;6|Divide by three each time.
+3|Mia's mum has three daughters: April, May and who?|Mia|June;July;March|The question names her: Mia.
+@ everyday 2
+1|How many hours are there in two days?|48|24;36;60|24 in each day.
+2|Which of these can you usually recycle?|Glass bottle|Used tissue;Dirty nappy;Broken light bulb|Glass can be recycled again and again.
+3|What time is 17:30 on a 12-hour clock?|5:30 pm|7:30 pm;3:30 pm;5:30 am|Take away 12 from the hour.

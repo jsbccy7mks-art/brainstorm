@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+    <path android:pathData="M18,38 L20,10 L42,24 Z" android:fillColor="#F06FA2" />
+    <path android:pathData="M82,38 L80,10 L58,24 Z" android:fillColor="#F06FA2" />
+    <path android:pathData="M14,54 A36,36 0 1,0 86,54 A36,36 0 1,0 14,54 Z" android:fillColor="#FF9EC4" />
+    <path android:pathData="M33,64 A17,12 0 1,0 67,64 A17,12 0 1,0 33,64 Z" android:fillColor="#F06FA2" />
+    <path android:pathData="M41,64 A3,5 0 1,0 47,64 A3,5 0 1,0 41,64 Z" android:fillColor="#8A2F55" />
+    <path android:pathData="M53,64 A3,5 0 1,0 59,64 A3,5 0 1,0 53,64 Z" android:fillColor="#8A2F55" />
+    <path android:pathData="M18.5,62 A5.5,3.5 0 1,0 29.5,62 A5.5,3.5 0 1,0 18.5,62 Z" android:fillColor="#FF4F8B" android:fillAlpha="0.55" />
+    <path android:pathData="M70.5,62 A5.5,3.5 0 1,0 81.5,62 A5.5,3.5 0 1,0 70.5,62 Z" android:fillColor="#FF4F8B" android:fillAlpha="0.55" />
+    <path android:pathData="M42,80 Q50,88 58,80" android:strokeColor="#1B1035" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M29.8,44 A6.2,6.2 0 1,0 42.2,44 A6.2,6.2 0 1,0 29.8,44 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M32,44.5 A4,4 0 1,0 40,44.5 A4,4 0 1,0 32,44.5 Z" android:fillColor="#1B1035" />
+    <path android:pathData="M36.04,42.6 A1.36,1.36 0 1,0 38.76,42.6 A1.36,1.36 0 1,0 36.04,42.6 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M57.8,44 A6.2,6.2 0 1,0 70.2,44 A6.2,6.2 0 1,0 57.8,44 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M60,44.5 A4,4 0 1,0 68,44.5 A4,4 0 1,0 60,44.5 Z" android:fillColor="#1B1035" />
+    <path android:pathData="M64.04,42.6 A1.36,1.36 0 1,0 66.76,42.6 A1.36,1.36 0 1,0 64.04,42.6 Z" android:fillColor="#FFFFFF" />
+</vector>

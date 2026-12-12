@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+    <path android:pathData="M46,60 L54,60 A3,3 0 0,1 57,63 L57,93 A3,3 0 0,1 54,96 L46,96 A3,3 0 0,1 43,93 L43,63 A3,3 0 0,1 46,60 Z" android:fillColor="#8A552C" />
+    <path android:pathData="M11,48 A21,21 0 1,0 53,48 A21,21 0 1,0 11,48 Z" android:fillColor="#37B75A" />
+    <path android:pathData="M47,48 A21,21 0 1,0 89,48 A21,21 0 1,0 47,48 Z" android:fillColor="#37B75A" />
+    <path android:pathData="M25,30 A25,25 0 1,0 75,30 A25,25 0 1,0 25,30 Z" android:fillColor="#37B75A" />
+    <path android:pathData="M28,52 A22,22 0 1,0 72,52 A22,22 0 1,0 28,52 Z" android:fillColor="#37B75A" />
+    <path android:pathData="M36,36 A4,4 0 1,0 44,36 A4,4 0 1,0 36,36 Z" android:fillColor="#FF4D6D" />
+    <path android:pathData="M60,44 A4,4 0 1,0 68,44 A4,4 0 1,0 60,44 Z" android:fillColor="#FF4D6D" />
+    <path android:pathData="M44,56 A4,4 0 1,0 52,56 A4,4 0 1,0 44,56 Z" android:fillColor="#FF4D6D" />
+</vector>

@@ -1,0 +1,293 @@
+!pack pictures
+!version 1
+!source Questions and artwork made for Brainstorm by Claude (AI). Reviewed by its author.
+@ animals 0
+1|Which animal is this?|Elephant|Pig;Cat;Frog|Look at that long trunk.|animal_elephant
+1|Which animal is this?|Cat|Dog;Duck;Pig|It has whiskers and pointy ears.|animal_cat
+1|Which animal is this?|Dog|Cat;Cow;Fish|Woof!|animal_dog
+1|Which animal is this?|Pig|Sheep;Cat;Frog|Look at its round snout.|animal_pig
+1|Which animal is this?|Lion|Tiger;Bear;Monkey|That big furry mane gives it away.|animal_lion
+1|Which animal is this?|Frog|Snake;Fish;Duck|Ribbit!|animal_frog
+1|Which animal is this?|Duck|Hen;Owl;Rabbit|Quack!|animal_duck
+2|Which animal is this?|Giraffe|Zebra;Horse;Camel|What a long neck.|animal_giraffe
+2|Which animal is this?|Penguin|Parrot;Swan;Owl|Penguins waddle.|animal_penguin
+2|Which animal is this?|Zebra|Horse;Tiger;Giraffe|Black and white stripes.|animal_zebra
+2|Which animal is this?|Rabbit|Mouse;Fox;Cat|Long ears for listening.|animal_rabbit
+2|Which animal is this?|Monkey|Bear;Lion;Dog|A cheeky monkey.|animal_monkey
+1|Which one is the elephant?|@animal_elephant=Elephant|@animal_pig=Pig;@animal_frog=Frog;@animal_cat=Cat|Elephants have trunks.
+1|Which one is the lion?|@animal_lion=Lion|@animal_duck=Duck;@animal_rabbit=Rabbit;@animal_penguin=Penguin|Roar!
+1|Which one is the frog?|@animal_frog=Frog|@animal_dog=Dog;@animal_giraffe=Giraffe;@animal_bee=Bee|Green and jumpy.
+1|Which one is the fish?|@animal_fish=Fish|@animal_cat=Cat;@animal_snail=Snail;@animal_monkey=Monkey|It swims.
+1|Which one is the butterfly?|@animal_butterfly=Butterfly|@animal_whale=Whale;@animal_pig=Pig;@animal_bear=Bear|Butterflies have colourful wings.
+2|Which one is the snail?|@animal_snail=Snail|@animal_turtle=Turtle;@animal_snake=Snake;@animal_bee=Bee|It has a curly shell.
+2|Which one is the turtle?|@animal_turtle=Turtle|@animal_snail=Snail;@animal_frog=Frog;@animal_fish=Fish|Slow and steady.
+2|Which one is the whale?|@animal_whale=Whale|@animal_fish=Fish;@animal_octopus=Octopus;@animal_penguin=Penguin|Whales blow spouts of water.
+2|Which one is the octopus?|@animal_octopus=Octopus|@animal_butterfly=Butterfly;@animal_snake=Snake;@animal_bee=Bee|Count those wiggly arms.
+2|Which one is the owl?|@animal_owl=Owl|@animal_duck=Duck;@animal_penguin=Penguin;@animal_bee=Bee|Owls have big round eyes.
+2|Which one is the panda?|@animal_panda=Panda|@animal_bear=Bear;@animal_zebra=Zebra;@animal_penguin=Penguin|Black and white and loves bamboo.
+2|Which one is the fox?|@animal_fox=Fox|@animal_cat=Cat;@animal_dog=Dog;@animal_lion=Lion|Foxes are orange with pointy noses.
+@ logic 0
+1|Whose shadow is this?|@animal_dog=Dog|@animal_cat=Cat;@animal_pig=Pig;@animal_frog=Frog|It is the dog's shadow.|sil:animal_dog
+1|Whose shadow is this?|@animal_giraffe=Giraffe|@animal_elephant=Elephant;@animal_zebra=Zebra;@animal_lion=Lion|It is the giraffe's shadow.|sil:animal_giraffe
+1|Whose shadow is this?|@animal_duck=Duck|@animal_penguin=Penguin;@animal_owl=Owl;@animal_bee=Bee|It is the duck's shadow.|sil:animal_duck
+2|Whose shadow is this?|@animal_rabbit=Rabbit|@animal_cat=Cat;@animal_fox=Fox;@animal_monkey=Monkey|It is the rabbit's shadow.|sil:animal_rabbit
+2|Whose shadow is this?|@animal_butterfly=Butterfly|@animal_bee=Bee;@animal_octopus=Octopus;@animal_fish=Fish|It is the butterfly's shadow.|sil:animal_butterfly
+2|Whose shadow is this?|@animal_zebra=Zebra|@animal_giraffe=Giraffe;@animal_panda=Panda;@animal_pig=Pig|It is the zebra's shadow.|sil:animal_zebra
+@ maths 0
+1|How many apples can you see?|3|4;5;2|Count them: there are 3.|count:obj_apple:3
+1|How many balloons can you see?|2|3;4;1|Count them: there are 2.|count:obj_balloon:2
+1|How many cars can you see?|4|5;6;3|Count them: there are 4.|count:obj_car:4
+1|How many trees can you see?|1|2;3;4|Just one.|count:obj_tree:1
+2|How many bananas can you see?|5|6;7;4|Count them: there are 5.|count:obj_banana:5
+2|How many keys can you see?|6|7;8;5|Count them: there are 6.|count:obj_key:6
+2|How many footballs can you see?|4|5;6;3|Count them: there are 4.|count:obj_football:4
+2|How many cups can you see?|5|6;7;4|Count them: there are 5.|count:obj_cup:5
+3|How many rockets can you see?|7|8;9;6|Count them: there are 7.|count:obj_rocket:7
+3|How many umbrellas can you see?|6|7;8;5|Count them: there are 6.|count:obj_umbrella:6
+3|How many houses can you see?|8|9;10;7|Count them: there are 8.|count:obj_house:8
+@ colours 0
+1|What shape is this?|Circle|Square;Triangle;Star|It is a circle.|shape_circle
+1|What shape is this?|Square|Circle;Heart;Triangle|It is a square.|shape_square
+1|What shape is this?|Star|Circle;Square;Heart|It is a star.|shape_star
+1|What shape is this?|Heart|Star;Triangle;Square|It is a heart.|shape_heart
+1|What shape is this?|Triangle|Square;Circle;Diamond|It is a triangle.|shape_triangle
+2|What shape is this?|Rectangle|Circle;Triangle;Oval|It is a rectangle.|shape_rectangle
+2|What shape is this?|Diamond|Circle;Heart;Oval|It is a diamond.|shape_diamond
+2|What shape is this?|Oval|Square;Star;Triangle|It is a oval.|shape_oval
+@ everyday 0
+1|What is this?|Apple|Ball;Balloon;Egg|A crunchy fruit.|obj_apple
+1|What is this?|Car|Bus;Boat;Bike|Beep beep!|obj_car
+1|What is this?|House|Tent;Shop;Car|People live in houses.|obj_house
+1|What is this?|Banana|Carrot;Moon;Cheese|Yellow and curved.|obj_banana
+1|What is this?|Umbrella|Hat;Kite;Tree|It keeps you dry.|obj_umbrella
+2|What is this?|Rocket|Plane;Pencil;Lamp|Rockets fly into space.|obj_rocket
+2|What is this?|Drum|Cup;Box;Cake|Bang the drum.|obj_drum
+2|What is this?|Scissors|Keys;Glasses;Spoon|Snip snip.|obj_scissors
+@ geography 1
+1|Which country's flag is this?|United Kingdom|France;Australia;United States|This is called the Union Flag.|flag_uk
+1|Which country's flag is this?|France|Italy;Netherlands;Germany|Blue, white and red.|flag_france
+1|Which country's flag is this?|Japan|China;Bangladesh;Poland|A red sun on white.|flag_japan
+1|Which country's flag is this?|United States|United Kingdom;Greece;Canada|Fifty stars for fifty states.|flag_usa
+2|Which country's flag is this?|Canada|Austria;Switzerland;Peru|The maple leaf.|flag_canada
+2|Which country's flag is this?|Italy|France;Ireland;Belgium|Green, white and red.|flag_italy
+2|Which country's flag is this?|Switzerland|Denmark;Austria;Norway|A white cross on red.|flag_switzerland
+3|Which country's flag is this?|Sweden|Norway;Finland;Denmark|A yellow cross on blue.|flag_sweden
+@ landmarks 1
+1|What famous place is this?|Eiffel Tower|Big Ben;Tower Bridge;Blackpool Tower|It stands in Paris.|land_eiffel
+1|What famous place is this?|The pyramids|The Alps;Stonehenge;A circus tent|They are in Egypt.|land_pyramids
+2|What famous place is this?|Statue of Liberty|Angel of the North;Nelson's Column;Big Ben|It stands in New York.|land_liberty
+2|What famous place is this?|Big Ben|Eiffel Tower;Leaning Tower of Pisa;Blackpool Tower|It is in London.|land_bigben
+3|What famous place is this?|Leaning Tower of Pisa|Big Ben;A lighthouse;Eiffel Tower|It is in Italy.|land_pisa
+@ animals 1
+1|Whose silhouette is this?|Giraffe|Deer;Camel;Llama|Every giraffe has its own pattern.|sil:animal_giraffe
+2|Whose silhouette is this?|Octopus|Squid;Jellyfish;Crab|An octopus has eight arms.|sil:animal_octopus
+2|Whose silhouette is this?|Snake|Worm;Eel;Lizard|Snakes smell with their tongues.|sil:animal_snake
+3|Whose silhouette is this?|Whale|Shark;Dolphin;Seal|Whales breathe air.|sil:animal_whale
+3|Whose silhouette is this?|Rabbit|Kangaroo;Deer;Donkey|Those ears are unmistakable.|sil:animal_rabbit
+@ logic 1
+1|What is this close-up picture of?|Football|Zebra;Chess board;Panda|The black patches give it away.|zoom:obj_football
+2|What is this close-up picture of?|Clock|Compass;Wheel;Plate|Look for the hands.|zoom:obj_clock
+2|What is this close-up picture of?|Banana|Boomerang;Moon;Cheese|Zoomed right in on a banana.|zoom:obj_banana
+3|What is this close-up picture of?|Guitar|Violin bow;Tennis racket;Table|Strings and a sound hole.|zoom:obj_guitar
+1|Which shape comes next?|@shape_star=Star|@shape_heart=Heart;@shape_circle=Circle;@shape_square=Square|Star, heart, star, heart.|seq:shape_star,shape_heart,shape_star,shape_heart,?
+2|Which shape comes next?|@shape_square=Square|@shape_circle=Circle;@shape_triangle=Triangle;@shape_star=Star|Two circles, then a square.|seq:shape_circle,shape_circle,shape_square,shape_circle,shape_circle,?
+3|Which shape comes next?|@shape_hexagon=Hexagon|@shape_circle=Circle;@shape_star=Star;@shape_heart=Heart|One more side each time.|seq:shape_triangle,shape_square,shape_pentagon,?
+@ maths 1
+1|How many balloons are there?|9|8;10;11|There are 9.|count:obj_balloon:9
+2|How many apples are there?|12|11;13;14|There are 12.|count:obj_apple:12
+3|How many keys are there?|17|16;18;19|There are 17.|count:obj_key:17
+1|What time does the clock show?|3 o'clock|12 o'clock;9 o'clock;6 o'clock|The clock shows 3 o'clock.|clock:3:00
+2|What time does the clock show?|Half past 7|Half past 6;7 o'clock;Half past 8|The clock shows half past 7.|clock:7:30
+3|What time does the clock show?|Quarter past 9|Quarter to 9;Quarter past 3;Half past 9|The clock shows quarter past 9.|clock:9:15
+@ colours 1
+1|What is this shape called?|Hexagon|Octagon;Square;Pentagon|It has 6 sides.|shape_hexagon
+2|What is this shape called?|Pentagon|Octagon;Square;Hexagon|It has 5 sides.|shape_pentagon
+@ logic 0
+2|One picture is different. Which row is it in?|Middle row|Top row;Bottom row|Look along the middle row.|spot:animal_pig:animal_frog:4:1
+@ logic 0
+1|One picture is different. Which row is it in?|Top row|Middle row;Bottom row|Look along the top row.|spot:shape_star:shape_circle:3:0
+@ logic 0
+3|One picture is different. Which row is it in?|Bottom row|Top row;Middle row|Look along the bottom row.|spot:obj_apple:obj_balloon:4:2
+@ logic 1
+2|One picture is different. Which row is it in?|Bottom row|Top row;Middle row|Look along the bottom row.|spot:animal_cat:animal_fox:6:2
+@ logic 2
+2|One picture is different. Which row is it in?|Top row|Middle row;Bottom row|Look along the top row.|spot:shape_pentagon:shape_hexagon:7:0
+@ logic 3
+2|One picture is different. Which row is it in?|Middle row|Top row;Bottom row|Look along the middle row.|spot:shape_oval:shape_circle:8:1
+@ logic 4
+2|One picture is different. Which row is it in?|Bottom row|Top row;Middle row|Look along the bottom row.|spot:animal_panda:animal_bear:8:2
+@ logic 5
+1|One picture is different. Which row is it in?|Middle row|Top row;Bottom row|Look along the middle row.|spot:shape_hexagon:shape_pentagon:9:1
+@ geography 2
+1|Name the country with this flag.|Germany|Belgium;Netherlands;Romania|Black, red and gold.|flag_germany
+1|Name the country with this flag.|China|Vietnam;Japan;Turkey|One big star and four small ones.|flag_china
+1|Name the country with this flag.|Greece|Israel;Uruguay;Finland|Blue and white stripes with a cross.|flag_greece
+2|Name the country with this flag.|Denmark|Switzerland;Norway;Austria|One of the oldest flags still in use.|flag_denmark
+2|Name the country with this flag.|Netherlands|France;Luxembourg;Russia|Red, white and blue bands.|flag_netherlands
+2|Name the country with this flag.|India|Ireland;Niger;Ivory Coast|The wheel is called the Ashoka Chakra.|flag_india
+3|Name the country with this flag.|Ukraine|Sweden;Kazakhstan;Argentina|Blue sky over yellow fields.|flag_ukraine
+3|Name the country with this flag.|Jamaica|Brazil;Kenya;South Africa|A gold saltire on green and black.|flag_jamaica
+@ landmarks 2
+1|Name this famous sight.|The Colosseum|The Parthenon;Wembley Stadium;The Pantheon|A Roman amphitheatre.|land_colosseum
+1|Name this famous sight.|Stonehenge|The Giant's Causeway;Avebury;Easter Island|An ancient circle in Wiltshire.|land_stonehenge
+2|Name this famous sight.|Taj Mahal|St Paul's Cathedral;Blue Mosque;Brighton Pavilion|A marble tomb in Agra.|land_tajmahal
+2|Name this famous sight.|Sydney Opera House|Eden Project;Lotus Temple;The O2|Its roof looks like sails.|land_opera
+2|Name this famous sight.|Tower Bridge|London Bridge;Golden Gate Bridge;Forth Bridge|People often mistake it for London Bridge.|land_towerbridge
+3|Name this famous sight.|The Great Sphinx|A temple lion of China;The Trojan Horse;Mount Rushmore|A lion's body with a human head.|land_sphinx
+3|Name this famous sight.|Mount Fuji|Mount Everest;Kilimanjaro;Mount Etna|Japan's highest mountain.|land_fuji
+@ logic 2
+1|What is this close-up picture of?|Light bulb|Sun;Lemon;Pear|The filament is the clue.|zoom:obj_lightbulb
+2|What is this close-up picture of?|Bicycle|Glasses;Deckchair;Crane|Part of the frame and wheels.|zoom:obj_bicycle
+3|What is this close-up picture of?|Scissors|Knitting needles;Tongs;Compasses|Two blades and a pivot.|zoom:obj_scissors
+2|What comes next in the pattern?|@shape_hexagon=Hexagon|@shape_square=Square;@shape_pentagon=Pentagon;@shape_circle=Circle|The three shapes repeat.|seq:shape_square,shape_pentagon,shape_hexagon,shape_square,shape_pentagon,?
+3|What comes next in the pattern?|@shape_star=Star|@shape_circle=Circle;@shape_heart=Heart;@shape_square=Square|A star after every two circles.|seq:shape_star,shape_circle,shape_circle,shape_star,shape_circle,shape_circle,?
+@ maths 2
+2|Read the clock. What is the time?|Quarter to 2|Quarter to 1;Quarter past 1;Quarter past 9|It is quarter to 2.|clock:1:45
+3|Read the clock. What is the time?|Ten past 10|Ten to 2;Ten to 10;Five to 2|It is ten past 10.|clock:10:10
+@ geography 3
+1|Which nation flies this flag?|Ireland|Ivory Coast;Italy;India|Green is nearest the flagpole.|flag_ireland
+2|Which nation flies this flag?|Belgium|Germany;Chad;Moldova|Black, yellow and red upright bands.|flag_belgium
+2|Which nation flies this flag?|Norway|Iceland;Denmark;Faroe Islands|A blue cross edged white, on red.|flag_norway
+3|Which nation flies this flag?|Nigeria|Pakistan;Mexico;Niger|Green, white, green.|flag_nigeria
+@ geography 4
+1|Which nation flies this flag?|Finland|Greece;Estonia;Scotland|A blue cross on white.|flag_finland
+2|Which nation flies this flag?|Austria|Latvia;Peru;Lebanon|Red, white, red.|flag_austria
+3|Which nation flies this flag?|Poland|Indonesia;Monaco;Malta|White above red. Indonesia is the reverse.|flag_poland
+@ geography 5
+1|Which nation flies this flag?|Iceland|Norway;Faroe Islands;Finland|A red cross edged white, on blue.|flag_iceland
+2|Which nation flies this flag?|Romania|Andorra;Belgium;Armenia|Blue, yellow and red upright bands.|flag_romania
+3|Which nation flies this flag?|Bangladesh|Japan;Palau;Laos|The red disc sits slightly towards the pole.|flag_bangladesh
+@ landmarks 3
+1|In which city would you find this?|Paris|London;Brussels;Berlin|The Eiffel Tower opened in 1889.|land_eiffel
+2|In which city would you find this?|Rome|Athens;Naples;Istanbul|The Colosseum is in Rome.|land_colosseum
+2|In which city would you find this?|New York|Boston;Washington;Chicago|Liberty Island is in New York Harbour.|land_liberty
+3|In which city would you find this?|Agra|Delhi;Mumbai;Jaipur|The Taj Mahal is in Agra.|land_tajmahal
+@ landmarks 4
+2|In which country is this landmark?|Italy|Spain;Greece;France|The tower of Pisa began leaning during building.|land_pisa
+2|Near which English city does this stand?|Salisbury|Bath;Winchester;Oxford|Stonehenge is on Salisbury Plain.|land_stonehenge
+3|On which Japanese island is this peak?|Honshu|Hokkaido;Kyushu;Shikoku|Fuji is on Honshu, the largest island.|land_fuji
+@ landmarks 5
+1|In which year did this London crossing open?|1894|1837;1866;1912|Tower Bridge opened in 1894.|land_towerbridge
+2|Which architect designed this building?|Jørn Utzon|Frank Gehry;Norman Foster;Le Corbusier|The Danish architect won a competition in 1957.|land_opera
+2|Roughly how long ago was the biggest of these built?|4,500 years|1,000 years;2,000 years;10,000 years|The Great Pyramid dates from about 2560 BC.|land_pyramids
+3|Which French sculptor designed this statue?|Bartholdi|Rodin;Eiffel;Degas|Eiffel designed its inner framework.|land_liberty
+3|What is the official name of the tower that holds this clock?|Elizabeth Tower|Victoria Tower;St Stephen's Tower;Clock House|It was renamed in 2012.|land_bigben
+@ logic 3
+2|What is this close-up picture of?|Key|Spanner;Golf club;Trumpet|Zoomed in on the teeth of a key.|zoom:obj_key
+3|What is this close-up picture of?|Umbrella|Parachute;Jellyfish;Tent|The ribs and curved handle.|zoom:obj_umbrella
+2|Which shape comes next?|@shape_triangle=Triangle|@shape_square=Square;@shape_pentagon=Pentagon;@shape_circle=Circle|Sides count down: 6, 5, 4, then 3.|seq:shape_hexagon,shape_pentagon,shape_square,?
+@ logic 4
+2|What is this close-up picture of?|Drum|Basket;Lampshade;Cake|The tension cords of a drum.|zoom:obj_drum
+3|Which shape completes the pattern?|@shape_square=Square|@shape_triangle=Triangle;@shape_circle=Circle;@shape_hexagon=Hexagon|Each group grows by one triangle before a square.|seq:shape_triangle,shape_square,shape_triangle,shape_triangle,shape_square,shape_triangle,shape_triangle,shape_triangle,?
+@ logic 5
+3|What is this close-up picture of?|Spectacles|Handcuffs;Bicycle wheels;Binoculars|The bridge between two lenses.|zoom:obj_glasses
+2|How many degrees does the smaller angle between the hands make?|120|90;100;150|Each hour is 30 degrees, so four hours is 120.|clock:4:00
+3|How many degrees does the smaller angle between the hands make?|75|60;90;105|At 3:30 the hour hand is halfway to 4.|clock:3:30
+@ maths 5
+2|Count the rockets. What is that number squared?|169|144;196;121|There are 13 rockets and 13 × 13 is 169.|count:obj_rocket:13
+@ logic 5
+2|What is this close-up picture of?|Rocket|Lighthouse;Submarine;Pepper mill|The porthole and nose cone.|zoom:obj_rocket
+2|What is this close-up picture of?|Mug|Bucket;Drain pipe;Letterbox|The handle and the rim.|zoom:obj_cup
+3|What is this close-up picture of?|House|Barn owl;Wardrobe;Bird table|A window, a door and a roof edge.|zoom:obj_house
+1|What is this close-up picture of?|Tree|Broccoli;Cloud;Bush of berries|Those red dots are fruit on a tree.|zoom:obj_tree
+@ logic 5
+2|One picture is different. Which row is it in?|Top row|Middle row;Bottom row|Look along the top row.|spot:animal_fox:animal_cat:9:0
+@ logic 5
+3|One picture is different. Which row is it in?|Bottom row|Top row;Middle row|Look along the bottom row.|spot:shape_circle:shape_oval:10:2
+@ logic 4
+3|One picture is different. Which row is it in?|Top row|Middle row;Bottom row|Look along the top row.|spot:animal_pig:animal_bear:9:0
+@ logic 4
+1|One picture is different. Which row is it in?|Middle row|Top row;Bottom row|Look along the middle row.|spot:shape_diamond:shape_square:9:1
+@ logic 5
+2|Which shape comes next?|@shape_hexagon=Hexagon|@shape_pentagon=Pentagon;@shape_square=Square;@shape_circle=Circle|Every other shape is a hexagon.|seq:shape_triangle,shape_hexagon,shape_square,shape_hexagon,shape_pentagon,?
+@ logic 4
+2|Which shape comes next?|@shape_circle=Circle|@shape_star=Star;@shape_heart=Heart;@shape_square=Square|The pattern reads the same backwards as forwards.|seq:shape_circle,shape_heart,shape_star,shape_heart,?
+@ maths 4
+1|How many sides do all these shapes have altogether?|30|24;25;36|Five hexagons have 5 × 6 = 30 sides.|count:shape_hexagon:5
+2|How many sides do all these shapes have altogether?|35|30;40;45|Seven pentagons have 7 × 5 = 35 sides.|count:shape_pentagon:7
+@ maths 5
+1|Each star has five points. How many points are there?|55|45;50;60|There are 11 stars, so 55 points.|count:shape_star:11
+3|How many handshakes if everyone here shakes hands once with everyone else?|21|14;28;42|Seven pandas: 7 × 6 ÷ 2 = 21.|count:animal_panda:7
+@ animals 5
+2|This silhouette's young are called kits. What is it?|Rabbit|Hare;Deer;Kangaroo|Young rabbits are kits or kittens.|sil:animal_rabbit
+3|A group of these is called a parliament. Whose outline is it?|Owl|Crow;Eagle;Parrot|A parliament of owls.|sil:animal_owl
+@ geography 5
+1|Which nation flies this flag?|Estonia|Latvia;Botswana;Lithuania|Blue, black and white.|flag_estonia
+2|Which nation flies this flag?|Latvia|Austria;Lebanon;Peru|A deep maroon with a narrow white band.|flag_latvia
+2|Which nation flies this flag?|Lithuania|Bolivia;Ghana;Mali|Yellow, green and red.|flag_lithuania
+2|Which nation flies this flag?|Hungary|Bulgaria;Iran;Tajikistan|Red, white, green, running across.|flag_hungary
+2|Which nation flies this flag?|Bulgaria|Hungary;Italy;Belarus|White, green, red.|flag_bulgaria
+1|Which nation flies this flag?|Colombia|Ecuador;Venezuela;Armenia|The yellow band takes up half.|flag_colombia
+2|Which nation flies this flag?|Vietnam|China;Morocco;Somalia|A single gold star on red.|flag_vietnam
+2|Which nation flies this flag?|Chile|Czech Republic;Texas;Poland|Often confused with the flag of Texas.|flag_chile
+2|Which nation flies this flag?|Cuba|Puerto Rico;Uruguay;Panama|Puerto Rico's flag swaps the colours.|flag_cuba
+2|Which nation flies this flag?|Czech Republic|Philippines;Slovakia;Poland|The blue wedge reaches halfway.|flag_czech
+1|Which nation flies this flag?|Turkey|Tunisia;Algeria;Pakistan|A white crescent and star on red.|flag_turkey
+2|Which nation flies this flag?|Somalia|Vietnam;Israel;Nauru|A white star on light blue.|flag_somalia
+1|Which nation flies this flag?|Ghana|Senegal;Ethiopia;Guinea|The black star.|flag_ghana
+3|Which nation flies this flag?|Senegal|Cameroon;Mali;Guinea|A green star in the middle of the yellow.|flag_senegal
+3|Which nation flies this flag?|Cameroon|Senegal;Ghana;Benin|A yellow star on the red band.|flag_cameroon
+3|Which nation flies this flag?|Mali|Guinea;Senegal;Cameroon|Green, yellow, red with no star.|flag_mali
+3|Which nation flies this flag?|Luxembourg|Netherlands;France;Russia|Its blue is much lighter than the Dutch blue.|flag_luxembourg
+3|Which nation flies this flag?|Gabon|Rwanda;Sierra Leone;Tanzania|Green, gold and blue bands.|flag_gabon
+3|Which nation flies this flag?|Sierra Leone|Gabon;Uzbekistan;Hungary|Green, white and blue.|flag_sierraleone
+2|Which nation flies this flag?|Armenia|Colombia;Azerbaijan;Georgia|Red, blue and orange.|flag_armenia
+3|Which nation flies this flag?|Panama|Dominican Republic;Cuba;Chile|Four quarters and two stars.|flag_panama
+2|Which nation flies this flag?|Morocco|Tunisia;Vietnam;Jordan|A green five-pointed star outline.|flag_morocco
+1|Which nation flies this flag?|Pakistan|Algeria;Turkey;Mauritania|The white stripe stands for minorities.|flag_pakistan
+2|Which nation flies this flag?|Botswana|Estonia;Somalia;Fiji|Light blue for water and rain.|flag_botswana
+2|Which nation flies this flag?|Qatar|Bahrain;Oman;Kuwait|Qatar has nine points; Bahrain has five.|flag_qatar
+2|Which nation flies this flag?|Bahamas|Barbados;Guyana;East Timor|Aquamarine, gold and a black wedge.|flag_bahamas
+1|Which nation flies this flag?|Argentina|Uruguay;Guatemala;Nicaragua|The Sun of May.|flag_argentina
+1|Which nation flies this flag?|South Africa|Kenya;Zimbabwe;Namibia|Adopted in 1994.|flag_southafrica
+@ geography 3
+1|Where does this flag come from?|Brazil|Portugal;Jamaica;Ecuador|A blue globe inside a yellow diamond.|flag_brazil
+2|Where does this flag come from?|Turkey|Tunisia;Egypt;Greece|A crescent and star on red.|flag_turkey
+2|Where does this flag come from?|South Africa|Kenya;Zambia;Nigeria|Six colours in a Y shape.|flag_southafrica
+3|Where does this flag come from?|Argentina|Uruguay;Greece;Israel|Look for the sun.|flag_argentina
+@ geography 4
+1|Where does this flag come from?|Pakistan|Turkey;Saudi Arabia;Bangladesh|Green with a crescent.|flag_pakistan
+2|Where does this flag come from?|Vietnam|China;Cuba;Turkey|One gold star.|flag_vietnam
+3|Where does this flag come from?|Hungary|Italy;Bulgaria;Iran|Red, white, green.|flag_hungary
+@ landmarks 5
+1|What is Big Ben actually the name of?|The great bell|The clock face;The whole tower;The architect|Big Ben is the bell inside Elizabeth Tower.|land_bigben
+2|In which year did this gift from France get unveiled?|1886|1776;1812;1924|The Statue of Liberty was dedicated in 1886.|land_liberty
+2|Which emperor had this built for his wife?|Shah Jahan|Akbar;Babur;Aurangzeb|Shah Jahan built it for Mumtaz Mahal.|land_tajmahal
+2|In which decade was this opened by Queen Elizabeth II?|1970s|1950s;1960s;1980s|The Sydney Opera House opened in 1973.|land_opera
+3|The smaller bluestones here came from which part of Britain?|Wales|Cornwall;Cumbria;Scotland|They came from the Preseli Hills.|land_stonehenge
+3|In which century did this volcano last erupt?|18th|15th;19th;20th|Mount Fuji last erupted in 1707.|land_fuji
+3|Under which emperor was this completed, in AD 80?|Titus|Nero;Augustus;Hadrian|Vespasian began it and Titus completed it.|land_colosseum
+2|This is the bell tower of which kind of building?|A cathedral|A castle;A town hall;A palace|It is the campanile of Pisa Cathedral.|land_pisa
+@ animals 5
+1|What is a group of these sometimes called?|A tower|A skulk;A dazzle;A bale|A tower of giraffes.|animal_giraffe
+1|What is a group of these sometimes called?|A dazzle|A skulk;A waddle;A parliament|A dazzle of zebras.|animal_zebra
+2|What is a group of these sometimes called?|A skulk|A bale;A tower;A mob|A skulk of foxes.|animal_fox
+2|What is a group of these sometimes called?|A clowder|A skulk;A mischief;A bale|A clowder of cats.|animal_cat
+2|What is a group of these sometimes called?|An army|A bale;A skulk;A clowder|An army of frogs.|animal_frog
+2|What is a group of these sometimes called?|A waddle|A parliament;A dazzle;A skulk|A waddle of penguins.|animal_penguin
+3|What is a group of these sometimes called?|A bale|A dazzle;A skulk;A clowder|A bale of turtles.|animal_turtle
+@ logic 5
+1|Zoomed right in: what are you looking at?|Zebra|Panda;Husky;Dalmatian|The stripes give it away.|zoom:animal_zebra
+2|Zoomed right in: what are you looking at?|Giraffe|Leopard;Cheese;Ladybird|The patches on a long neck.|zoom:animal_giraffe
+2|Zoomed right in: what are you looking at?|Turtle shell|Honeycomb;Football;Pineapple|Hexagon plates on a shell.|zoom:animal_turtle
+2|Zoomed right in: what are you looking at?|Clownfish|Tiger;Humbug;Traffic cone|Orange with white bands.|zoom:animal_fish
+2|Zoomed right in: what are you looking at?|Owl|Cat;Bush baby;Frog|A round face around a big eye.|zoom:animal_owl
+3|Zoomed right in: what are you looking at?|Bee|Tiger;Road sign;Deckchair|Yellow and dark stripes.|zoom:animal_bee
+3|Zoomed right in: what are you looking at?|Snake|Hosepipe;River;Vine|Coils with spots.|zoom:animal_snake
+3|Zoomed right in: what are you looking at?|Snail|Frog;Lollipop;Periscope|The neck and the edge of a shell.|zoom:animal_snail
+3|Zoomed right in: what are you looking at?|Butterfly|Moth ball;Peacock;Ladybird|Antennae and a spotted wing.|zoom:animal_butterfly
+@ maths 5
+1|If each rocket costs £7, what do they all cost together?|£63|£56;£70;£77|Nine rockets at £7 is £63.|count:obj_rocket:9
+1|How many arms do these octopuses have altogether?|48|36;40;56|Six octopuses with eight arms each.|count:animal_octopus:6
+2|How many legs do these bees have altogether?|66|44;55;88|Eleven bees with six legs each.|count:animal_bee:11
+2|Half of these balloons pop, then 4 more. How many are left?|5|4;6;9|18 becomes 9, then 5.|count:obj_balloon:18
+3|Each cup holds 250 ml. How many litres do they hold altogether?|3.75|3.25;4;4.25|15 × 250 ml = 3,750 ml.|count:obj_cup:15
+2|What will the time be 35 minutes after this?|11:25|11:15;11:35;10:25|10:50 plus 35 minutes is 11:25.|clock:10:50
+2|What was the time 1 hour 40 minutes before this?|4:35|4:55;5:35;3:35|6:15 minus 1 hour 40 is 4:35.|clock:6:15
+@ logic 5
+1|How many degrees are there between the hands?|90|45;60;120|At 3 o'clock the hands make a right angle.|clock:3:00
+3|How many degrees does the smaller angle between the hands make?|50|40;60;70|At 2:20 the hour hand is at 70° and the minute hand at 120°.|clock:2:20
+@ logic 5
+2|One picture is different. Which row is it in?|Top row|Middle row;Bottom row|Look along the top row.|spot:animal_bear:animal_pig:10:0
+@ logic 5
+3|One picture is different. Which row is it in?|Middle row|Top row;Bottom row|Look along the middle row.|spot:obj_apple:obj_balloon:10:1

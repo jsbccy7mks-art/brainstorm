@@ -1,0 +1,84 @@
+!pack adult-b
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ animals 5
+1|What is a male red deer usually called?|Stag|Ram;Boar;Jack|A female is a hind.
+1|Which of these mammals lays eggs?|Platypus|Bat;Dolphin;Kangaroo|Echidnas lay eggs too.
+2|How many hearts does an octopus have?|3|1;2;8|Two pump blood to the gills.
+2|What is a young hare called?|Leveret|Kit;Joey;Fawn|Hares are born with their eyes open.
+2|Which bird lays the largest egg?|Ostrich|Emu;Albatross;Swan|Each weighs around 1.4 kg.
+3|What is the collective noun for owls?|A parliament|A murder;A wisdom;A court|Crows gather in a murder.
+3|Which animal has fingerprints remarkably like a human's?|Koala|Sloth;Raccoon;Otter|Even experts can struggle to tell them apart.
+3|Which is the largest living species of reptile?|Saltwater crocodile|Komodo dragon;Leatherback turtle;Green anaconda|Males can exceed 6 metres.
+@ screen 5
+1|Which sitcom is set around the Central Perk coffee house?|Friends|Frasier;Seinfeld;Cheers|It ran from 1994 to 2004.
+1|Which BBC soap is set in Albert Square?|EastEnders|Coronation Street;Emmerdale;Hollyoaks|It began in 1985.
+1|In which film does Marlon Brando play Vito Corleone?|The Godfather|Scarface;Goodfellas;Casino|It was released in 1972.
+2|Which sitcom features the Trotter brothers?|Only Fools and Horses|Porridge;Steptoe and Son;The Likely Lads|Del Boy and Rodney trade in Peckham.
+2|Who directed the film Jaws?|Steven Spielberg|Martin Scorsese;Francis Ford Coppola;Ridley Scott|It was released in 1975.
+2|Which actor played James Bond in Dr. No?|Sean Connery|Roger Moore;George Lazenby;David Niven|It was the first Bond film in the official series.
+2|In which fictional town is Coronation Street set?|Weatherfield|Holby;Walford;Ambridge|Walford is home to EastEnders.
+3|Which film won the first Best Picture Oscar?|Wings|Sunrise;Metropolis;The Jazz Singer|It was a silent war film.
+3|Which film featured the computer HAL 9000?|2001: A Space Odyssey|Blade Runner;Alien;WarGames|Stanley Kubrick directed it.
+3|Who directed the 1960 thriller Psycho?|Alfred Hitchcock|Orson Welles;Billy Wilder;Roman Polanski|It was filmed in black and white.
+@ music 5
+1|Which band had a hit album called Rumours?|Fleetwood Mac|Eagles;ABBA;Blondie|It was released in 1977.
+1|Which Swedish group won Eurovision in 1974?|ABBA|Roxette;Europe;Ace of Base|They won with Waterloo.
+1|Which singer was known as Ziggy Stardust?|David Bowie|Elton John;Marc Bolan;Freddie Mercury|Ziggy was a stage persona.
+2|Which composer wrote The Four Seasons?|Vivaldi|Handel;Bach;Haydn|It is a set of four violin concertos.
+2|Which Elton John song was rewritten in 1997 as a tribute to Princess Diana?|Candle in the Wind|Your Song;Rocket Man;Daniel|The original was about Marilyn Monroe.
+2|Which city did the band Oasis come from?|Manchester|Liverpool;Sheffield;Glasgow|The Gallagher brothers fronted the band.
+3|Who composed the opera The Magic Flute?|Mozart|Verdi;Puccini;Wagner|It premiered in Vienna in 1791.
+3|Which composer wrote The Planets suite?|Gustav Holst|Edward Elgar;Benjamin Britten;Ralph Vaughan Williams|It has seven movements.
+3|How many strings does a concert pedal harp usually have?|47|22;36;64|It has seven pedals.
+@ sports 5
+1|How often is golf's Ryder Cup normally held?|Every two years|Every year;Every three years;Every four years|It alternates between Europe and the United States.
+1|In which sport do teams compete for the Ashes?|Cricket|Rugby;Rowing;Hockey|England play Australia.
+1|In tennis, what is a score of zero called?|Love|Nil;Duck;Blank|A duck is a zero in cricket.
+2|How many players are there in a water polo team in the pool?|7|5;6;9|One of them is the goalkeeper.
+2|In which city is the Aintree Grand National held?|Liverpool|Manchester;York;Chester|The course is just north of the city centre.
+2|What colour jersey does the leader of the Tour de France wear?|Yellow|Green;Pink;White|Green is for the points leader.
+3|In darts, what is the lowest number of darts needed to finish 501?|9|8;10;12|It is called a nine-darter.
+3|Which British athlete won the 5,000m and 10,000m at London 2012?|Mo Farah|Steve Cram;Sebastian Coe;Greg Rutherford|He repeated the double in 2016.
+3|How high is a tennis net at its centre?|0.914 metres|1.07 metres;0.76 metres;1.2 metres|That is 3 feet.
+@ football 5
+1|Which city are the clubs Celtic and Rangers from?|Glasgow|Edinburgh;Aberdeen;Dundee|Their derby is called the Old Firm.
+1|Which club plays at Elland Road?|Leeds United|Sheffield United;Hull City;Burnley|It is in West Yorkshire.
+2|Who captained England to World Cup victory in 1966?|Bobby Moore|Bobby Charlton;Geoff Hurst;Gordon Banks|Hurst scored a hat-trick in the final.
+2|Which English club went unbeaten in the 2003–04 league season?|Arsenal|Manchester United;Chelsea;Liverpool|The team was nicknamed the Invincibles.
+3|Who is England's men's all-time top scorer?|Harry Kane|Wayne Rooney;Bobby Charlton;Gary Lineker|He passed Rooney's record in 2023.
+3|Which country won Euro 2004 against the odds?|Greece|Portugal;Czech Republic;Denmark|They beat the hosts in the final.
+@ food 5
+1|What is the main ingredient of a traditional pesto alla genovese, apart from oil?|Basil|Parsley;Spinach;Mint|It also has pine nuts and hard cheese.
+1|Which fish is traditionally used in a kipper?|Herring|Cod;Haddock;Mackerel|It is split, salted and smoked.
+2|What is the French term for cooking food slowly in its own fat?|Confit|Sauté;Flambé;Julienne|Duck is a classic example.
+2|Which nut is used to make marzipan?|Almond|Hazelnut;Cashew;Walnut|It is ground with sugar.
+2|Which region of France gives its name to a sparkling wine?|Champagne|Burgundy;Bordeaux;Alsace|Only wine from there may use the name.
+3|Which grain is used to make traditional Japanese sake?|Rice|Barley;Wheat;Millet|It is brewed more like beer than wine.
+3|What is the main ingredient in a traditional Scottish cullen skink?|Smoked haddock|Lamb;Venison;Mussels|It is a thick soup from the north-east coast.
+@ tech 5
+1|What does the "S" in HTTPS stand for?|Secure|Server;System;Standard|The connection is encrypted.
+1|Which company makes the iPhone?|Apple|Samsung;Google;Nokia|The first went on sale in 2007.
+2|Which unit is larger than a gigabyte?|Terabyte|Megabyte;Kilobyte;Nibble|A petabyte is larger still.
+2|In which decade did the compact disc first go on sale?|1980s|1960s;1970s;1990s|Players launched in 1982.
+3|What does GPS stand for?|Global Positioning System|General Pathfinding Service;Ground Plotting Satellite;Global Pointing Sensor|It uses signals from satellites.
+3|What was the name of the early network that led to the internet?|ARPANET|Ethernet;Usenet;Minitel|It first linked computers in 1969.
+@ books 5
+1|Who wrote Murder on the Orient Express?|Agatha Christie|Dorothy L. Sayers;Ian Rankin;P.D. James|Hercule Poirot solves the case.
+1|Which author created Discworld?|Terry Pratchett|Douglas Adams;Neil Gaiman;Philip Pullman|The world rides on four elephants.
+2|Who wrote Jane Eyre?|Charlotte Brontë|Emily Brontë;Anne Brontë;Jane Austen|Emily wrote Wuthering Heights.
+2|What is the answer to life, the universe and everything in The Hitchhiker's Guide?|42|7;101;13|Douglas Adams wrote it.
+3|Which novel begins in Maycomb, Alabama?|To Kill a Mockingbird|Of Mice and Men;The Help;Beloved|Harper Lee wrote it.
+3|Who wrote The Canterbury Tales?|Geoffrey Chaucer|John Donne;Edmund Spenser;Thomas Malory|It was written in the 1300s.
+@ landmarks 5
+1|Which city is home to the Acropolis?|Athens|Rome;Istanbul;Naples|The Parthenon stands on top of it.
+2|In which London building are the Crown Jewels kept?|Tower of London|Buckingham Palace;Westminster Abbey;Windsor Castle|Yeoman Warders guard the Tower.
+2|In which country would you find the Alhambra palace?|Spain|Morocco;Portugal;Italy|It overlooks Granada.
+3|In which country is the ancient site of Chichén Itzá?|Mexico|Guatemala;Peru;Honduras|It was a great Maya city.
+3|Which structure in Agra was commissioned by Shah Jahan?|Taj Mahal|Red Fort of Delhi;Qutub Minar;Gateway of India|It honours his wife Mumtaz Mahal.
+@ everyday 5
+1|What does the UK road sign shaped as an upside-down triangle mean?|Give way|Stop;No entry;Roundabout ahead|Stop signs are octagons.
+2|In the UK, what colour is the background of a motorway sign?|Blue|Green;White;Brown|Primary A-road signs are green.
+2|What is the standard rate of VAT in the UK?|20%|15%;17.5%;25%|It rose to that level in 2011.
+3|What does a brown road sign usually point to?|Tourist attractions|Hospitals;Diversions;Schools|They often carry a small symbol.
+3|How many pounds are there in a stone?|14|12;16;20|A stone is about 6.35 kg.

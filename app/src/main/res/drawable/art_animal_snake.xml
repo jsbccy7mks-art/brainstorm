@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn by tools/art.py. Do not edit by hand. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+    <path android:pathData="M78,84 Q20,96 22,74 Q24,58 54,62 Q78,64 74,48 Q70,36 46,40" android:strokeColor="#69D84F" android:strokeWidth="14" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M78,84 L94,78" android:strokeColor="#69D84F" android:strokeWidth="8" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M17,34 A19,15 0 1,0 55,34 A19,15 0 1,0 17,34 Z" android:fillColor="#69D84F" />
+    <path android:pathData="M23.11,29 A5.89,5.89 0 1,0 34.89,29 A5.89,5.89 0 1,0 23.11,29 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M25.2,29.5 A3.8,3.8 0 1,0 32.8,29.5 A3.8,3.8 0 1,0 25.2,29.5 Z" android:fillColor="#1B1035" />
+    <path android:pathData="M29.04,27.67 A1.29,1.29 0 1,0 31.62,27.67 A1.29,1.29 0 1,0 29.04,27.67 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M37.11,29 A5.89,5.89 0 1,0 48.89,29 A5.89,5.89 0 1,0 37.11,29 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M39.2,29.5 A3.8,3.8 0 1,0 46.8,29.5 A3.8,3.8 0 1,0 39.2,29.5 Z" android:fillColor="#1B1035" />
+    <path android:pathData="M43.04,27.67 A1.29,1.29 0 1,0 45.62,27.67 A1.29,1.29 0 1,0 43.04,27.67 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M18,39 L5,42 L0,38 M5,42 L1,47" android:strokeColor="#FF3D5A" android:strokeWidth="2.4" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M41,74 A3,3 0 1,0 47,74 A3,3 0 1,0 41,74 Z" android:fillColor="#2F9E3A" />
+    <path android:pathData="M59,87 A3,3 0 1,0 65,87 A3,3 0 1,0 59,87 Z" android:fillColor="#2F9E3A" />
+    <path android:pathData="M63,63 A3,3 0 1,0 69,63 A3,3 0 1,0 63,63 Z" android:fillColor="#2F9E3A" />
+</vector>
