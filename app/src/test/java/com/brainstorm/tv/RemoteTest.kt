@@ -320,14 +320,17 @@ class RemoteTest {
         picture("menu-home-continue")
         assertOn("Continue game")
 
-        // Read back from the files, as after the TV has been switched off. The app saves through its
-        // application context, so look there.
-        Thread.sleep(500)
+        // Read back from the files, as after the TV has been switched off. Saving happens on its own
+        // thread, so first wait for that thread to finish what it was given.
+        fun field(owner: Any, name: String): Any =
+            owner.javaClass.getDeclaredField(name).apply { isAccessible = true }.get(owner)!!
+        val store = field(model, "store")
+        (field(store, "writer") as java.util.concurrent.ExecutorService).submit {}.get(10, java.util.concurrent.TimeUnit.SECONDS)
+        val dir = field(store, "dir") as java.io.File
         val app = rule.activity.application
-        val file = java.io.File(app.filesDir, "game.json")
+        val file = java.io.File(dir, "game.json")
         assertTrue(
-            "No save file: app ${app.filesDir} ${app.filesDir.list()?.toList()}, " +
-                "screen ${rule.activity.filesDir}, runner ${RuntimeEnvironment.getApplication().filesDir}",
+            "No save file. Store folder $dir holds ${dir.list()?.toList()}; app folder ${app.filesDir}",
             file.exists(),
         )
         val again = AppModel(app)
