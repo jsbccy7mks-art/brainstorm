@@ -13,6 +13,7 @@ import com.brainstorm.engine.GameLength
 import com.brainstorm.engine.Phase
 import com.brainstorm.engine.Plan
 import com.brainstorm.engine.RoundType
+import com.brainstorm.tv.data.Settings
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNotNull
@@ -42,14 +43,28 @@ class RemoteTest {
     private val model: AppModel get() = rule.activity.model
     private val saved = HashSet<String>()
 
+    /** Lets time go by in small steps, so that every change is drawn and acted on as on a real screen. */
     private fun pass(ms: Long) {
-        rule.mainClock.advanceTimeBy(ms)
-        shadowOf(Looper.getMainLooper()).idleFor(Duration.ofMillis(ms))
-        rule.mainClock.advanceTimeByFrame()
+        val looper = shadowOf(Looper.getMainLooper())
+        looper.idle()
+        var left = ms
+        while (left > 0) {
+            val step = minOf(left, 50L)
+            rule.mainClock.advanceTimeBy(step)
+            looper.idleFor(Duration.ofMillis(step))
+            left -= step
+        }
     }
 
     private fun begin() {
         rule.mainClock.autoAdvance = false
+        // Start from an empty television, whatever ran before.
+        rule.runOnUiThread {
+            if (model.savedGame != null) model.abandon()
+            model.profiles.map { it.id }.forEach { model.deletePlayer(it) }
+            model.clearHistory()
+            model.update(Settings())
+        }
         pass(1000)
     }
 

@@ -148,6 +148,7 @@ fun OptionsScreen(model: AppModel) {
         Column(
             Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 24.dp, vertical = 6.dp),
             verticalArrangement = Arrangement.spacedBy(6.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             row("Music volume", volume(s.musicVolume), true) { s.copy(musicVolume = level(s.musicVolume, it)) }
             row("Sound effects volume", volume(s.effectsVolume)) { s.copy(effectsVolume = level(s.effectsVolume, it)) }
