@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -45,7 +46,7 @@ fun UpdateScreen(model: AppModel) {
                 val size = if (release.sizeBytes > 0) "  ·  %.1f MB".format(release.sizeBytes / 1_000_000.0) else ""
                 Txt("Version ${release.version} is ready$size", 22.sp, Gold, weight = FontWeightBold)
                 Spacer(Modifier.height(10.dp))
-                Column(Modifier.width(720.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                Column(Modifier.widthIn(max = 720.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                     for (line in release.notes.take(NOTES)) Txt("•  $line", 14.sp, Soft, lines = 1)
                 }
                 Buttons {

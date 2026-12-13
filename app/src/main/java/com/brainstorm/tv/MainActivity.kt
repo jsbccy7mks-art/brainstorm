@@ -6,11 +6,15 @@ import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.viewModels
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
 import com.brainstorm.tv.ui.BrainstormApp
 import com.brainstorm.tv.ui.FocusKeeper
 
 class MainActivity : ComponentActivity() {
-    val model: AppModel by viewModels()
+    // Built from this activity's own application. The standard factory remembers the first one it ever saw,
+    // which made each test run on the data left behind by the one before.
+    val model: AppModel by viewModels { viewModelFactory { initializer { AppModel(application) } } }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
