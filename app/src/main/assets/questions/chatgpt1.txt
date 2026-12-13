@@ -1,0 +1,879 @@
+!pack chatgpt-family
+!version 1
+!source Written with ChatGPT for Brainstorm and supplied by the game owner. Not checked against outside sources.
+
+@ general 0
+2|Which shape has three sides?|🔺 Triangle|🟦 Square;⚪ Circle;🔶 Diamond|A triangle has three straight sides.
+2|Which animal lives in the sea?|🐬 Dolphin|🐴 Horse;🐰 Rabbit;🐔 Chicken|Dolphins are mammals.
+3|Which part of your body helps you smell?|👃 Nose|👂 Ear;👁️ Eye;🦶 Foot|Your nose detects smells.
+@ general 1
+1|How many days are there in a week?|Seven|Five;Six;Eight|A week contains seven days.
+2|How many minutes are there in two hours?|120|60;90;150|Each hour contains 60 minutes.
+2|What is the largest animal on Earth?|Blue whale|African elephant;Giraffe;Great white shark|Blue whales can reach about 30 metres.
+2|Which country is famous for the Eiffel Tower?|France|Spain;Italy;Germany|The tower stands in Paris.
+3|Which material is commonly made from wood fibres?|Paper|Glass;Steel;Plastic|Most paper is made using wood fibres.
+3|How many sides does an octagon have?|Eight|Six;Seven;Nine|An octagon has eight sides.
+@ general 2
+2|Who wrote Charlie and the Chocolate Factory?|Roald Dahl|J. K. Rowling;Enid Blyton;David Walliams|The book was published in 1964.
+3|Which layer of Earth lies between the crust and core?|Mantle|Atmosphere;Ozone layer;Ocean|The mantle makes up most of Earth's volume.
+@ general 3
+1|Which ocean lies between Europe and North America?|Atlantic Ocean|Pacific Ocean;Indian Ocean;Southern Ocean|The Atlantic separates these continents.
+3|Which civilisation developed cuneiform writing?|Sumerians|Vikings;Aztecs;Romans|Cuneiform uses wedge-shaped marks.
+3|What is the name for animals that are active at twilight?|Crepuscular|Nocturnal;Diurnal;Aquatic|They are active around dawn and dusk.
+@ general 4
+1|Which country is the birthplace of the ancient Olympic Games?|Greece|Italy;Egypt;Turkey|The ancient games were held at Olympia.
+1|What is the largest internal organ in the human body?|Liver|Heart;Brain;Kidney|The liver performs many vital functions.
+2|Which 1919 treaty established peace between Germany and the major Allied powers?|Treaty of Versailles|Treaty of Paris;Treaty of Rome;Treaty of Utrecht|It was signed in 1919.
+2|Which European capital stands on the River Tagus?|Lisbon|Madrid;Rome;Vienna|The Tagus flows through Spain and Portugal.
+3|What is the boundary between Earth's crust and mantle called?|Mohorovičić discontinuity|Gutenberg discontinuity;Van Allen belt;Mariana Trench|It is commonly called the Moho.
+3|Which element has the atomic number 74?|Tungsten|Titanium;Platinum;Mercury|Its symbol is W.
+@ general 5
+1|Which British monarch immediately preceded Queen Elizabeth II?|George VI|George V;Edward VIII;William IV|George VI was her father.
+2|Which country was historically known as Abyssinia?|Ethiopia|Morocco;Sudan;Kenya|Abyssinia is a historical name for Ethiopia.
+2|Which artist painted The Persistence of Memory?|Salvador Dalí|Henri Matisse;Paul Cézanne;Edvard Munch|It features melting clocks.
+2|What is the anatomical term for the kneecap?|Patella|Scapula;Tibia;Clavicle|It protects the front of the knee.
+2|Which Roman emperor commissioned Hadrian's Wall?|Hadrian|Nero;Augustus;Claudius|Construction began in AD 122.
+3|Which ancient Greek mathematician wrote Elements?|Euclid|Archimedes;Pythagoras;Eratosthenes|Elements is a foundational geometry text.
+3|Which peace settlement ended the Thirty Years' War in 1648?|Peace of Westphalia|Treaty of Versailles;Treaty of Tordesillas;Peace of Augsburg|It reshaped European political relations.
+@ animals 0
+2|Which animal makes a web?|🕷️ Spider|🦀 Crab;🐜 Ant;🦆 Duck|Many spiders spin silk webs.
+3|Which slow garden creature carries a spiral shell?|🐌 Snail|🪱 Worm;🦋 Butterfly;🐝 Bee|A snail's shell protects its body.
+@ animals 1
+2|Which animal is a reptile?|Crocodile|Dolphin;Rabbit;Eagle|Crocodiles are cold-blooded reptiles.
+@ animals 2
+1|Which animal uses echolocation to hunt in darkness?|Bat|Elephant;Ostrich;Giraffe|Many bats locate prey using echoes.
+1|Which animal has three hearts?|Octopus|Crab;Seahorse;Starfish|Two pump blood to the gills and one to the body.
+2|What is a female deer called?|Doe|Ewe;Mare;Sow|A doe is a female deer in many species.
+3|What is a young salmon called?|Fry|Foal;Leveret;Calf|A young salmon is known as a fry.
+@ animals 3
+1|Which polysaccharide is a major structural component of insect exoskeletons?|Chitin|Keratin;Collagen;Cellulose|Chitin is a structural polysaccharide.
+1|Which group includes newts and salamanders?|Amphibians|Reptiles;Mammals;Arachnids|Their life cycles often involve water.
+1|What is a young eagle called?|Eaglet|Fry;Gosling;Cygnet|A young eagle is known as an eaglet.
+2|Which animal is a marsupial?|Wombat|Lemur;Sloth;Porcupine|Wombats raise their young in pouches.
+3|What is a young pigeon called?|Squab|Joey;Eaglet;Duckling|A young pigeon is known as a squab.
+@ animals 4
+1|Which class of animals includes squid and cuttlefish?|Cephalopods|Gastropods;Bivalves;Crustaceans|Cephalopods have arms around the head.
+1|Which birds belong to the family Corvidae?|Crows|Swans;Flamingos;Penguins|Corvids include crows and ravens.
+2|What is the larval stage of a butterfly called?|Caterpillar|Nymph;Maggot;Tadpole|Caterpillars later form pupae.
+3|What do baleen whales use baleen for?|Filtering food|Producing venom;Detecting light;Storing fat|Baleen plates filter prey from water.
+@ animals 5
+1|What is the term for egg-laying animals?|Oviparous|Viviparous;Endothermic;Nocturnal|Oviparous animals lay eggs.
+1|Which animal group has a water vascular system?|Echinoderms|Annelids;Molluscs;Cnidarians|Starfish use this system to operate tube feet.
+2|Which mammal has a venomous spur on the male's hind leg?|Platypus|Echidna;Wombat;Pangolin|Male platypuses have venomous ankle spurs.
+3|Which order includes butterflies and moths?|Lepidoptera|Coleoptera;Diptera;Hymenoptera|Their wings are covered in scales.
+@ colours 0
+1|What colour is the middle light on UK traffic lights?|🟠 Amber|🟣 Purple;🩷 Pink;🔵 Blue|The light is officially called amber.
+2|What colour is the background of a UK STOP sign?|🔴 Red|🟢 Green;🟣 Purple;🟠 Orange|Stop signs use red to stand out.
+2|What colour is a blackbird's body if it is an adult male?|⚫ Black|🟡 Yellow;🩷 Pink;⚪ White|Male common blackbirds have black plumage.
+@ colours 1
+1|What colour do you add to paint to make a lighter tint?|White|Black;Brown;Navy|White paint creates a lighter tint.
+3|Which colour comes between green and violet in a simple rainbow?|Blue|Red;Orange;Yellow|Blue is towards the shorter-wavelength end.
+@ colours 2
+1|Which three colours are the primary colours of light?|Red, green, blue|Red, yellow, blue;Cyan, magenta, yellow;Black, white, grey|Screens use additive RGB colour.
+1|What colour are the outermost stripes of the French flag?|Blue and red|Green and yellow;Black and white;Pink and orange|The French flag has a white middle stripe.
+2|What colour is opposite green on a traditional artist's colour wheel?|Red|Blue;Yellow;Orange|Red and green are traditional complementary colours.
+2|What colour is a typical emerald?|Green|Red;Blue;Orange|Emerald is a green variety of beryl.
+3|Which colour does the word scarlet describe?|Red|Blue;Green;Grey|Scarlet is a vivid red.
+@ colours 3
+1|Which colour is made by combining blue and red light?|Magenta|Yellow;Cyan;Green|Magenta is a non-spectral colour.
+1|Which gemstone is a red variety of corundum?|Ruby|Emerald;Opal;Amethyst|Chromium gives ruby its red colour.
+2|Which colour is cyan's complement in additive RGB colour?|Red|Green;Blue;White|Cyan is a combination of green and blue light.
+2|Which colour is traditionally associated with the gemstone amethyst?|Purple|Orange;Green;Yellow|Amethyst is a violet variety of quartz.
+3|Which visible colour has the longest wavelength?|Red|Violet;Blue;Green|Red lies at the long-wavelength end of the spectrum.
+3|What is the complementary colour of yellow light in RGB?|Blue|Red;Green;Orange|Blue light added to yellow light produces white.
+@ colours 4
+1|In CMYK printing, what does K represent?|Black|Khaki;Kelly green;Kobalt blue|K denotes the black key plate.
+1|What colour is opposite blue in the traditional RYB colour wheel?|Orange|Green;Red;Violet|Blue and orange are complementary in RYB.
+1|What is the additive RGB hexadecimal code for pure red?|#FF0000|#00FF00;#0000FF;#FFFFFF|The first byte represents the red channel.
+2|Which term describes a colour's purity or intensity?|Saturation|Hue;Contrast;Opacity|Lower saturation makes a colour more greyish.
+2|Which component of HSL describes a colour's position around the colour wheel?|Hue|Saturation;Lightness;Opacity|Hue is expressed as an angle.
+3|Which pigment gives human skin much of its colour?|Melanin|Keratin;Insulin;Collagen|Melanin also colours hair and eyes.
+3|What colour is associated with the sodium flame test?|Yellow|Green;Lilac;Crimson|Sodium emits strong yellow spectral lines.
+@ colours 5
+1|Which historical purple dye was obtained from marine snails?|Tyrian purple|Prussian blue;Indian yellow;Verdigris|Tyrian purple was highly prized in antiquity.
+1|What does metamerism describe in colour science?|Colours matching under one light|A colour becoming transparent;Light splitting into a spectrum;A pigment dissolving in water|Two samples can match under one illuminant but differ under another.
+1|Which colour is a traditional red pigment based on mercury sulphide?|Vermilion|Ultramarine;Viridian;Ochre|Vermilion is made from cinnabar or synthetic mercury sulphide.
+2|Which blue pigment was traditionally made from lapis lazuli?|Ultramarine|Viridian;Carmine;Ochre|Natural ultramarine was historically expensive.
+2|Which word describes an inability to perceive colour in its complete form?|Achromatopsia|Astigmatism;Myopia;Hyperopia|Complete achromatopsia involves absent colour vision.
+3|Which colour is a traditional copper-based green pigment?|Verdigris|Vermilion;Cinnabar;Sepia|Verdigris forms on copper and its alloys.
+3|Which colour is associated with the mineral azurite?|Blue|Red;Yellow;White|Azurite is a blue copper carbonate mineral.
+@ science 0
+1|What do plants need to drink to grow?|💧 Water|🥛 Milk;🧃 Juice;🛢️ Oil|Roots absorb water from soil.
+1|Which body part helps you hear?|👂 Ear|👃 Nose;🦶 Foot;✋ Hand|Ears detect sound.
+@ science 1
+1|What does a magnet attract most strongly?|Iron|Wood;Rubber;Paper|Iron is ferromagnetic.
+3|What state of matter is steam?|Gas|Solid;Liquid;Crystal|Water vapour is gaseous water.
+@ science 2
+1|What is the chemical symbol for oxygen?|O|P;H;Hg|O is the international chemical symbol for oxygen.
+1|What is the chemical symbol for hydrogen?|H|Mn;Cu;Pb|H is the international chemical symbol for hydrogen.
+1|What is the chemical symbol for carbon?|C|Br;Hf;Mg|C is the international chemical symbol for carbon.
+2|Which organ removes waste from blood to make urine?|Kidney|Heart;Lung;Stomach|Kidneys filter blood.
+2|What is the chemical symbol for nitrogen?|N|Mo;Zn;H|N is the international chemical symbol for nitrogen.
+3|What is the change from liquid to gas at the surface called?|Evaporation|Freezing;Condensation;Melting|Evaporation occurs at a liquid's surface.
+@ science 3
+1|What is the pH of pure water at 25 degrees Celsius?|7|0;5;14|Pure water is neutral at that temperature.
+1|What is the chemical symbol for calcium?|Ca|H;C;Na|Ca is the international chemical symbol for calcium.
+1|What is the chemical symbol for chlorine?|Cl|Hg;Ca;Al|Cl is the international chemical symbol for chlorine.
+2|What is the chemical symbol for magnesium?|Mg|Pb;Ca;H|Mg is the international chemical symbol for magnesium.
+2|What is the chemical symbol for aluminium?|Al|Zr;Hg;C|Al is the international chemical symbol for aluminium.
+2|What is the chemical symbol for copper?|Cu|P;Zr;Pb|Cu is the international chemical symbol for copper.
+@ science 4
+1|Which law relates gas pressure and volume at constant temperature?|Boyle's law|Charles's law;Hooke's law;Ohm's law|Pressure is inversely proportional to volume.
+1|What is the chemical symbol for zinc?|Zn|P;Cr;Pb|Zn is the international chemical symbol for zinc.
+1|What is the chemical symbol for silicon?|Si|Cl;Mn;Ru|Si is the international chemical symbol for silicon.
+2|Which bond involves sharing pairs of electrons?|Covalent|Ionic;Hydrogen;Metallic|Covalent bonds involve shared electrons.
+2|What is the chemical symbol for phosphorus?|P|C;Al;Na|P is the international chemical symbol for phosphorus.
+2|What is the chemical symbol for bromine?|Br|Zn;H;Cl|Br is the international chemical symbol for bromine.
+3|Which organelle produces most ATP during aerobic respiration?|Mitochondrion|Ribosome;Lysosome;Nucleus|Mitochondria carry out oxidative phosphorylation.
+3|What is the chemical symbol for antimony?|Sb|Mg;Al;Ca|Sb is the international chemical symbol for antimony.
+3|What is the chemical symbol for manganese?|Mn|Al;Si;Fe|Mn is the international chemical symbol for manganese.
+3|What is the chemical symbol for chromium?|Cr|Sn;Na;Si|Cr is the international chemical symbol for chromium.
+@ science 5
+1|Which particle mediates the electromagnetic interaction?|Photon|Gluon;Neutrino;Higgs boson|Photons are quanta of electromagnetic radiation.
+1|What is the change directly from solid to gas called?|Sublimation|Deposition;Condensation;Fusion|Dry ice sublimes at atmospheric pressure.
+1|What is the chemical symbol for platinum?|Pt|Al;Pb;Sb|Pt is the international chemical symbol for platinum.
+1|What is the chemical symbol for uranium?|U|C;Cl;Al|U is the international chemical symbol for uranium.
+2|What is the SI unit of catalytic activity?|Katal|Siemens;Weber;Tesla|One katal corresponds to one mole per second.
+2|What is the chemical symbol for molybdenum?|Mo|Ca;P;O|Mo is the international chemical symbol for molybdenum.
+2|What is the chemical symbol for zirconium?|Zr|Pt;Mo;Ru|Zr is the international chemical symbol for zirconium.
+2|What is the chemical symbol for bismuth?|Bi|Sb;Mo;Re|Bi is the international chemical symbol for bismuth.
+3|Which enzyme synthesises DNA from an RNA template?|Reverse transcriptase|Ligase;Amylase;Pepsin|It is used by retroviruses.
+3|What is the chemical symbol for hafnium?|Hf|He;Cl;Cr|Hf is the international chemical symbol for hafnium.
+3|What is the chemical symbol for ruthenium?|Ru|Cu;Au;Bi|Ru is the international chemical symbol for ruthenium.
+3|What is the chemical symbol for rhenium?|Re|Si;Na;Fe|Re is the international chemical symbol for rhenium.
+@ maths 0
+1|You have 3 apples and eat 1. How many are left?|🔢 2|🔢 3;🔢 5;🔢 4|3 take away 1 leaves 2.
+1|You have 6 apples and eat 1. How many are left?|🔢 5|🔢 2;🔢 3;🔢 6|6 take away 1 leaves 5.
+1|You have 4 apples and eat 2. How many are left?|🔢 2|🔢 3;🔢 6;🔢 5|4 take away 2 leaves 2.
+1|You have 7 apples and eat 2. How many are left?|🔢 5|🔢 8;🔢 3;🔢 7|7 take away 2 leaves 5.
+1|How many corners does a square have?|4️⃣ Four|1️⃣ One;3️⃣ Three;5️⃣ Five|Squares have four corners.
+1|How many sides does a circle have if we count straight sides?|0️⃣ Zero|1️⃣ One;2️⃣ Two;3️⃣ Three|A circle has no straight sides.
+2|What is 5 plus 1?|🔢 6|🔢 9;🔢 3;🔢 7|5 plus 1 equals 6.
+2|You have 4 apples and eat 1. How many are left?|🔢 3|🔢 6;🔢 4;🔢 1|4 take away 1 leaves 3.
+2|You have 7 apples and eat 1. How many are left?|🔢 6|🔢 3;🔢 7;🔢 5|7 take away 1 leaves 6.
+2|You have 5 apples and eat 2. How many are left?|🔢 3|🔢 5;🔢 6;🔢 0|5 take away 2 leaves 3.
+2|You have 3 apples and eat 3. How many are left?|🔢 0|🔢 1;🔢 2;🔢 4|3 take away 3 leaves 0.
+2|Which number comes after nine?|🔟 Ten|6️⃣ Six;8️⃣ Eight;7️⃣ Seven|Ten is one more than nine.
+3|You have 5 apples and eat 1. How many are left?|🔢 4|🔢 3;🔢 5;🔢 2|5 take away 1 leaves 4.
+3|You have 3 apples and eat 2. How many are left?|🔢 1|🔢 5;🔢 4;🔢 2|3 take away 2 leaves 1.
+3|You have 6 apples and eat 2. How many are left?|🔢 4|🔢 7;🔢 2;🔢 1|6 take away 2 leaves 4.
+3|You have 4 apples and eat 3. How many are left?|🔢 1|🔢 4;🔢 2;🔢 3|4 take away 3 leaves 1.
+@ maths 1
+1|What is 2 times 2?|4|1;2;3|2 times 2 is 4.
+1|What is 5 times 2?|10|13;8;11|5 times 2 is 10.
+1|What is 2 times 3?|6|7;3;8|2 times 3 is 6.
+1|What is 5 times 3?|15|14;12;17|5 times 3 is 15.
+1|You have 3 pencils and get 2 more. How many now?|5|4;3;2|3 plus 2 equals 5.
+1|You have 6 pencils and get 5 more. How many now?|11|8;10;13|6 plus 5 equals 11.
+1|You have 9 pencils and get 4 more. How many now?|13|10;16;15|9 plus 4 equals 13.
+1|You have 12 pencils and get 3 more. How many now?|15|14;12;18|12 plus 3 equals 15.
+1|What is the name for a shape with six sides?|Hexagon|Pentagon;Octagon;Triangle|A hexagon has six sides.
+2|What is 6 times 2?|12|14;15;10|6 times 2 is 12.
+2|What is 3 times 3?|9|8;11;6|3 times 3 is 9.
+2|What is 6 times 3?|18|16;21;17|6 times 3 is 18.
+2|You have 4 pencils and get 3 more. How many now?|7|9;8;4|4 plus 3 equals 7.
+2|You have 7 pencils and get 2 more. How many now?|9|11;12;6|7 plus 2 equals 9.
+2|You have 10 pencils and get 5 more. How many now?|15|12;17;16|10 plus 5 equals 15.
+2|You have 13 pencils and get 4 more. How many now?|17|20;18;14|13 plus 4 equals 17.
+3|What is 4 times 2?|8|6;11;5|4 times 2 is 8.
+3|What is 7 times 2?|14|16;13;12|7 times 2 is 14.
+3|What is 4 times 3?|12|13;15;9|4 times 3 is 12.
+3|What is 7 times 3?|21|23;20;24|7 times 3 is 21.
+3|You have 5 pencils and get 4 more. How many now?|9|11;6;8|5 plus 4 equals 9.
+3|You have 8 pencils and get 3 more. How many now?|11|13;10;8|8 plus 3 equals 11.
+3|You have 11 pencils and get 2 more. How many now?|13|16;10;11|11 plus 2 equals 13.
+3|You have 14 pencils and get 5 more. How many now?|19|22;16;18|14 plus 5 equals 19.
+@ maths 2
+1|What is 6 divided by 3?|2|5;6;3|3 times 2 equals 6.
+1|What is 30 divided by 6?|5|6;3;7|6 times 5 equals 30.
+1|What is 72 divided by 9?|8|7;11;6|9 times 8 equals 72.
+1|What is 48 divided by 12?|4|5;3;2|12 times 4 equals 48.
+1|A rectangle is 3 cm long and 2 cm wide. What is its perimeter?|10 cm|14 cm;12 cm;6 cm|Twice 3 plus twice 2 equals 10 cm.
+1|A rectangle is 6 cm long and 5 cm wide. What is its perimeter?|22 cm|28 cm;26 cm;16 cm|Twice 6 plus twice 5 equals 22 cm.
+1|A rectangle is 9 cm long and 2 cm wide. What is its perimeter?|22 cm|24 cm;28 cm;16 cm|Twice 9 plus twice 2 equals 22 cm.
+1|A rectangle is 12 cm long and 5 cm wide. What is its perimeter?|34 cm|30 cm;40 cm;32 cm|Twice 12 plus twice 5 equals 34 cm.
+1|What is three quarters as a decimal?|0.75|0.25;0.3;0.34|Three divided by four equals 0.75.
+2|What is 12 divided by 4?|3|4;6;5|4 times 3 equals 12.
+2|What is 42 divided by 7?|6|3;4;5|7 times 6 equals 42.
+2|What is 20 divided by 10?|2|6;4;5|10 times 2 equals 20.
+2|What is 65 divided by 13?|5|4;6;2|13 times 5 equals 65.
+2|A rectangle is 4 cm long and 3 cm wide. What is its perimeter?|14 cm|12 cm;16 cm;20 cm|Twice 4 plus twice 3 equals 14 cm.
+2|A rectangle is 7 cm long and 6 cm wide. What is its perimeter?|26 cm|32 cm;30 cm;22 cm|Twice 7 plus twice 6 equals 26 cm.
+2|A rectangle is 10 cm long and 3 cm wide. What is its perimeter?|26 cm|20 cm;22 cm;30 cm|Twice 10 plus twice 3 equals 26 cm.
+2|A rectangle is 13 cm long and 6 cm wide. What is its perimeter?|38 cm|42 cm;36 cm;34 cm|Twice 13 plus twice 6 equals 38 cm.
+2|What is the smallest prime number?|2|0;1;3|Two has exactly two positive factors.
+3|What is 20 divided by 5?|4|5;2;7|5 times 4 equals 20.
+3|What is 56 divided by 8?|7|5;8;9|8 times 7 equals 56.
+3|What is 33 divided by 11?|3|6;5;1|11 times 3 equals 33.
+3|What is 84 divided by 14?|6|3;5;9|14 times 6 equals 84.
+3|A rectangle is 5 cm long and 4 cm wide. What is its perimeter?|18 cm|22 cm;24 cm;16 cm|Twice 5 plus twice 4 equals 18 cm.
+3|A rectangle is 8 cm long and 7 cm wide. What is its perimeter?|30 cm|28 cm;26 cm;32 cm|Twice 8 plus twice 7 equals 30 cm.
+3|A rectangle is 11 cm long and 4 cm wide. What is its perimeter?|30 cm|24 cm;34 cm;26 cm|Twice 11 plus twice 4 equals 30 cm.
+3|A rectangle is 14 cm long and 7 cm wide. What is its perimeter?|42 cm|40 cm;44 cm;46 cm|Twice 14 plus twice 7 equals 42 cm.
+@ maths 3
+1|What is 10% of 80?|8|5;10;7|80 multiplied by 10/100 equals 8.
+1|What is 50% of 140?|70|67;69;72|140 multiplied by 50/100 equals 70.
+1|What is 20% of 200?|40|42;38;41|200 multiplied by 20/100 equals 40.
+1|What is 75% of 260?|195|192;194;197|260 multiplied by 75/100 equals 195.
+1|A triangle has base 6 cm and height 4 cm. What is its area?|12 cm²|6 cm²;10 cm²;16 cm²|Half of 6 times 4 equals 12 square centimetres.
+1|A triangle has base 12 cm and height 7 cm. What is its area?|42 cm²|40 cm²;38 cm²;46 cm²|Half of 12 times 7 equals 42 square centimetres.
+1|A triangle has base 18 cm and height 4 cm. What is its area?|36 cm²|40 cm²;42 cm²;30 cm²|Half of 18 times 4 equals 36 square centimetres.
+1|A triangle has base 24 cm and height 7 cm. What is its area?|84 cm²|80 cm²;78 cm²;88 cm²|Half of 24 times 7 equals 84 square centimetres.
+1|What is the circumference of a circle divided by its diameter?|Pi|Euler's number;Phi;One|Pi is approximately 3.14159.
+1|What is the sum of the interior angles of a triangle in Euclidean geometry?|180 degrees|90 degrees;270 degrees;360 degrees|All Euclidean triangles have this angle sum.
+2|What is 20% of 100?|20|21;23;18|100 multiplied by 20/100 equals 20.
+2|What is 75% of 160?|120|117;123;121|160 multiplied by 75/100 equals 120.
+2|What is 25% of 220?|55|56;53;58|220 multiplied by 25/100 equals 55.
+2|What is 10% of 280?|28|27;25;30|280 multiplied by 10/100 equals 28.
+2|A triangle has base 8 cm and height 5 cm. What is its area?|20 cm²|26 cm²;22 cm²;16 cm²|Half of 8 times 5 equals 20 square centimetres.
+2|A triangle has base 14 cm and height 8 cm. What is its area?|56 cm²|60 cm²;52 cm²;58 cm²|Half of 14 times 8 equals 56 square centimetres.
+2|A triangle has base 20 cm and height 5 cm. What is its area?|50 cm²|44 cm²;54 cm²;52 cm²|Half of 20 times 5 equals 50 square centimetres.
+2|A triangle has base 26 cm and height 8 cm. What is its area?|104 cm²|110 cm²;106 cm²;98 cm²|Half of 26 times 8 equals 104 square centimetres.
+3|What is 25% of 120?|30|33;28;31|120 multiplied by 25/100 equals 30.
+3|What is 10% of 180?|18|17;19;16|180 multiplied by 10/100 equals 18.
+3|What is 50% of 240?|120|123;117;118|240 multiplied by 50/100 equals 120.
+3|What is 20% of 300?|60|58;61;62|300 multiplied by 20/100 equals 60.
+3|A triangle has base 10 cm and height 6 cm. What is its area?|30 cm²|26 cm²;28 cm²;24 cm²|Half of 10 times 6 equals 30 square centimetres.
+3|A triangle has base 16 cm and height 9 cm. What is its area?|72 cm²|66 cm²;70 cm²;76 cm²|Half of 16 times 9 equals 72 square centimetres.
+3|A triangle has base 22 cm and height 6 cm. What is its area?|66 cm²|72 cm²;62 cm²;60 cm²|Half of 22 times 6 equals 66 square centimetres.
+3|A triangle has base 28 cm and height 9 cm. What is its area?|126 cm²|130 cm²;132 cm²;122 cm²|Half of 28 times 9 equals 126 square centimetres.
+3|What is the probability of rolling a six on a fair six-sided die?|1/6|1/2;1/3;5/6|One of six equally likely outcomes is a six.
+@ maths 4
+1|What is 2 squared plus 3 squared?|13|14;12;16|4 plus 9 equals 13.
+1|What is 5 squared plus 6 squared?|61|58;60;62|25 plus 36 equals 61.
+1|What is 8 squared plus 5 squared?|89|88;90;86|64 plus 25 equals 89.
+1|What is 11 squared plus 4 squared?|137|136;135;140|121 plus 16 equals 137.
+1|What is the gradient of a line through (0, 0) and (3, 6)?|2|3;4;5|Rise 6 divided by run 3 equals 2.
+1|What is the gradient of a line through (0, 0) and (6, 30)?|5|7;8;3|Rise 30 divided by run 6 equals 5.
+1|What is the gradient of a line through (0, 0) and (5, 40)?|8|6;11;5|Rise 40 divided by run 5 equals 8.
+1|What is the gradient of a line through (0, 0) and (4, 44)?|11|14;8;13|Rise 44 divided by run 4 equals 11.
+1|What is the derivative of x squared with respect to x?|2x|x;2;x cubed|The power rule gives 2x.
+1|What is the discriminant of ax² + bx + c = 0?|b² − 4ac|b² + 4ac;2a − b;b − 4ac|Its sign indicates the number of real roots.
+2|What is 6 squared plus 3 squared?|45|42;44;43|36 plus 9 equals 45.
+2|What is 9 squared plus 6 squared?|117|115;116;114|81 plus 36 equals 117.
+2|What is 12 squared plus 5 squared?|169|168;172;166|144 plus 25 equals 169.
+2|What is the gradient of a line through (0, 0) and (4, 12)?|3|1;0;6|Rise 12 divided by run 4 equals 3.
+2|What is the gradient of a line through (0, 0) and (3, 18)?|6|3;5;7|Rise 18 divided by run 3 equals 6.
+2|What is the gradient of a line through (0, 0) and (6, 54)?|9|11;6;7|Rise 54 divided by run 6 equals 9.
+2|What is the gradient of a line through (0, 0) and (5, 60)?|12|10;15;14|Rise 60 divided by run 5 equals 12.
+2|What is the value of sin 30 degrees?|1/2|0;1;Square root of 3 over 2|A 30-degree angle has sine one half.
+3|What is 4 squared plus 5 squared?|41|40;44;42|16 plus 25 equals 41.
+3|What is 7 squared plus 4 squared?|65|62;68;63|49 plus 16 equals 65.
+3|What is 10 squared plus 3 squared?|109|107;108;111|100 plus 9 equals 109.
+3|What is 13 squared plus 6 squared?|205|208;202;203|169 plus 36 equals 205.
+3|What is the gradient of a line through (0, 0) and (5, 20)?|4|1;2;5|Rise 20 divided by run 5 equals 4.
+3|What is the gradient of a line through (0, 0) and (4, 28)?|7|9;5;10|Rise 28 divided by run 4 equals 7.
+3|What is the gradient of a line through (0, 0) and (3, 30)?|10|7;9;11|Rise 30 divided by run 3 equals 10.
+3|What is the gradient of a line through (0, 0) and (6, 78)?|13|16;12;15|Rise 78 divided by run 6 equals 13.
+3|Which number is represented by the Roman numeral XLIX?|49|39;41;59|XL is 40 and IX is nine.
+@ maths 5
+1|If 2x + 1 = 7, what is x?|3|2;5;6|Subtract 1 then divide by 2 to get 3.
+1|If 5x + 4 = 34, what is x?|6|9;4;7|Subtract 4 then divide by 5 to get 6.
+1|If 2x + 7 = 25, what is x?|9|11;7;12|Subtract 7 then divide by 2 to get 9.
+1|If 5x + 10 = 70, what is x?|12|11;14;9|Subtract 10 then divide by 5 to get 12.
+1|What is (2 + 3) squared?|25|22;26;24|The sum is 5, whose square is 25.
+1|What is (5 + 6) squared?|121|124;123;120|The sum is 11, whose square is 121.
+1|What is (8 + 9) squared?|289|286;291;290|The sum is 17, whose square is 289.
+1|What is (11 + 5) squared?|256|258;255;257|The sum is 16, whose square is 256.
+1|What is the natural logarithm of e squared?|2|1;e;4|The natural logarithm reverses exponentiation with base e.
+2|If 3x + 2 = 14, what is x?|4|7;1;6|Subtract 2 then divide by 3 to get 4.
+2|If 6x + 5 = 47, what is x?|7|10;9;6|Subtract 5 then divide by 6 to get 7.
+2|If 3x + 8 = 38, what is x?|10|13;8;12|Subtract 8 then divide by 3 to get 10.
+2|If 6x + 11 = 89, what is x?|13|11;15;14|Subtract 11 then divide by 6 to get 13.
+2|What is (3 + 4) squared?|49|50;47;46|The sum is 7, whose square is 49.
+2|What is (6 + 7) squared?|169|166;172;170|The sum is 13, whose square is 169.
+2|What is (9 + 3) squared?|144|142;143;145|The sum is 12, whose square is 144.
+2|What is (12 + 6) squared?|324|321;323;327|The sum is 18, whose square is 324.
+2|What is the factorial of zero?|1|0;Undefined;10|Zero factorial is defined as one.
+3|If 4x + 3 = 23, what is x?|5|8;7;6|Subtract 3 then divide by 4 to get 5.
+3|If 7x + 6 = 62, what is x?|8|9;10;7|Subtract 6 then divide by 7 to get 8.
+3|If 4x + 9 = 53, what is x?|11|10;8;13|Subtract 9 then divide by 4 to get 11.
+3|If 7x + 12 = 110, what is x?|14|15;12;11|Subtract 12 then divide by 7 to get 14.
+3|What is (4 + 5) squared?|81|83;78;84|The sum is 9, whose square is 81.
+3|What is (7 + 8) squared?|225|226;223;222|The sum is 15, whose square is 225.
+3|What is (10 + 4) squared?|196|193;199;194|The sum is 14, whose square is 196.
+3|What is (13 + 7) squared?|400|402;401;399|The sum is 20, whose square is 400.
+3|What is the binary number 1011 in decimal?|11|9;13;15|Its place values are eight, two and one.
+@ geography 0
+1|What do we call a large area of salty water?|🌊 Sea|🌳 Forest;⛰️ Mountain;🛣️ Road|Seas are large bodies of salt water.
+1|Which shows you where places are?|🗺️ Map|🕐 Clock;🥄 Spoon;🥁 Drum|Maps represent places and routes.
+2|Which is the coldest place on this list?|❄️ Antarctica|🏜️ Desert;🏖️ Beach;🌴 Jungle|Antarctica is Earth's coldest continent.
+@ geography 1
+1|Which UK country has Cardiff as its capital?|Wales|England;Scotland;Northern Ireland|Cardiff is the capital of Wales.
+2|Which continent contains Kenya?|Africa|Europe;Asia;Australia|Kenya lies in East Africa.
+@ geography 2
+1|Which mountain is the highest above sea level in Britain?|Ben Nevis|Scafell Pike;Snowdon;Helvellyn|Ben Nevis is in Scotland.
+1|Which continent contains the Atacama Desert?|South America|Asia;Africa;Europe|The Atacama is largely in Chile.
+@ geography 3
+1|Which sea separates Italy from the Balkan peninsula?|Adriatic Sea|Baltic Sea;Black Sea;North Sea|The Adriatic is part of the Mediterranean.
+3|Which country contains the region of Transylvania?|Romania|Hungary;Bulgaria;Poland|Transylvania lies in central Romania.
+@ geography 4
+1|Which African country completely surrounds Lesotho?|South Africa|Botswana;Namibia;Zimbabwe|Lesotho is an enclave within South Africa.
+1|Which desert spans parts of Botswana and Namibia?|Kalahari|Gobi;Thar;Atacama|The Kalahari lies in southern Africa.
+3|Which country contains the modern region of Flanders?|Belgium|Austria;Poland;Denmark|Flanders is in northern Belgium.
+@ geography 5
+1|Which strait links the Black Sea to the Sea of Marmara?|Bosphorus|Dardanelles;Hormuz;Malacca|The Bosphorus runs through Istanbul.
+1|Which island is separated from mainland Italy by the Strait of Messina?|Sicily|Sardinia;Corsica;Elba|The strait lies between Sicily and Calabria.
+2|Which country's exclave is Nakhchivan?|Azerbaijan|Georgia;Armenia;Iran|Nakhchivan is separated from mainland Azerbaijan.
+3|Which river drains Lake Geneva?|Rhône|Rhine;Po;Loire|The Rhône flows onward through France.
+3|What is the capital of Botswana?|Gaborone|Lisbon;Antananarivo;Warsaw|Gaborone is the capital city of Botswana.
+3|What is the capital of Kyrgyzstan?|Bishkek|Warsaw;Thimphu;Rabat|Bishkek is the capital city of Kyrgyzstan.
+@ history 0
+1|What did many knights wear for protection?|📜 Armour|📜 Pyjamas;📜 Swimsuit;📜 Apron|Armour helped protect knights.
+1|Which animal often pulled old carriages?|🐴 Horse|🐟 Fish;🐰 Rabbit;🐧 Penguin|Horses pulled carriages before motor cars.
+2|What did kings and queens wear on their heads?|👑 Crown|👟 Shoes;🧤 Gloves;🧣 Scarf|Crowns are symbols of royalty.
+3|What did people often use to light rooms long ago?|🕯️ Candle|📺 Television;📱 Phone;💻 Computer|Candles provided light before electric lamps.
+@ history 1
+1|Who built many straight roads in ancient Britain?|Romans|Vikings;Tudors;Victorians|Roman roads connected settlements and forts.
+1|Which prehistoric creatures disappeared long before humans existed?|Non-bird dinosaurs|Woolly mammoths;Horses;Wolves|Non-avian dinosaurs died out about 66 million years ago.
+3|What type of vehicle was the Titanic?|Ship|Train;Plane;Car|The Titanic sank in 1912.
+@ history 2
+1|Which ancient civilisation built the Colosseum?|Romans|Greeks;Egyptians;Persians|The Colosseum opened in AD 80.
+2|Which city suffered the Great Fire of 1666?|London|Paris;Rome;York|The fire began in Pudding Lane.
+2|In which year did the start of the Second World War take place?|1939|1805;1869;1851|The date of the start of the Second World War was 1939.
+3|In which year did the signing of Magna Carta take place?|1215|1494;1605;1912|The date of the signing of Magna Carta was 1215.
+@ history 3
+1|Which English king agreed to Magna Carta in 1215?|John|Henry V;Richard III;Edward I|Magna Carta limited aspects of royal power.
+2|In which year did the formation of the United Kingdom of Great Britain and Ireland take place?|1801|1912;1939;1616|The date of the formation of the United Kingdom of Great Britain and Ireland was 1801.
+3|Which queen reigned during the Spanish Armada of 1588?|Elizabeth I|Mary I;Victoria;Anne|The Armada sailed during Elizabeth's reign.
+3|In which year did the death of William Shakespeare take place?|1616|1851;1494;1853|The date of the death of William Shakespeare was 1616.
+@ history 4
+2|In which year did the start of the Crimean War take place?|1853|1969;1939;1815|The date of the start of the Crimean War was 1853.
+2|In which year did the Russian October Revolution take place?|1917|1815;1616;1805|The date of the Russian October Revolution was 1917.
+3|Who became the first woman to serve as UK prime minister in 1979?|Margaret Thatcher|Theresa May;Barbara Castle;Shirley Williams|She took office in May 1979.
+3|In which year did the opening of the Suez Canal take place?|1869|1917;1805;1853|The date of the opening of the Suez Canal was 1869.
+@ history 5
+1|Which dynasty ruled China when the Forbidden City was first completed?|Ming|Qing;Tang;Song|The palace complex was completed in 1420.
+1|Which empire's capital was Tenochtitlan?|Aztec Empire|Inca Empire;Mali Empire;Ottoman Empire|Tenochtitlan stood on an island in Lake Texcoco.
+2|Which battle in 1485 ended Richard III's reign?|Bosworth Field|Agincourt;Towton;Flodden|Henry Tudor became king after Bosworth.
+2|In which year did the Glorious Revolution in England take place?|1688|1805;1869;1494|The date of the Glorious Revolution in England was 1688.
+3|Which 1713 treaty helped end the War of the Spanish Succession?|Treaty of Utrecht|Treaty of Tilsit;Treaty of Ghent;Treaty of Brest-Litovsk|The Utrecht treaties reshaped European possessions.
+3|In which year did the Battle of Marathon take place?|490 BC|480 BC;431 BC;338 BC|The date of the Battle of Marathon was 490 BC.
+3|In which year did the Congress of Vienna's final act take place?|1815|1494;1616;1853|The date of the Congress of Vienna's final act was 1815.
+3|In which year did the signing of the Treaty of Tordesillas take place?|1494|1801;1969;1453|The date of the signing of the Treaty of Tordesillas was 1494.
+@ screen 0
+1|What colour is Lightning McQueen in Cars?|🔴 Red|🟢 Green;🟣 Purple;⚪ White|McQueen is a red racing car.
+2|Which character appears in The Little Mermaid (1989)?|🎬 Ariel|🎬 Katniss Everdeen;🎬 Moana;🎬 Po|Ariel is a character in The Little Mermaid (1989).
+3|Which character appears in Aladdin (1992)?|🎬 Jasmine|🎬 Remy;🎬 Belle;🎬 Moana|Jasmine is a character in Aladdin (1992).
+@ screen 1
+1|Which film features a cowboy toy called Woody?|Toy Story|Frozen;Cars;Moana|Woody belongs to Andy in the first film.
+1|Which character appears in Beauty and the Beast (1991)?|Belle|Bruce Wayne;Marty McFly;Neo|Belle is a character in Beauty and the Beast (1991).
+2|What is the name of Simba's father in The Lion King?|Mufasa|Scar;Timon;Pumbaa|Mufasa is the king at the beginning.
+2|Which character appears in Tangled?|Rapunzel|Moana;Michael Corleone;Jack Sparrow|Rapunzel is a character in Tangled.
+3|Which character appears in Brave?|Merida|Riley;Bruce Wayne;Po|Merida is a character in Brave.
+3|Which character appears in Inside Out (2015)?|Riley|Mr Incredible;Belle;Rocky Balboa|Riley is a character in Inside Out (2015).
+@ screen 2
+1|Which TV series features the TARDIS?|Doctor Who|Sherlock;Merlin;Casualty|The TARDIS travels through time and space.
+2|Which character appears in Kung Fu Panda?|Po|Neo;Truman Burbank;Ariel|Po is a character in Kung Fu Panda.
+2|Which character appears in Ratatouille?|Remy|T. E. Lawrence;Mr Incredible;Marty McFly|Remy is a character in Ratatouille.
+3|Which film series features the fictional country Wakanda?|Black Panther|Spider-Man;Ant-Man;Iron Man|Wakanda is home to T'Challa.
+3|Which character appears in How to Train Your Dragon?|Hiccup|Sulley;Jasmine;Jake Gittes|Hiccup is a character in How to Train Your Dragon.
+3|Which character appears in Monsters, Inc.?|Sulley|T. E. Lawrence;Bruce Wayne;Maximus|Sulley is a character in Monsters, Inc.
+@ screen 3
+1|Who directed the 1997 film Titanic?|James Cameron|Steven Spielberg;Ridley Scott;Peter Jackson|Cameron also directed Avatar.
+1|Who played Hermione Granger in the Harry Potter films?|Emma Watson|Emma Stone;Keira Knightley;Emily Blunt|Watson appeared in all eight main films.
+1|Which character appears in The Hunger Games?|Katniss Everdeen|Sulley;Mary Poppins;Merida|Katniss Everdeen is a character in The Hunger Games.
+2|What is the name of the fictional town in Stranger Things?|Hawkins|Sunnydale;Riverdale;Smallville|Hawkins is set in Indiana.
+2|Which character appears in The Matrix?|Neo|Mary Poppins;Belle;Charles Foster Kane|Neo is a character in The Matrix.
+2|Which character appears in Pirates of the Caribbean?|Jack Sparrow|Merida;Riley;Michael Corleone|Jack Sparrow is a character in Pirates of the Caribbean.
+3|Which film features a hotel called the Overlook?|The Shining|Jaws;Alien;Psycho|The Overlook is isolated in winter.
+3|Which character appears in The Truman Show?|Truman Burbank|Michael Corleone;Moana;Merida|Truman Burbank is a character in The Truman Show.
+3|Which character appears in Back to the Future?|Marty McFly|T. E. Lawrence;Mary Poppins;Sulley|Marty McFly is a character in Back to the Future.
+@ screen 4
+1|Which 1994 film features the character Andy Dufresne?|The Shawshank Redemption|Forrest Gump;Pulp Fiction;Speed|Andy is a banker imprisoned for murder.
+1|Which film won Best Picture at the Oscars held in 2020?|Parasite|Joker;1917;Little Women|Parasite was directed by Bong Joon-ho.
+2|Which director made the film Inception?|Christopher Nolan|David Fincher;Sam Mendes;Guy Ritchie|The film explores dreams within dreams.
+2|Which character appears in The Dark Knight?|Bruce Wayne|T. E. Lawrence;Rapunzel;Neo|Bruce Wayne is a character in The Dark Knight.
+2|Which character appears in Gladiator (2000)?|Maximus|Holly Golightly;Mary Poppins;Rocky Balboa|Maximus is a character in Gladiator (2000).
+3|Which character appears in The Silence of the Lambs?|Clarice Starling|Jake Gittes;Po;Riley|Clarice Starling is a character in The Silence of the Lambs.
+3|Which character appears in The Godfather?|Michael Corleone|Mary Poppins;Charles Foster Kane;Merida|Michael Corleone is a character in The Godfather.
+@ screen 5
+1|Who directed the 1954 Japanese film Seven Samurai?|Akira Kurosawa|Yasujirō Ozu;Hayao Miyazaki;Kenji Mizoguchi|The film inspired The Magnificent Seven.
+1|Which 1960 film features the character Norman Bates?|Psycho|Vertigo;Rear Window;The Birds|Alfred Hitchcock directed Psycho.
+2|Which actor played Rick Blaine in Casablanca?|Humphrey Bogart|Cary Grant;James Stewart;Clark Gable|Rick runs a nightclub in Casablanca.
+2|Which character appears in Breakfast at Tiffany's?|Holly Golightly|Jack Sparrow;Remy;Belle|Holly Golightly is a character in Breakfast at Tiffany's.
+2|Which character appears in Lawrence of Arabia?|T. E. Lawrence|Jack Sparrow;Moana;Ariel|T. E. Lawrence is a character in Lawrence of Arabia.
+3|Which character appears in Chinatown?|Jake Gittes|Moana;Riley;Neo|Jake Gittes is a character in Chinatown.
+@ music 0
+2|Which instrument do you hit with drumsticks?|🥁 Drum|🪈 Flute;🎻 Violin;🎸 Guitar|Drums are percussion instruments.
+3|What do singers sing into to make their voices louder?|🎤 Microphone|🔦 Torch;🥄 Spoon;🕐 Clock|Microphones turn sound into electrical signals.
+@ music 1
+1|How many strings does a standard guitar have?|Six|Four;Five;Eight|A standard guitar has six strings.
+1|Which instrument has pedals and many strings on a frame?|Harp|Flute;Clarinet;Drum|Concert harps use pedals to change pitch.
+1|Who had a well-known hit with Happy?|Pharrell Williams|Pulp;Depeche Mode;Mark Ronson ft. Bruno Mars|Pharrell Williams recorded Happy.
+2|Who had a well-known hit with Shake It Off?|Taylor Swift|The Clash;The Weeknd;Pharrell Williams|Taylor Swift recorded Shake It Off.
+3|What does a conductor lead?|Orchestra|Football team;Swimming race;Cooking class|Conductors guide musicians.
+3|Who had a well-known hit with Roar?|Katy Perry|Ed Sheeran;Michael Jackson;Prince|Katy Perry recorded Roar.
+@ music 2
+1|Which instrument is associated with Louis Armstrong?|Trumpet|Violin;Cello;Harp|Armstrong was a pioneering jazz musician.
+1|Who had a well-known hit with Shape of You?|Ed Sheeran|Pulp;New Order;ABBA|Ed Sheeran recorded Shape of You.
+2|What musical term means to play softly?|Piano|Forte;Allegro;Presto|The marking p means softly.
+2|Who had a well-known hit with Rolling in the Deep?|Adele|David Bowie;Taylor Swift;Peter Gabriel|Adele recorded Rolling in the Deep.
+3|How many beats are in a bar of 3/4 time?|Three|Two;Four;Six|Waltzes commonly use triple metre.
+3|Who sang the hit song Firework?|Katy Perry|Gerry Rafferty;New Order;Taylor Swift|Katy Perry recorded Firework.
+@ music 3
+1|Which band released Bohemian Rhapsody in 1975?|Queen|The Rolling Stones;Fleetwood Mac;Genesis|Freddie Mercury wrote the song.
+1|What does a crescendo instruct musicians to do?|Get gradually louder|Get quieter;Play slower;Stop suddenly|A crescendo increases volume.
+1|Who had a well-known hit with Bad Guy?|Billie Eilish|Taylor Swift;Katy Perry;The Clash|Billie Eilish recorded Bad Guy.
+2|Who had a well-known hit with Blinding Lights?|The Weeknd|Pulp;Oasis;David Bowie|The Weeknd recorded Blinding Lights.
+2|Who had a well-known hit with Uptown Funk?|Mark Ronson ft. Bruno Mars|Oasis;Pharrell Williams;Depeche Mode|Mark Ronson ft. Bruno Mars recorded Uptown Funk.
+3|What is the relative minor key of C major?|A minor|C minor;D minor;E minor|Both share the same key signature.
+3|Who had a well-known hit with Viva la Vida?|Coldplay|Billie Eilish;Kate Bush;ABBA|Coldplay recorded Viva la Vida.
+3|Who had a well-known hit with Mr Brightside?|The Killers|ABBA;David Bowie;Prince|The Killers recorded Mr Brightside.
+@ music 4
+1|Which genre developed in the Bronx during the 1970s?|Hip hop|Baroque;Grunge;Bluegrass|Hip hop culture emerged at New York block parties.
+1|Which group released the album Rumours in 1977?|Fleetwood Mac|The Eagles;Pink Floyd;Led Zeppelin|Rumours includes Go Your Own Way.
+1|Who had a well-known hit with Wonderwall?|Oasis|David Bowie;Kate Bush;The Weeknd|Oasis recorded Wonderwall.
+2|Who composed the ballet Swan Lake?|Tchaikovsky|Stravinsky;Prokofiev;Chopin|Swan Lake premiered in 1877.
+2|Who had a well-known hit with Smells Like Teen Spirit?|Nirvana|Kate Bush;Gerry Rafferty;The Weeknd|Nirvana recorded Smells Like Teen Spirit.
+2|Who had a well-known hit with Enjoy the Silence?|Depeche Mode|Coldplay;Katy Perry;The Weeknd|Depeche Mode recorded Enjoy the Silence.
+3|How many semitones are in a perfect fifth?|Seven|Five;Six;Eight|A perfect fifth spans seven semitones.
+3|Who had a well-known hit with Blue Monday?|New Order|Adele;Katy Perry;Mark Ronson ft. Bruno Mars|New Order recorded Blue Monday.
+3|Who had a well-known hit with Common People?|Pulp|The Weeknd;Depeche Mode;Nirvana|Pulp recorded Common People.
+@ music 5
+1|Which British band released OK Computer in 1997?|Radiohead|Blur;Pulp;Oasis|The album includes Paranoid Android.
+1|Who had a well-known hit with Dancing Queen?|ABBA|Mark Ronson ft. Bruno Mars;New Order;Pharrell Williams|ABBA recorded Dancing Queen.
+1|Who had a well-known hit with Billie Jean?|Michael Jackson|Kate Bush;Prince;New Order|Michael Jackson recorded Billie Jean.
+2|For whose orchestra did Billy Strayhorn write Take the A Train?|Duke Ellington|Count Basie;Thelonious Monk;Oscar Peterson|Strayhorn composed the tune for Ellington's orchestra.
+2|Who had a well-known hit with Heroes (1977)?|David Bowie|Depeche Mode;Nirvana;Billie Eilish|David Bowie recorded Heroes (1977).
+2|Who had a well-known hit with Purple Rain?|Prince|David Bowie;Coldplay;Mark Ronson ft. Bruno Mars|Prince recorded Purple Rain.
+2|Who had a well-known hit with Baker Street?|Gerry Rafferty|ABBA;The Weeknd;Oasis|Gerry Rafferty recorded Baker Street.
+3|Which term describes a composition with overlapping imitative voices?|Fugue|Concerto;Nocturne;Overture|Fugues develop a theme through multiple voices.
+3|Who had a well-known hit with Wuthering Heights?|Kate Bush|The Clash;New Order;Oasis|Kate Bush recorded Wuthering Heights.
+3|Who had a well-known hit with Sledgehammer?|Peter Gabriel|The Clash;Taylor Swift;Nirvana|Peter Gabriel recorded Sledgehammer.
+3|Who had a well-known hit with London Calling?|The Clash|The Weeknd;Prince;Taylor Swift|The Clash recorded London Calling.
+@ gaming 0
+1|What does Mario usually wear on his head?|🧢 Hat|👑 Crown;🧣 Scarf;🧤 Gloves|Mario wears a cap with an M.
+1|What animal is Sonic?|🦔 Hedgehog|🐰 Rabbit;🐱 Cat;🐶 Dog|Sonic is a blue hedgehog.
+2|What is used to control a game on a console?|🎮 Gamepad|🥄 Spoon;🪥 Toothbrush;🍽️ Plate|A gamepad sends inputs to a console.
+3|What shape are the basic blocks in Minecraft?|🎮 Cube|⚪ Circle;🔺 Triangle;⭐ Star|Minecraft worlds use cube-shaped blocks.
+@ gaming 1
+1|In Animal Crossing, what are you collecting when you catch a butterfly?|Bug|Fish;Fossil;Fruit|Bugs can be donated to the museum.
+3|What does Pikachu resemble?|Mouse|Horse;Whale;Penguin|Pikachu is an Electric-type Pokémon.
+3|Which company or developer created Minecraft?|Mojang|Maddy Makes Games;Epic Games;Sega|Mojang is associated with the original development of Minecraft.
+@ gaming 2
+1|Which game features a character called Link?|The Legend of Zelda|Sonic the Hedgehog;Animal Crossing;Kirby|Link is a recurring hero of the series.
+1|What does the abbreviation NPC mean?|Non-player character|New player console;Next puzzle challenge;Network power controller|NPCs are controlled by the game rather than a player.
+1|Which company or developer created the first Pokémon games?|Game Freak|Supergiant Games;FromSoftware;Lucasfilm Games|Game Freak is associated with the original development of the first Pokémon games.
+2|Which game series features the Mushroom Kingdom?|Super Mario|Metroid;Pokémon;Pac-Man|Princess Peach rules the kingdom.
+2|Which company or developer created Rocket League?|Psyonix|PopCap Games;Cyan;Supergiant Games|Psyonix is associated with the original development of Rocket League.
+3|In chess, which piece can jump over other pieces?|Knight|Bishop;Rook;Queen|Knights move in an L shape.
+3|Which company or developer created Plants vs. Zombies?|PopCap Games|Nintendo;Epic Games;Maddy Makes Games|PopCap Games is associated with the original development of Plants vs. Zombies.
+@ gaming 3
+1|Which game series features the city of Rapture?|BioShock|Halo;Portal;Fallout|Rapture is an underwater city.
+1|Which puzzle game features seven standard tetromino shapes?|Tetris|Pong;Space Invaders;Asteroids|Tetris was created by Alexey Pajitnov.
+1|Which company or developer created Fortnite?|Epic Games|Game Freak;Maxis;Cyan|Epic Games is associated with the original development of Fortnite.
+2|What is the name of the artificial intelligence in Portal?|GLaDOS|Cortana;Alyx;Epona|GLaDOS oversees the testing chambers.
+2|Which company or developer created Stardew Valley?|ConcernedApe|DMA Design;Maxis;PopCap Games|ConcernedApe is associated with the original development of Stardew Valley.
+3|Which company or developer created Terraria?|Re-Logic|Maxis;Sega;Epic Games|Re-Logic is associated with the original development of Terraria.
+@ gaming 4
+1|Which studio originally developed the first Halo game?|Bungie|Valve;Rare;BioWare|Halo: Combat Evolved released in 2001.
+1|Which company or developer created the original Doom?|id Software|Supergiant Games;Lucasfilm Games;Brøderbund|id Software is associated with the original development of the original Doom.
+2|In which game is the protagonist Gordon Freeman?|Half-Life|Quake;Doom;System Shock|Gordon is a theoretical physicist.
+2|Which company or developer created the original Portal?|Valve|Supergiant Games;Psyonix;DMA Design|Valve is associated with the original development of the original Portal.
+2|Which company or developer created Dark Souls?|FromSoftware|Maddy Makes Games;MicroProse;Game Freak|FromSoftware is associated with the original development of Dark Souls.
+3|Which genre usually features permanent death and procedural levels?|Roguelike|Racing;Rhythm;Sports simulation|The term comes from the game Rogue.
+3|Which company or developer created Celeste?|Maddy Makes Games|ConcernedApe;Game Freak;PopCap Games|Maddy Makes Games is associated with the original development of Celeste.
+3|Which company or developer created Hades?|Supergiant Games|Nintendo;id Software;Re-Logic|Supergiant Games is associated with the original development of Hades.
+@ gaming 5
+1|Which 1980 arcade game features ghosts called Blinky and Pinky?|Pac-Man|Donkey Kong;Centipede;Frogger|Pac-Man was created by Toru Iwatani.
+1|Which studio originally developed Monkey Island 2?|LucasArts|Sierra On-Line;Origin Systems;MicroProse|The adventure was released in 1991 under Lucasfilm Games' successor branding.
+1|Which company or developer created the original Civilization?|MicroProse|id Software;Supergiant Games;Re-Logic|MicroProse is associated with the original development of the original Civilization.
+2|Which company released the Mega Drive?|Sega|Atari;Nintendo;Commodore|It was called Genesis in North America.
+2|Which company or developer created Myst?|Cyan|id Software;Psyonix;Nintendo|Cyan is associated with the original development of Myst.
+2|Which company or developer created The Secret of Monkey Island?|Lucasfilm Games|Valve;ConcernedApe;PopCap Games|Lucasfilm Games is associated with the original development of The Secret of Monkey Island.
+3|Which 1984 game popularised open-ended space trading?|Elite|Defender;Galaga;Tempest|Elite was created by David Braben and Ian Bell.
+3|Which company or developer created Lemmings (1991)?|DMA Design|Sega;id Software;Maddy Makes Games|DMA Design is associated with the original development of Lemmings (1991).
+3|Which company or developer created SimCity (1989)?|Maxis|Supergiant Games;Maddy Makes Games;Lucasfilm Games|Maxis is associated with the original development of SimCity (1989).
+@ sports 0
+1|Which sport uses a racket and a fuzzy yellow ball?|🎾 Tennis|⚽ Football;🏊 Swimming;🥊 Boxing|Tennis players hit a ball over a net.
+2|Which sport is played by shooting a ball into a high hoop?|🏀 Basketball|⛳ Golf;🏏 Cricket;🎿 Skiing|Basketball hoops are raised above the ground.
+@ sports 1
+1|How many rings are on the Olympic symbol?|Five|Four;Six;Seven|The Olympic rings represent unity across continents.
+1|Which sport uses a horse and a mallet?|Polo|Fencing;Archery;Rowing|Polo players hit a ball while mounted.
+1|Which sport uses a puck on an ice rink?|Ice hockey|Curling;Cycling;Sailing|A puck is the disc used in ice hockey.
+2|Which sport is associated with a foil?|Fencing|Sailing;Rowing;Athletics|The foil is one of the three fencing swords.
+3|Which sport is associated with a balance beam?|Gymnastics|Rowing;Track cycling;Curling|The balance beam is a gymnastics apparatus.
+@ sports 2
+1|How many points is a try worth in rugby union?|Five|Three;Four;Six|A conversion can add two points.
+1|Which sport is associated with a javelin?|Athletics|Gymnastics;Rugby;Fencing|The javelin is one of the athletics throwing events.
+2|Which sport is associated with a stone and a broom?|Curling|Rowing;Ice hockey;Track cycling|Curlers slide stones and sweep the ice with brooms.
+3|In which sport does a cox steer a racing shell?|Rowing|Snooker;Fencing;Curling|The cox steers the boat and calls to the rowers.
+@ sports 3
+1|How many events make up a decathlon?|Ten|Seven;Eight;Twelve|The decathlon combines ten athletics events.
+1|Which tennis tournament is played at the All England Club?|Wimbledon|French Open;US Open;Australian Open|Wimbledon is played on grass courts.
+1|Which sport is associated with a pommel horse?|Gymnastics|Ice hockey;Snooker;Curling|The pommel horse is a gymnastics apparatus.
+2|In snooker, how many points is the black ball worth?|Seven|Five;Six;Eight|Black is the highest-value colour.
+3|What is the standard marathon distance?|42.195 km|40 km;45 km;50 km|The modern marathon distance was standardised in 1921.
+3|Which sport is associated with a peloton?|Cycling|Ice hockey;Curling;Snooker|The peloton is the main group of riders in a race.
+@ sports 4
+1|How many players form a standard indoor volleyball team on court?|Six|Five;Seven;Nine|Each side rotates six players.
+1|Which country hosted the 1964 Summer Olympics?|Japan|Mexico;Italy;Australia|Tokyo hosted the Games in 1964.
+1|Which combat sport takes place on a narrow strip called a piste?|Fencing|Rugby;Rowing;Athletics|Fencers compete on a long strip called a piste.
+2|Which fencing weapon permits hits anywhere on the body?|Épée|Foil;Sabre;Rapier|Épée scoring covers the whole body.
+2|Which sport is associated with a velodrome?|Track cycling|Fencing;Rowing;Curling|A velodrome is an indoor or outdoor cycling track.
+3|Which sport is associated with an épée?|Fencing|Ice hockey;Gymnastics;Snooker|The épée is one of the three fencing swords.
+@ sports 5
+1|Which cyclist won the Tour de France five times from 1969 to 1974?|Eddy Merckx|Jacques Anquetil;Bernard Hinault;Greg LeMond|Merckx won five editions in that period.
+1|Who won the men's Wimbledon singles title in 1980?|Björn Borg|John McEnroe;Jimmy Connors;Ivan Lendl|Borg beat McEnroe in a famous five-set final.
+1|Which sport is associated with a cue ball and fifteen red balls?|Snooker|Sailing;Fencing;Track cycling|Snooker uses fifteen reds, six colours and the cue ball.
+2|Which golf trophy is contested by teams from Europe and the USA?|Ryder Cup|Presidents Cup;Davis Cup;Claret Jug|The Ryder Cup began in 1927.
+2|Which sport is associated with a spinnaker?|Sailing|Gymnastics;Rugby;Snooker|A spinnaker is a large billowing sail.
+3|In which athletics event is the Fosbury Flop technique used?|High jump|Long jump;Pole vault;Triple jump|Dick Fosbury popularised the backwards technique.
+3|Which sport is associated with a bonspiel?|Curling|Rugby;Rowing;Snooker|A bonspiel is a curling tournament.
+@ football 0
+1|What do footballers try to kick into the goal?|⚽ Ball|📚 Book;🍎 Apple;🧢 Hat|A goal is scored when the ball crosses the goal line legally.
+1|What do referees blow to stop play?|⚽ Whistle|🎺 Trumpet;🪈 Flute;🔔 Bell|Referees use whistles to signal.
+2|What does a goalkeeper usually wear on their hands?|🧤 Gloves|👟 Shoes;🧣 Scarf;👑 Crown|Goalkeeping gloves help with grip.
+@ football 1
+1|How many halves are in a normal football match?|Two|One;Three;Four|A standard match has two halves.
+1|Which country won the men's World Cup in 1966?|England|Brazil;Germany;Italy|England beat West Germany in the final.
+1|Which country won the men’s FIFA World Cup in 2002?|Brazil|France;Uruguay;Italy|Brazil won the 2002 men’s World Cup.
+2|Which country won the men’s FIFA World Cup in 1998?|France|Spain;Italy;Brazil|France won the 1998 men’s World Cup.
+3|Which player normally wears a different shirt from team-mates?|Goalkeeper|Striker;Defender;Midfielder|Goalkeepers wear distinguishable colours.
+3|Which country won the men’s FIFA World Cup in 2010?|Spain|Germany;France;Uruguay|Spain won the 2010 men’s World Cup.
+@ football 2
+1|How many minutes is a normal adult football match before added time?|90|60;75;100|Each half lasts 45 minutes.
+1|What is awarded when a defender last touches the ball over their goal line without a goal?|Corner kick|Goal kick;Throw-in;Kick-off|The attacking team restarts from the corner area.
+2|Which country won the men’s FIFA World Cup in 2006?|Italy|Uruguay;Spain;Argentina|Italy won the 2006 men’s World Cup.
+3|Which country hosted the men's 2010 World Cup?|South Africa|Brazil;Russia;Germany|It was the first men's World Cup hosted in Africa.
+@ football 3
+1|Which stadium hosted the 1966 men's World Cup final?|Wembley|Old Trafford;Anfield;Hampden Park|England won 4–2 after extra time.
+2|Which player scored the Hand of God goal in 1986?|Diego Maradona|Pelé;Gary Lineker;Michel Platini|The goal was scored against England.
+2|Which country won the men’s FIFA World Cup in 1994?|Brazil|Italy;Germany;Uruguay|Brazil won the 1994 men’s World Cup.
+3|Which club won the European Cup in 1967?|Celtic|Rangers;Manchester United;Ajax|Celtic's winners were known as the Lisbon Lions.
+3|Which country won the men’s FIFA World Cup in 1986?|Argentina|Germany;West Germany;Brazil|Argentina won the 1986 men’s World Cup.
+@ football 4
+1|Which club won the first Premier League season in 1992–93?|Manchester United|Aston Villa;Arsenal;Blackburn Rovers|United ended a long wait for a league title.
+1|Which country won the men’s FIFA World Cup in 1982?|Italy|Brazil;France;Germany|Italy won the 1982 men’s World Cup.
+2|Who managed Manchester United to the treble in 1999?|Alex Ferguson|Matt Busby;José Mourinho;David Moyes|United won the league, FA Cup and Champions League.
+2|Which country won the men’s FIFA World Cup in 1978?|Argentina|West Germany;Italy;Brazil|Argentina won the 1978 men’s World Cup.
+3|Which country won the 2011 FIFA Women's World Cup?|Japan|USA;Germany;Brazil|Japan beat the USA on penalties.
+3|Which country won the men’s FIFA World Cup in 1974?|West Germany|Italy;Brazil;Uruguay|West Germany won the 1974 men’s World Cup.
+@ football 5
+1|Which club won consecutive European Cups in 1979 and 1980?|Nottingham Forest|Aston Villa;Liverpool;Leeds United|Brian Clough managed Forest to both titles.
+1|Which club won the first European Cup in 1956?|Real Madrid|Benfica;AC Milan;Barcelona|Madrid beat Stade de Reims 4–3.
+1|Which country won the men’s FIFA World Cup in 1970?|Brazil|Uruguay;Argentina;West Germany|Brazil won the 1970 men’s World Cup.
+1|Which country won the men’s FIFA World Cup in 1962?|Brazil|Argentina;Germany;Uruguay|Brazil won the 1962 men’s World Cup.
+2|Which country did Eusébio represent internationally?|Portugal|Brazil;Spain;Mozambique|He was the leading scorer at the 1966 World Cup.
+2|Which country won the men’s FIFA World Cup in 1958?|Brazil|Uruguay;Argentina;West Germany|Brazil won the 1958 men’s World Cup.
+2|Which country won the men’s FIFA World Cup in 1954?|West Germany|Argentina;Uruguay;Italy|West Germany won the 1954 men’s World Cup.
+3|Who scored the second Dutch goal in the men’s Euro 1988 final?|Marco van Basten|Frank Rijkaard;Ronald Koeman;Ruud Gullit|Van Basten scored a famous volley, the second Dutch goal.
+3|Which country won the men’s FIFA World Cup in 1950?|Uruguay|Spain;Germany;West Germany|Uruguay won the 1950 men’s World Cup.
+3|Which country won the men’s FIFA World Cup in 1938?|Italy|West Germany;Germany;Spain|Italy won the 1938 men’s World Cup.
+3|Which country won the men’s FIFA World Cup in 1934?|Italy|West Germany;Spain;France|Italy won the 1934 men’s World Cup.
+@ food 0
+1|Which food is usually round with cheese and tomato on top?|🍕 Pizza|🍝 Pasta;🍰 Cake;🍪 Biscuit|Pizza is baked with toppings.
+2|Which vegetable is usually orange and grows underground?|🥕 Carrot|🥦 Broccoli;🥒 Cucumber;🫛 Peas|Carrots are root vegetables.
+3|What food is made by freezing a sweet creamy mixture?|🍦 Ice cream|🍞 Bread;🍚 Rice;🍟 Chips|Ice cream is served frozen.
+@ food 1
+1|Which animal produces most milk sold in UK shops?|Cow|Duck;Pig;Chicken|Cow's milk is widely used in dairy products.
+1|Which country is traditionally associated with tacos?|Mexico|Kuwait;Peru;Scotland|Tacos are a favourite dish of Mexico.
+2|Which country is famous for the croissant as a breakfast pastry?|France|South Africa;Tunisia;Korea|Croissants are a French bakery favourite.
+3|Which country is traditionally associated with haggis?|Scotland|Mexico;Brazil;Vietnam|Haggis is often called the national dish of Scotland.
+@ food 2
+1|Which country is famous for baked moussaka with aubergine and béchamel?|Greece|Tunisia;Peru;Sweden|Moussaka is a well-known Greek dish.
+2|Which type of pasta has a long thin strand shape?|Spaghetti|Penne;Fusilli;Farfalle|Spaghetti resembles long strings.
+2|Which country is traditionally associated with kimchi?|Korea|Thailand;Tunisia;South Africa|Kimchi is made from fermented vegetables.
+2|Which country is traditionally associated with poutine?|Canada|Egypt;Brazil;Thailand|Poutine is chips with cheese curds and gravy.
+3|Which spice is traditionally used to give a yellow colour to curry?|Turmeric|Cinnamon;Clove;Nutmeg|Curcumin gives turmeric its yellow colour.
+3|Which country is traditionally associated with goulash?|Hungary|Indonesia;Tunisia;Denmark|Goulash is a paprika stew from Hungary.
+3|Which country is especially associated with pierogi ruskie dumplings?|Poland|Korea;Germany;Denmark|Pierogi are filled dumplings, much loved in Poland.
+@ food 3
+1|Which cheese is traditionally made from buffalo milk in Campania?|Mozzarella di bufala|Cheddar;Stilton;Gouda|Buffalo mozzarella is associated with southern Italy.
+1|Which country is traditionally associated with pho?|Vietnam|Poland;Peru;Kuwait|Pho is a noodle soup from Vietnam.
+2|Which country is traditionally associated with pad Thai?|Thailand|Scotland;Peru;Tunisia|Pad Thai is a stir-fried noodle dish.
+2|Which South American country is famous for feijoada with black beans?|Brazil|Mexico;France;Denmark|Feijoada is a hearty bean and pork stew.
+3|Which country is traditionally associated with bobotie?|South Africa|Indonesia;France;Mexico|Bobotie is a spiced mince dish with an egg topping.
+3|Which country has a traditional ceviche dish recognised by UNESCO in 2023?|Peru|Korea;Egypt;Tunisia|Ceviche is raw fish cured in citrus juice.
+@ food 4
+1|Which acid gives vinegar its characteristic sourness?|Acetic acid|Citric acid;Lactic acid;Malic acid|Acetic acid is produced during vinegar fermentation.
+3|Which country is traditionally associated with koshari?|Egypt|Brazil;Kuwait;Thailand|Koshari mixes rice, lentils, pasta and tomato sauce.
+3|Which country is traditionally associated with bigos?|Poland|Denmark;Mexico;Sweden|Bigos is a stew of cabbage and meat.
+@ food 5
+1|Which cheese is traditionally used in a Greek salad?|Feta|Gruyère;Brie;Manchego|Feta is a brined cheese.
+1|Which grain is used in traditional injera?|Teff|Rye;Millet;Buckwheat|Teff is a tiny grain grown in Ethiopia.
+1|Which country is traditionally associated with smørrebrød?|Denmark|Vietnam;Greece;Peru|Smørrebrød are open sandwiches on rye bread.
+2|Which French region is traditionally associated with cassoulet?|Languedoc|Alsace;Brittany;Normandy|Cassoulet is associated with south-western France and Languedoc.
+2|Which country is traditionally associated with bunny chow?|South Africa|Vietnam;Brazil;Germany|Bunny chow is curry served in a hollowed loaf.
+2|Which country is traditionally associated with sauerbraten?|Germany|Vietnam;South Africa;Thailand|Sauerbraten is a marinated pot roast.
+@ tech 0
+1|What can you use to light up a dark room without a lamp?|🔦 Torch|🍴 Fork;⚽ Ball;📚 Book|A torch uses a light source and power.
+1|Which device rings when someone calls you?|📱 Phone|🥄 Spoon;🪑 Chair;📚 Book|Phones allow people to speak from a distance.
+2|Which machine can print a picture onto paper?|🖨️ Printer|🫖 Kettle;🧊 Fridge;🕐 Clock|Printers reproduce pictures and text.
+3|Which device can show cartoons on a big screen?|📺 Television|🍞 Toaster;🫖 Kettle;🕐 Clock|A television displays moving pictures.
+@ tech 1
+1|What does a printer put onto paper?|Text and pictures|Water;Sand;Food|Printers reproduce digital documents.
+1|Which part of a computer lets you hear sound?|Speaker|Mouse;Monitor stand;Webcam|Speakers convert signals into sound.
+1|Which device changes paper pictures into digital images?|Scanner|Speaker;Toaster;Router|Scanners capture digital images of documents.
+2|Which device stores electrical energy for a portable torch?|Battery|Keyboard;Screen;Speaker|Batteries supply electrical energy.
+2|What does an on-screen bin usually let you do?|Delete files|Turn up music;Print a page;Charge a battery|A bin icon represents deleted items.
+@ tech 2
+1|What does GPS help a device determine?|Location|Volume;Battery temperature;Screen brightness|GPS uses signals from satellites.
+2|Which device directs data between computer networks?|Router|Scanner;Keyboard;Microphone|Routers forward packets between networks.
+3|What is a file ending in .jpg usually used for?|An image|A spreadsheet;An audio recording;A program|JPEG is a compressed image format.
+@ tech 3
+1|What is a byte normally made up of?|8 bits|4 bits;16 bits;32 bits|A byte is a unit of digital information.
+1|What does a lossless compression format preserve?|All original data|Only the loudest sounds;Only half the colours;Only the filename|Lossless compression allows exact reconstruction.
+2|Which of these types of computer memory is normally volatile?|RAM|Flash memory;SSD;DVD|RAM generally loses its contents without power.
+2|Which language is commonly used to style HTML pages?|CSS|SQL;JSON;SMTP|CSS defines visual styling.
+3|What does a firewall filter?|Network traffic|Photographs;Keyboard letters;Screen colours|Firewalls apply rules to network communication.
+@ tech 4
+1|What does DNS translate domain names into?|IP addresses|File extensions;Passwords;Screen resolutions|DNS resolves human-readable domain names.
+1|Which coding system represents characters with numeric code points?|Unicode|Ethernet;JPEG;SQL|Unicode covers characters from many scripts.
+1|What kind of database language is SQL?|Query language|Markup language;Image format;Audio codec|SQL is used to manage and query relational data.
+2|Which data structure works on a last-in, first-out basis?|Stack|Queue;Set;Tree|Stacks remove the most recently added item first.
+2|What does a cryptographic hash produce?|Fixed-length digest|A copy of the input;A public password;A compressed video|A hash function maps input data to a digest.
+@ tech 5
+1|What is the base of hexadecimal notation?|16|2;8;10|Hexadecimal uses digits zero to nine and A to F.
+1|Which computing pioneer proposed the imitation game in 1950?|Alan Turing|Charles Babbage;Ada Lovelace;Tim Berners-Lee|The imitation game became known as the Turing test.
+1|Which computer architecture separates instruction and data memory?|Harvard architecture|Von Neumann architecture;Client-server architecture;Peer-to-peer architecture|Harvard architecture uses separate memory spaces.
+2|Which protocol automatically assigns network IP configuration to clients?|DHCP|FTP;SMTP;SSH|DHCP supplies network settings.
+2|Which sorting algorithm partitions around a pivot?|Quicksort|Insertion sort;Bubble sort;Counting sort|Quicksort recursively partitions data.
+3|What does ACID describe in database systems?|Transaction properties|Image compression;Network cables;Audio formats|ACID concerns atomicity, consistency, isolation and durability.
+@ logic 0
+1|Which one does not belong with the others?|🥄 Spoon|👞 Shoe;🧢 Hat;🧥 Coat|The other items are worn.
+1|Count up by 1: 1, 2, 3. What comes next?|🔢 4|🔢 2;🔢 6;🔢 7|Add 1 to 3 to get 4.
+1|Count up by 2: 1, 3, 5. What comes next?|🔢 7|🔢 5;🔢 8;🔢 9|Add 2 to 5 to get 7.
+1|Count up by 3: 1, 4, 7. What comes next?|🔢 10|🔢 12;🔢 8;🔢 13|Add 3 to 7 to get 10.
+2|Count up by 2: 2, 4, 6. What comes next?|🔢 8|🔢 11;🔢 10;🔢 5|Add 2 to 6 to get 8.
+2|Count up by 3: 2, 5, 8. What comes next?|🔢 11|🔢 8;🔢 14;🔢 13|Add 3 to 8 to get 11.
+3|Count up by 1: 3, 4, 5. What comes next?|🔢 6|🔢 4;🔢 3;🔢 9|Add 1 to 5 to get 6.
+3|Count up by 2: 3, 5, 7. What comes next?|🔢 9|🔢 11;🔢 8;🔢 6|Add 2 to 7 to get 9.
+@ logic 1
+1|All squares have four sides. Is a square with five sides possible?|No|Yes;Only at night;Only if blue|A square must have four sides.
+1|Add 2 each time: 1, 3, 5, 7. What comes next?|9|7;6;8|7 plus 2 equals 9.
+1|Add 5 each time: 4, 9, 14, 19. What comes next?|24|23;27;26|19 plus 5 equals 24.
+1|Add 4 each time: 7, 11, 15, 19. What comes next?|23|25;21;26|19 plus 4 equals 23.
+2|Which word is spelled the same forwards and backwards?|Level|Apple;Table;Chair|A palindrome reads the same in both directions.
+2|Add 3 each time: 2, 5, 8, 11. What comes next?|14|16;17;15|11 plus 3 equals 14.
+2|Add 2 each time: 5, 7, 9, 11. What comes next?|13|10;14;15|11 plus 2 equals 13.
+2|Add 5 each time: 8, 13, 18, 23. What comes next?|28|30;27;29|23 plus 5 equals 28.
+3|If today is Monday, what day is the day after tomorrow?|Wednesday|Tuesday;Thursday;Sunday|Two days after Monday is Wednesday.
+3|Add 4 each time: 3, 7, 11, 15. What comes next?|19|16;17;20|15 plus 4 equals 19.
+3|Add 3 each time: 6, 9, 12, 15. What comes next?|18|17;19;15|15 plus 3 equals 18.
+@ logic 2
+1|What comes next: 1, 1, 2, 3, 5, 8?|13|11;12;15|Each term is the sum of the preceding two.
+1|A clock gains 5 minutes every hour. How much does it gain in 4 hours?|20 minutes|10 minutes;15 minutes;25 minutes|Five multiplied by four equals twenty.
+1|Multiply by 2 each time: 2, 4, 8. What comes next?|16|15;14;19|8 times 2 equals 16.
+1|Multiply by 2 each time: 5, 10, 20. What comes next?|40|37;39;38|20 times 2 equals 40.
+1|Multiply by 2 each time: 8, 16, 32. What comes next?|64|61;66;62|32 times 2 equals 64.
+2|If all cats are mammals and all mammals are animals, all cats are what?|Animals|Birds;Reptiles;Insects|The two statements imply cats are animals.
+2|Multiply by 3 each time: 3, 9, 27. What comes next?|81|78;82;80|27 times 3 equals 81.
+2|Multiply by 3 each time: 6, 18, 54. What comes next?|162|159;164;165|54 times 3 equals 162.
+2|Multiply by 3 each time: 9, 27, 81. What comes next?|243|244;242;241|81 times 3 equals 243.
+3|Which number is not a square number?|12|9;16;25|Twelve is not an integer multiplied by itself.
+3|Multiply by 4 each time: 4, 16, 64. What comes next?|256|254;258;259|64 times 4 equals 256.
+3|Multiply by 4 each time: 7, 28, 112. What comes next?|448|447;449;446|112 times 4 equals 448.
+@ logic 3
+1|If no A is B and all C are A, which statement must be true?|No C is B|All B are C;Some C are B;All A are C|C is a subset of A, which excludes B.
+1|Which number is both a perfect square and a perfect cube?|64|36;81;125|64 equals 8 squared and 4 cubed.
+1|How many handshakes occur if 3 people each shake hands with every other person once?|3|1;0;5|3 times 2 divided by two is 3.
+1|How many handshakes occur if 6 people each shake hands with every other person once?|15|16;13;18|6 times 5 divided by two is 15.
+1|How many handshakes occur if 9 people each shake hands with every other person once?|36|37;38;34|9 times 8 divided by two is 36.
+2|What comes next: 3, 6, 12, 24?|48|36;42;60|Each number doubles.
+2|How many handshakes occur if 4 people each shake hands with every other person once?|6|4;5;9|4 times 3 divided by two is 6.
+2|How many handshakes occur if 7 people each shake hands with every other person once?|21|18;19;20|7 times 6 divided by two is 21.
+2|How many handshakes occur if 10 people each shake hands with every other person once?|45|42;46;47|10 times 9 divided by two is 45.
+3|How many different orders can three distinct books be arranged in?|6|3;9;12|There are three times two times one arrangements.
+3|How many handshakes occur if 5 people each shake hands with every other person once?|10|12;13;7|5 times 4 divided by two is 10.
+3|How many handshakes occur if 8 people each shake hands with every other person once?|28|27;25;31|8 times 7 divided by two is 28.
+@ logic 4
+1|What is the negation of the statement 'All birds can fly'?|Some birds cannot fly|No birds can fly;All birds cannot fly;Some birds can fly|One flightless bird disproves the universal statement.
+1|If P implies Q and Q is false, what must be true?|P is false|P is true;Q is true;P is unknown|This inference is modus tollens.
+1|How many different strings of length 3 can be made from A and B if repetition is allowed?|8|10;7;5|Two choices at each of 3 positions give 8 strings.
+1|How many different strings of length 6 can be made from A and B if repetition is allowed?|64|63;66;67|Two choices at each of 6 positions give 64 strings.
+1|How many different strings of length 9 can be made from A and B if repetition is allowed?|512|513;511;514|Two choices at each of 9 positions give 512 strings.
+2|If a fair coin is tossed three times, how many ordered outcomes are possible?|8|3;6;9|Each of three tosses has two possibilities.
+2|How many different strings of length 4 can be made from A and B if repetition is allowed?|16|13;19;17|Two choices at each of 4 positions give 16 strings.
+2|How many different strings of length 7 can be made from A and B if repetition is allowed?|128|127;126;131|Two choices at each of 7 positions give 128 strings.
+2|How many different strings of length 10 can be made from A and B if repetition is allowed?|1024|1023;1026;1022|Two choices at each of 10 positions give 1024 strings.
+3|What is the next triangular number after 15?|21|18;20;25|Triangular numbers add successive positive integers.
+3|How many different strings of length 5 can be made from A and B if repetition is allowed?|32|31;29;35|Two choices at each of 5 positions give 32 strings.
+3|How many different strings of length 8 can be made from A and B if repetition is allowed?|256|259;257;255|Two choices at each of 8 positions give 256 strings.
+@ logic 5
+1|Which fallacy infers P from Q and the statement that P implies Q?|Affirming the consequent|Modus ponens;Modus tollens;Contraposition|Q does not prove P just because P implies Q.
+1|What is the smallest positive integer divisible by 2, 3, 4, 5 and 6?|60|30;90;120|60 is their least common multiple.
+1|How many unique pairs can be selected from 5 distinct objects?|10|9;11;8|5 times 4 divided by two equals 10.
+1|How many unique pairs can be selected from 8 distinct objects?|28|27;25;26|8 times 7 divided by two equals 28.
+1|How many unique pairs can be selected from 11 distinct objects?|55|56;53;58|11 times 10 divided by two equals 55.
+2|How many ways can five distinct people sit in a straight row?|120|25;60;240|Five factorial equals 120.
+2|How many unique pairs can be selected from 6 distinct objects?|15|13;17;18|6 times 5 divided by two equals 15.
+2|How many unique pairs can be selected from 9 distinct objects?|36|37;35;34|9 times 8 divided by two equals 36.
+2|How many unique pairs can be selected from 12 distinct objects?|66|67;65;69|12 times 11 divided by two equals 66.
+3|Which logical operation is true only when its two inputs differ?|Exclusive OR|AND;OR;NOR|XOR returns true for exactly one true input.
+3|How many unique pairs can be selected from 7 distinct objects?|21|18;19;23|7 times 6 divided by two equals 21.
+3|How many unique pairs can be selected from 10 distinct objects?|45|43;42;46|10 times 9 divided by two equals 45.
+@ space 0
+1|What gives us daylight?|☀️ Sun|🌙 Moon;🚀 Rocket;🌍 Earth|The Sun is our nearest star.
+1|What can help us see faraway stars?|🔭 Telescope|🪥 Toothbrush;🥄 Spoon;🕐 Clock|Telescopes collect light from distant objects.
+2|What do astronauts travel into space in?|🚀 Rocket|🚌 Bus;🚆 Train;🚲 Bicycle|Rockets carry spacecraft into space.
+2|What do we call the tiny points of light far away in the night sky?|⭐ Stars|🍃 Leaves;🐟 Fish;🚗 Cars|Stars shine because of energy from within.
+@ space 1
+1|What is Earth's natural satellite called?|Moon|Titan;Europa;Phobos|The Moon orbits Earth.
+2|Which planet is second from the Sun?|Venus|Mars;Saturn;Neptune|Venus orbits between Mercury and Earth.
+@ space 2
+2|What causes the phases of the Moon?|Changing viewing angle|Clouds;Earth's daily shadow;Moon changing shape|We see different portions of its illuminated half.
+@ space 3
+1|Which moon of Saturn has a thick nitrogen-rich atmosphere?|Titan|Enceladus;Mimas;Iapetus|Titan has lakes of liquid hydrocarbons.
+1|What is a neutron star?|Dense stellar remnant|New planet;Small comet;Gas cloud|Neutron stars form after certain stellar explosions.
+2|Which element makes up most of the Sun?|Hydrogen|Oxygen;Carbon;Iron|Hydrogen fuels solar fusion.
+2|What kind of object has a tail of dust or gas near the Sun?|Comet|Neutron star;Rocky planet;Pulsar|Solar heating releases material from a comet.
+3|What is a solar eclipse caused by?|Moon blocking sunlight|Earth blocking moonlight;Mars passing behind Earth;Sun moving behind Jupiter|The Moon passes between Earth and the Sun.
+@ space 4
+1|Which planet has a rotation axis tilted roughly 98 degrees?|Uranus|Mars;Jupiter;Neptune|Uranus rotates almost on its side.
+1|Which dwarf planet was discovered in 1930 by Clyde Tombaugh?|Pluto|Eris;Ceres;Haumea|Pluto was discovered at Lowell Observatory.
+1|What is a pulsar?|Rotating neutron star|A type of comet;A young rocky planet;An interstellar dust grain|Pulsars emit beams of radiation seen as pulses.
+2|What is the name for the Sun's visible surface layer?|Photosphere|Corona;Chromosphere;Radiative zone|Most visible sunlight comes from the photosphere.
+3|Which astronomer formulated three laws of planetary motion?|Johannes Kepler|Edwin Hubble;Tycho Brahe;Galileo Galilei|Kepler showed that planetary orbits are elliptical.
+@ space 5
+1|What is the approximate Chandrasekhar limit for a white dwarf?|1.4 solar masses|0.14 solar masses;14 solar masses;140 solar masses|Above this limit electron degeneracy pressure cannot support a cold white dwarf.
+1|Which element was first identified in the Sun's spectrum before being found on Earth?|Helium|Neon;Argon;Xenon|Helium was identified spectroscopically in 1868.
+2|Which spectral class is the Sun generally assigned to?|G|O;B;M|The Sun is classified as G2 V.
+2|What is the dominant energy source in main-sequence stars?|Hydrogen fusion|Chemical combustion;Radioactive decay;Friction|Main-sequence stars fuse hydrogen into helium.
+3|What is the name of the largest moon of Neptune?|Triton|Nereid;Proteus;Larissa|Triton has a retrograde orbit.
+@ books 0
+2|Who visited a house belonging to three bears?|📚 Goldilocks|📚 Cinderella;📚 Little Mermaid;📚 Sleeping Beauty|Goldilocks tries their porridge.
+@ books 1
+1|Who lives in the Hundred Acre Wood with Piglet?|Winnie-the-Pooh|Paddington;Peter Rabbit;Babar|A. A. Milne created the stories.
+3|Who wrote The Worst Witch?|Jill Murphy|Rick Riordan;Philip Pullman;Lois Lowry|The Worst Witch is a work by Jill Murphy.
+@ books 2
+1|Who wrote The Secret Garden?|Frances Hodgson Burnett|Philip Pullman;Oscar Wilde;S. E. Hinton|The Secret Garden is a work by Frances Hodgson Burnett.
+3|What is the name of Bilbo Baggins' species?|Hobbit|Elf;Dwarf;Wizard|Bilbo is the hero of The Hobbit.
+3|Who wrote The Borrowers?|Mary Norton|S. E. Hinton;Franz Kafka;William Golding|The Borrowers is a work by Mary Norton.
+@ books 3
+1|Which novel features the character Atticus Finch?|To Kill a Mockingbird|The Great Gatsby;Lord of the Flies;Of Mice and Men|Harper Lee wrote the novel.
+1|Who wrote Percy Jackson and the Lightning Thief?|Rick Riordan|Kenneth Grahame;Gabriel García Márquez;Margaret Atwood|Percy Jackson and the Lightning Thief is a work by Rick Riordan.
+3|Who wrote The Outsiders?|S. E. Hinton|Gabriel García Márquez;Jill Murphy;Judith Kerr|The Outsiders is a work by S. E. Hinton.
+3|Who wrote The Giver?|Lois Lowry|Gabriel García Márquez;Jill Murphy;Judith Kerr|The Giver is a work by Lois Lowry.
+@ books 4
+2|Which novel opens with the words 'Call me Ishmael'?|Moby-Dick|Treasure Island;Robinson Crusoe;Gulliver's Travels|Herman Melville wrote Moby-Dick.
+3|Which author created Hercule Poirot?|Agatha Christie|Dorothy L. Sayers;P. D. James;Arthur Conan Doyle|Poirot is a Belgian detective.
+@ books 5
+1|Which novel features the character Leopold Bloom?|Ulysses|Dubliners;Finnegans Wake;The Trial|James Joyce set Ulysses in Dublin.
+1|Which poet wrote Paradise Lost?|John Milton|John Donne;William Blake;Alexander Pope|The epic was first published in 1667.
+2|Who wrote The Master and Margarita?|Mikhail Bulgakov|Leo Tolstoy;Anton Chekhov;Ivan Turgenev|It was first published in censored form in the 1960s.
+2|Who wrote The Remains of the Day?|Kazuo Ishiguro|Franz Kafka;Robert Louis Stevenson;Lois Lowry|The Remains of the Day is a work by Kazuo Ishiguro.
+3|Who wrote The Trial?|Franz Kafka|Philip Pullman;F. Scott Fitzgerald;Mary Norton|The Trial is a work by Franz Kafka.
+3|Who wrote One Hundred Years of Solitude?|Gabriel García Márquez|Emily Brontë;Margaret Atwood;Aldous Huxley|One Hundred Years of Solitude is a work by Gabriel García Márquez.
+3|Who wrote The Name of the Rose?|Umberto Eco|F. Scott Fitzgerald;E. Nesbit;Roald Dahl|The Name of the Rose is a work by Umberto Eco.
+@ landmarks 0
+3|What is the tall tower in Paris called?|🗼 Eiffel Tower|🎡 London Eye;🕰️ Big Ben;🌉 Tower Bridge|The Eiffel Tower is made of iron.
+@ landmarks 1
+1|Which city is home to Tower Bridge?|London|Paris;Rome;Dublin|Tower Bridge crosses the Thames.
+3|What famous clock bell is in the Palace of Westminster?|Big Ben|Liberty Bell;Bow Bells;Great Tom|Big Ben is the nickname of the great bell.
+@ landmarks 2
+1|Which US city is home to the Golden Gate Bridge?|San Francisco|Boston;Chicago;Miami|The bridge opened in 1937.
+1|Which city is home to the Empire State Building?|New York|Rome;Dresden;Casablanca|The Empire State Building is located in New York.
+2|Which city is home to the Trevi Fountain?|Rome|Edinburgh;New York;Prague|The Trevi Fountain is located in Rome.
+3|Which monument in Wiltshire has a ring of standing stones?|Stonehenge|Hadrian's Wall;Windsor Castle;Dover Castle|Stonehenge was built in prehistoric times.
+3|Which city is home to the Atomium?|Brussels|Seville;Seattle;Edinburgh|The Atomium is located in Brussels.
+@ landmarks 3
+1|Which city is home to the Christ the Redeemer statue?|Rio de Janeiro|Saint Petersburg;Florence;New York|The Christ the Redeemer statue is located in Rio de Janeiro.
+2|Which city is home to the Blue Mosque?|Istanbul|Florence;Rome;Dresden|The Blue Mosque is located in Istanbul.
+2|Which city is home to the CN Tower?|Toronto|Bilbao;Edinburgh;Seville|The CN Tower is located in Toronto.
+3|Which city is home to the Burj Khalifa?|Dubai|Doha;Riyadh;Muscat|The skyscraper opened in 2010.
+3|Which city is home to the Petronas Twin Towers?|Kuala Lumpur|Berlin;Edinburgh;Lhasa|The Petronas Twin Towers is located in Kuala Lumpur.
+3|Which city is home to the Gateway of India?|Mumbai|Rome;Berlin;Toronto|The Gateway of India is located in Mumbai.
+@ landmarks 4
+1|Which architect designed the rebuilt St Paul's Cathedral after the Great Fire?|Christopher Wren|John Nash;Inigo Jones;Augustus Pugin|The cathedral was completed in the early 18th century.
+1|Which country contains the rock-hewn churches of Lalibela?|Ethiopia|Kenya;Tanzania;Sudan|The churches were carved from rock.
+1|Which city is home to the Uffizi Gallery?|Florence|Seattle;Berlin;Lhasa|The Uffizi Gallery is located in Florence.
+2|Which city is home to the Charles Bridge?|Prague|Dresden;Rio de Janeiro;Mumbai|The Charles Bridge is located in Prague.
+2|Which city is home to the Potala Palace?|Lhasa|Bath;Blackpool;Brighton|The Potala Palace is located in Lhasa.
+3|Which city is home to the Hassan II Mosque?|Casablanca|Saint Petersburg;Rio de Janeiro;Bilbao|The Hassan II Mosque is located in Casablanca.
+3|Which city is home to the Church of the Saviour on Spilled Blood?|Saint Petersburg|Toronto;Florence;Dresden|The Church of the Saviour on Spilled Blood is located in Saint Petersburg.
+@ landmarks 5
+1|Which French city is home to the Papal Palace built in the 14th century?|Avignon|Lyon;Bordeaux;Rouen|The palace housed popes during the Avignon Papacy.
+1|Which city is home to the Guggenheim Museum in the Basque Country?|Bilbao|Edinburgh;Brussels;Rio de Janeiro|The Guggenheim Museum in the Basque Country is located in Bilbao.
+2|Which city is home to the ancient Diocletian's Palace?|Split|Dubrovnik;Zagreb;Sarajevo|The Roman emperor retired to the palace.
+2|Which city is home to the Real Alcázar palace?|Seville|Brussels;Bilbao;Mumbai|It is one of the best-known palaces in Andalusia.
+2|Which city is home to the Palace of Culture and Science?|Warsaw|Casablanca;Prague;Lhasa|The Palace of Culture and Science is located in Warsaw.
+3|Which country contains the ancient ruins of Persepolis?|Iran|Iraq;Turkey;Syria|Persepolis was a ceremonial Achaemenid capital.
+3|Which city is home to the Frauenkirche rebuilt in 2005?|Dresden|Prague;Saint Petersburg;Rio de Janeiro|The Frauenkirche rebuilt in 2005 is located in Dresden.
+@ everyday 0
+@ everyday 1
+1|Which number can you call for emergencies in the UK?|999|123;456;789|999 connects callers to emergency services.
+1|What does a pedestrian crossing help people do?|Cross the road|Wash a car;Post a letter;Buy groceries|Crossings provide designated places to cross.
+2|Which appliance keeps food chilled?|Fridge|Oven;Toaster;Kettle|Refrigeration slows the growth of many microbes.
+3|Which coin is worth half of a pound?|50p|20p;10p;5p|One pound equals 100 pence.
+@ everyday 2
+1|What does a best-before date mainly indicate?|Food quality|Exact time of spoilage;Food weight;Country of origin|Best-before dates relate to quality rather than safety.
+2|What does the recycling symbol often consist of?|Three chasing arrows|Four circles;Two crosses;One star|The arrows form a loop.
+@ everyday 3
+1|Which tool is used to measure a right angle when doing DIY?|Try square|Spanner;Pliers;Chisel|A try square has a fixed 90-degree angle.
+1|What does a thermostat control?|Temperature|Water colour;Internet speed;Sound pitch|Thermostats regulate heating or cooling.
+2|What does a smoke alarm detect?|Smoke particles|Water leaks;Low pressure;Broken glass|Smoke alarms warn of potential fires.
+3|Which UK road marking separates traffic moving in opposite directions?|Centre line|Zebra stripe;Parking bay;Bus stop marking|Centre lines help separate opposing traffic.
+@ everyday 4
+1|What does APR stand for in personal finance?|Annual percentage rate|Average payment return;Annual price reduction;Applied profit ratio|APR expresses the yearly cost of borrowing.
+2|Which household device protects a circuit by melting when current is too high?|Fuse|Switch;Transformer;Socket|A fuse breaks a circuit when its element melts.
+3|What is the main purpose of a radiator bleed valve?|Release trapped air|Add fuel;Increase pipe diameter;Filter electricity|Trapped air can reduce radiator efficiency.
+@ everyday 5
+1|Which compounds make up most traditional Portland cement clinker?|Calcium silicates|Sodium chloride;Copper sulphate;Iron filings|Calcium silicates react with water to harden cement.
+1|What does a watt-hour measure?|Energy|Voltage;Electric current;Resistance|One watt-hour equals 3,600 joules.
+2|What does a spirit level use to indicate horizontality?|Air bubble in liquid|Magnetic needle;Pendulum weight;Digital clock|The bubble centres when the surface is level.
+3|Which type of valve prevents water flowing backwards?|Check valve|Gate valve;Needle valve;Globe valve|A check valve permits flow in one direction.
+@ christmas 0
+1|Who is said to bring presents on Christmas Eve?|🎅 Santa|⛄ Snowman;🧙 Witch;🦜 Pirate|Father Christmas is a traditional festive character.
+1|What do people often build from snow at Christmas?|⛄ Snowman|🏖️ Sandcastle;⛵ Boat;🚆 Train|Snowmen are made from packed snow.
+2|What do children often hang up for Christmas gifts?|🧦 Stocking|🧤 Glove;🧣 Scarf;🧥 Coat|Christmas stockings are traditionally filled with small gifts.
+3|What is often placed at the top of a Christmas tree?|⭐ Star|🥄 Spoon;👟 Shoe;🎈 Balloon|Stars are traditional tree toppers.
+@ christmas 1
+1|Which festive plant has prickly leaves and red berries?|Holly|Daffodil;Rosemary;Lavender|Holly is used in Christmas decorations.
+@ christmas 2
+1|Which ballet features the Sugar Plum Fairy?|The Nutcracker|Swan Lake;Giselle;Coppélia|Tchaikovsky composed the ballet.
+2|What is the name of the main character in A Christmas Carol?|Ebenezer Scrooge|Oliver Twist;David Copperfield;Jacob Marley|Scrooge is visited by Christmas spirits.
+2|Which spice is commonly used in gingerbread?|Ginger|Paprika;Cumin;Turmeric|Ginger gives gingerbread its characteristic flavour.
+3|Which country is associated with the Christmas bread panettone?|Italy|France;Sweden;Greece|Panettone originated in Milan.
+@ christmas 3
+1|Which country began giving London a Christmas tree for Trafalgar Square in 1947?|Norway|Finland;Denmark;Iceland|Oslo began giving the tree as a gesture of gratitude in 1947.
+1|Which Christmas plant is native to Mexico?|Poinsettia|Holly;Ivy;Mistletoe|Poinsettias are prized for colourful bracts.
+1|Which group recorded Merry Xmas Everybody in 1973?|Slade|Queen;The Beatles;The Kinks|The song became a UK Christmas classic.
+2|Which film features the character Kevin McCallister?|Home Alone|Elf;The Polar Express;The Santa Clause|Kevin is accidentally left behind by his family.
+2|Which band released Last Christmas in 1984?|Wham!|Duran Duran;Pet Shop Boys;A-ha|George Michael wrote the song.
+3|Which songwriter wrote White Christmas?|Irving Berlin|Cole Porter;George Gershwin;Richard Rodgers|Bing Crosby made a famous recording.
+@ christmas 4
+1|Which composer wrote the music for the ballet The Nutcracker?|Tchaikovsky|Debussy;Brahms;Ravel|The ballet premiered in 1892.
+1|What is the German name for a festive market held before Christmas?|Weihnachtsmarkt|Oktoberfest;Karneval;Erntedankfest|These markets sell festive food and decorations.
+2|What is the French name for a traditional Christmas log-shaped cake?|Bûche de Noël|Tarte Tatin;Croquembouche;Galette des rois|It resembles a Yule log.
+2|Which composer wrote the oratorio Messiah?|George Frideric Handel|J. S. Bach;Joseph Haydn;Henry Purcell|Messiah was first performed in Dublin in 1742.
+@ christmas 5
+1|Which country is associated with the Christmas custom of a Yule goat called Julbock?|Sweden|Portugal;Greece;Ireland|Straw Yule goats are a Swedish tradition.
+1|Which author wrote the story The Gift of the Magi?|O. Henry|Mark Twain;Edgar Allan Poe;Jack London|The story concerns a couple's selfless gifts.
+1|Which English poet wrote the poem that begins 'In the bleak midwinter'?|Christina Rossetti|Elizabeth Barrett Browning;Emily Brontë;Felicia Hemans|The poem was first published in 1872.
+2|Who illustrated the first commercially produced British Christmas card in 1843?|John Callcott Horsley|William Morris;Walter Crane;John Tenniel|Henry Cole commissioned the card.
+2|Which Roman festival in December honoured the god Saturn?|Saturnalia|Lupercalia;Floralia;Vulcanalia|Saturnalia was celebrated with feasting and gifts.
+3|Which Christmas carol was first performed in Oberndorf in 1818?|Silent Night|Good King Wenceslas;O Come All Ye Faithful;The First Noel|Franz Xaver Gruber composed the melody.
+@ halloween 0
+1|What vegetable is commonly carved into a Halloween lantern?|🎃 Pumpkin|🥕 Carrot;🫛 Peas;🥔 Potato|Pumpkins can be carved into faces.
+1|What do you call a costume showing the bones of a body?|💀 Skeleton|🤖 Robot;👸 Princess;🦜 Pirate|A skeleton is the framework of bones.
+2|What does a cartoon ghost often say?|👻 Boo|🐄 Moo;🐶 Woof;🐱 Meow|Boo is a traditional playful scare.
+2|Which season is Halloween in Britain?|🍂 Autumn|🌷 Spring;☀️ Summer;❄️ Winter|October is an autumn month in Britain.
+@ halloween 1
+1|Which orange vegetable has lots of seeds inside and is used at Halloween?|Pumpkin|Carrot;Potato;Swede|Pumpkins contain many flat seeds.
+2|What is the day after Halloween called in the Christian calendar?|All Saints' Day|Christmas Day;Easter Sunday;Palm Sunday|All Saints' Day falls on 1 November.
+@ halloween 2
+1|Which ancient Gaelic festival is often linked to Halloween's origins?|Samhain|Beltane;Imbolc;Lughnasadh|Samhain marked the beginning of winter.
+1|Which creature in folklore transforms under a full moon?|Werewolf|Mummy;Ghost;Mermaid|Werewolves appear in many legends.
+1|Which fictional family has children named Wednesday and Pugsley?|The Addams Family|The Munsters;The Simpsons;The Flintstones|Charles Addams created the characters.
+2|Which vegetable was traditionally carved in parts of Britain and Ireland before pumpkins?|Turnip|Tomato;Cucumber;Cabbage|Turnip lanterns were carved for Halloween.
+2|What is a mummy in ancient Egyptian history?|Preserved body|A carved mask;A royal palace;A stone weapon|Mummification was used to preserve bodies.
+3|Who is the main character of The Nightmare Before Christmas?|Jack Skellington|Victor Van Dort;Coraline Jones;Edward Scissorhands|Jack is the Pumpkin King of Halloween Town.
+@ halloween 3
+1|Which writer created the character of Frankenstein's creature?|Mary Shelley|Bram Stoker;Oscar Wilde;Edgar Allan Poe|Her novel appeared in 1818.
+2|Which film features the witches known as the Sanderson sisters?|Hocus Pocus|Beetlejuice;Ghostbusters;The Addams Family|The witches return to Salem.
+2|Which actor played the title character in Beetlejuice (1988)?|Michael Keaton|Johnny Depp;Jim Carrey;Bill Murray|Tim Burton directed the film.
+3|Which author created the Headless Horseman story set in Sleepy Hollow?|Washington Irving|Nathaniel Hawthorne;Edgar Allan Poe;Robert Louis Stevenson|The story was published in 1820.
+@ halloween 4
+1|Which director made the original 1978 film Halloween?|John Carpenter|Wes Craven;Sam Raimi;George A. Romero|The film features Michael Myers.
+1|Which Edgar Allan Poe poem features a talking black bird?|The Raven|Annabel Lee;The Bells;The Haunted Palace|The bird repeats the word Nevermore.
+1|Which novel features a portrait that ages instead of its owner?|The Picture of Dorian Gray|Dracula;Frankenstein;The Invisible Man|Oscar Wilde wrote the novel.
+2|Which Mexican holiday is celebrated on 1 and 2 November?|Day of the Dead|Cinco de Mayo;Las Posadas;Independence Day|Families honour deceased loved ones.
+3|What does the word Halloween derive from?|All Hallows' Eve|Harvest Moon;All Saints' Day;Winter Solstice|It means the evening before All Hallows' Day.
+@ halloween 5
+1|Which Scottish Halloween custom involves asking for treats in disguise?|Guising|First-footing;Wassailing;Morris dancing|Guisers often perform a song or joke for treats.
+1|Who wrote The Turn of the Screw?|Henry James|Bram Stoker;M. R. James;Wilkie Collins|The ghost story was published in 1898.
+2|Which silent film from 1922 features Count Orlok?|Nosferatu|Metropolis;The Cabinet of Dr Caligari;The Phantom of the Opera|F. W. Murnau directed the film.
+2|Which artist painted the 1893 version of The Scream?|Edvard Munch|Gustav Klimt;Francisco Goya;Egon Schiele|Munch created several versions of the image.
+3|Which author wrote The Haunting of Hill House?|Shirley Jackson|Daphne du Maurier;Anne Rice;Susan Hill|The novel was published in 1959.

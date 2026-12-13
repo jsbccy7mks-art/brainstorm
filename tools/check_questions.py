@@ -48,7 +48,12 @@ def check_image(spec, arts, where, errors):
 def plain(answer):
     """An answer as the game compares it: emoji and capitals make no difference."""
     kept = "".join(c for c in answer.casefold() if c.isalnum() or c in "+-−×÷=?%.:/£<>°²³½¼¾ ")
-    return " ".join(kept.split())
+    # "The Milky Way" and "Milky Way" are the same answer.
+    return re.sub(r"^(the|a|an) ", "", " ".join(kept.split()))
+
+
+def numbers(text):
+    return sorted(re.findall(r"\d+", text))
 
 
 def words(text):
@@ -114,6 +119,9 @@ def main():
         for i, a in enumerate(group):
             for b in group[i + 1:]:
                 if a[3] or b[3]:
+                    continue
+                # Different years or different sums make different questions, however alike the wording.
+                if numbers(a[4]) != numbers(b[4]):
                     continue
                 overlap = len(a[1] & b[1]) / max(1, len(a[1] | b[1]))
                 if overlap >= 0.75:

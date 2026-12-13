@@ -62,7 +62,6 @@
 2|In which season do lots of lambs get born?|Spring|Autumn;Winter;Summer|Spring is full of new life.
 2|Which day comes before Sunday?|Saturday|Monday;Wednesday;Friday|Saturday, then Sunday.
 2|Where would you buy a loaf of bread?|Bakery|Library;Station;Park|Bakers make bread.
-2|What shines in the sky in the daytime?|The Sun|A lamp post;A torch;A candle|The Sun gives light and warmth.
 2|What falls from clouds and makes puddles?|Rain|Sand;Leaves;Stars|Splish, splash.
 3|What can you see in the sky after rain and sunshine?|A rainbow|A volcano;A river;A mountain|Sunlight shines through raindrops.
 @ maths 0
@@ -124,8 +123,6 @@
 @ christmas 0
 1|What colour is Rudolph's nose?|Red|Blue;Green;Black|It lights the way.
 2|What do we often hang up for presents?|Stockings|Shoes laces;Coats;Curtains|Santa fills them.
-2|What goes on top of many Christmas trees?|A star|A shoe;A spoon;A sock|Some people use an angel.
-2|What do you pull with a friend at Christmas dinner?|A cracker|A rope;A carrot;A ribbon|Bang! Out falls a hat.
 @ halloween 0
 1|What do people carve at Halloween?|Pumpkins|Apples;Onions;Melons|A candle goes inside.
 1|What does a witch often ride in stories?|Broomstick|Bicycle;Skateboard;Scooter|Whoosh!

@@ -62,5 +62,4 @@
 2|What colour do you get mixing red and white?|Pink|Green;Orange;Brown|Like a piglet.
 2|What colour is the middle of a fried egg?|Yellow|Blue;Green;Black|The yolk.
 @ christmas 0
-1|What do we decorate at Christmas?|A tree|A car;A bath;A ladder|With lights and baubles.
 2|What do you make with snow and give a carrot nose?|Snowman|Sandcastle;Scarecrow;Robot|Do not let him melt.

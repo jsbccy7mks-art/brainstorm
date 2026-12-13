@@ -1,6 +1,6 @@
 ## 0.3.0
 
-- Over 5,000 questions: more than three times as many.
+- Over 5,700 questions: nearly four times as many.
 - New flags and more picture puzzles.
 - Updates from inside the game, from this version on.
 - Faster picking with the bigger question bank.

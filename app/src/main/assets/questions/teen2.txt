@@ -97,7 +97,6 @@
 3|What is the Greek letter used for the sum of numbers?|Sigma|Pi;Delta;Omega|Spreadsheets use it too.
 @ animals 3
 2|Which animal has the longest pregnancy?|African elephant|Blue whale;Giraffe;Rhino|About 22 months.
-2|What is a group of lions called?|Pride|Pack;Herd;Clan|Hyenas live in clans.
 2|Which mammal has the longest tongue for its size?|Tube-lipped bat|Giraffe;Anteater;Cow|Its tongue is longer than its body.
 3|What is the largest fish in the world?|Whale shark|Great white;Manta ray;Sunfish|It eats mostly plankton.
 3|What is the largest living reptile?|Saltwater crocodile|Komodo dragon;Anaconda;Leatherback|Big males can pass five metres.
@@ -132,7 +131,6 @@
 @ music 3
 2|What does 'crescendo' mean?|Getting louder|Getting slower;Getting softer;Very fast|Diminuendo is the opposite.
 2|Which note lasts four beats in common time?|Semibreve|Minim;Crotchet;Quaver|A minim is half as long.
-2|Who wrote 'The Four Seasons'?|Vivaldi|Mozart;Handel;Haydn|Four violin concertos.
 @ screen 3
 1|Which wizard school house has a lion?|Gryffindor|Slytherin;Ravenclaw;Hufflepuff|Its colours are red and gold.
 2|Which film series features Katniss Everdeen?|The Hunger Games|Divergent;The Maze Runner;Twilight|Jennifer Lawrence starred.

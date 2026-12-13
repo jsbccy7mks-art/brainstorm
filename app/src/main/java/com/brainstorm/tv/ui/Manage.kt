@@ -254,7 +254,7 @@ fun AboutScreen(model: AppModel) {
         }
         Spacer(Modifier.height(14.dp))
         Txt(
-            "Artwork, music and most questions were made for Brainstorm with Claude (AI). Some questions come from the " +
+            "Artwork, music and most questions were made for Brainstorm with Claude (AI), some questions with ChatGPT. Others come from the " +
                 "Open Trivia Database (opentdb.com, CC BY-SA 4.0), chosen and edited. Not every answer has been checked. " +
                 "Fonts: Anton and Poppins (SIL Open Font Licence).",
             13.sp, Soft, Modifier.width(720.dp), align = TextAlign.Center,
