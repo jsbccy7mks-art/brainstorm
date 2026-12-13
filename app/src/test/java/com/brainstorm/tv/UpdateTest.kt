@@ -109,7 +109,7 @@ class UpdateTest {
     fun aNewerBuildIsOfferedFetchedAndHandedToTheBox() {
         begin()
         picture("update-home")
-        assertOn("Play Brainstorm")
+        assertFalse("The update button must never be selected by itself", selectedSays("Update available"))
         moveTo("Update available", KeyEvent.KEYCODE_DPAD_DOWN)
         ok()
         assertEquals(Screen.Update, model.screen)
