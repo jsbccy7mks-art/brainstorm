@@ -563,7 +563,7 @@ class RemoteTest {
         picture("hall-player")
 
         back(); back()
-        moveTo("Hall of Fame", ::up, 6)
+        moveTo("Hall of Fame", ::down, 6)
         ok()
         down()
         moveTo("Clear game history", ::right, 3)
