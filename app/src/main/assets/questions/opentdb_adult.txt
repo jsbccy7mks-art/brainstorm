@@ -1112,7 +1112,6 @@
 1|Who starred as Bruce Wayne and Batman in Tim Burton's 1989 movie "Batman"?|Michael Keaton|George Clooney;Val Kilmer;Adam West|
 1|Who wrote and directed the 1986 film 'Platoon'?|Oliver Stone|Francis Ford Coppola;Stanley Kubrick;Michael Cimino|
 2|According to the Star Wars lore, what is Han Solo's home planet?|Corellia|Tatooine;Naboo;Coruscant|
-2|After India, which country produces the second most movies per year?|Nigeria|United States;China;France|
 2|Brendan Fraser starred in the following movies, except which one?|Titanic|Monkeybone;Encino Man;Mrs. Winterbourne|
 2|In "The Hobbit," who was head of the White Council?|Saruman|Lady Galadriel;Gandalf;Elrond|
 2|In Back to the Future Part II, Marty and Dr. Emmett Brown go to which future date?|October 21, 2015|August 28, 2015;July 20, 2015;January 25, 2015|

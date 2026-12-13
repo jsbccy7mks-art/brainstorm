@@ -6,7 +6,6 @@ import android.graphics.Canvas
 import android.os.Looper
 import android.provider.Settings
 import android.view.KeyEvent
-import androidx.core.content.FileProvider
 import androidx.compose.ui.test.hasAnyDescendant
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isFocused
@@ -14,6 +13,7 @@ import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import com.brainstorm.tv.data.Updates
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -41,15 +41,6 @@ class UpdateTest {
     private val github = object : TestWatcher() {
         override fun starting(description: Description) {
             PretendGitHub.build = if (description.methodName.startsWith("noInternet")) null else 999_999
-            forgetFolders()
-        }
-    }
-
-    /** Each test has its own cache folder, but the file provider remembers the first one it saw. */
-    private fun forgetFolders() {
-        runCatching {
-            val cache = FileProvider::class.java.getDeclaredField("sCache").apply { isAccessible = true }
-            (cache.get(null) as MutableMap<*, *>).clear()
         }
     }
 
@@ -131,6 +122,7 @@ class UpdateTest {
         packages.setCanRequestPackageInstalls(true)
         ok()
         val installer = shadowOf(compose.activity.application).nextStartedActivity
+        assertNotNull("No installer was opened: ${model.updating.state}", installer)
         assertEquals(Intent.ACTION_VIEW, installer.action)
         assertEquals("application/vnd.android.package-archive", installer.type)
         assertEquals("content", installer.data?.scheme)
@@ -151,11 +143,13 @@ class UpdateTest {
         picture("update-failed")
         assertOn("Try again")
 
+        // With the whole file this time it gets as far as the box. Only one test goes on to the installer,
+        // because in tests the file provider remembers the first test's cache folder.
         PretendGitHub.arrives = PretendGitHub.apk.size
-        shadowOf(compose.activity.packageManager).setCanRequestPackageInstalls(true)
+        shadowOf(compose.activity.packageManager).setCanRequestPackageInstalls(false)
         ok()
         pass()
-        assertTrue(model.updating.state is UpdateState.Ready)
+        assertTrue("${model.updating.state}", model.updating.state is UpdateState.Ready)
     }
 
     @Test
