@@ -37,6 +37,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.brainstorm.engine.Achievement
 import com.brainstorm.engine.PlayerSummary
 import com.brainstorm.engine.RoundType
 import com.brainstorm.engine.standings
@@ -202,9 +203,13 @@ private fun Figures(model: AppModel) {
         }
         if (model.newHonours.isNotEmpty()) {
             Spacer(Modifier.height(8.dp))
-            val line = model.newHonours.joinToString("   ·   ") { (name, earned) ->
-                "$name: " + earned.joinToString(", ") { "${it.emoji} ${it.title}" }
-            }
+            // Grouped by what was earned, so a full table of eight still fits.
+            val line = Achievement.entries.mapNotNull { achievement ->
+                val names = model.newHonours.filter { achievement in it.second }.map { it.first }
+                if (names.isEmpty()) return@mapNotNull null
+                val who = if (names.size > 2 && names.size == g.players.size) "everyone" else names.joinToString(", ")
+                "${achievement.emoji} ${achievement.title}: $who"
+            }.joinToString("   ·   ")
             Txt(
                 "New achievements!  $line", 14.sp, Gold, Modifier.width(860.dp).testTag("honours"),
                 weight = FontWeightBold, align = TextAlign.Center, lines = 2,

@@ -233,7 +233,7 @@ fun NumberPicker(model: AppModel, look: Look, key: String) {
             }
         }
         Spacer(Modifier.height(4.dp))
-        Txt("Left and right: 1. Up and down: 10. OK to lock it in.", 14.sp, Soft)
+        Txt("Left and right: 1. Up and down: 10. Then OK to lock it in.", 14.sp, Soft)
     }
 }
 

@@ -70,7 +70,7 @@ enum class Challenge(val id: String, val title: String, val blurb: String, val e
     TRUE_FALSE("truefalse", "True or False", "Is it true, or is it made up?", "👍"),
     ODD_ONE_OUT("odd", "Odd One Out", "One of these does not belong", "🔍"),
     MEMORY("memory", "Memory Challenge", "Look hard, then it vanishes", "🧠"),
-    YEAR("year", "When Was It?", "Put your history in order", "📅"),
+    YEAR("year", "When Was It?", "Dates, years and what came first", "📅"),
     NUMBERS("numbers", "Number Puzzle", "Crack the sum", "🔢"),
     RIDDLE("riddle", "Riddles", "Work out what it is", "❓"),
     PATTERN("pattern", "Complete the Pattern", "What goes in the gap?", "🔷"),

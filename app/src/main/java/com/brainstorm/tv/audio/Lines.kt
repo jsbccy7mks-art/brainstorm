@@ -1,6 +1,8 @@
 package com.brainstorm.tv.audio
 
 import com.brainstorm.engine.Challenge
+import com.brainstorm.engine.Format
+import com.brainstorm.engine.Question
 import com.brainstorm.engine.RoundType
 import kotlin.random.Random
 
@@ -56,6 +58,13 @@ class Lines(private val random: Random = Random.Default) {
     fun estimate(answer: String, nearest: List<String>): String = when (nearest.size) {
         0 -> "There were $answer. Nobody scores this time."
         else -> "There were $answer. ${list(nearest)} ${if (nearest.size == 1) "was" else "were"} closest!"
+    }
+
+    /** A question read aloud. When [guessing], its one "choice" is the answer and must not be said. */
+    fun question(q: Question, order: List<Int>, guessing: Boolean): String = q.text + when {
+        guessing || q.options.any { it.startsWith("@") } -> ""
+        q.format == Format.TRUE_FALSE -> " True, or false?"
+        else -> " " + order.joinToString(". ") { q.options[it] } + "."
     }
 
     fun handover(name: String): String = pick(

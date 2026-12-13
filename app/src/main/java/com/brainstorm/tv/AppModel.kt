@@ -14,7 +14,6 @@ import com.brainstorm.engine.Challenge
 import com.brainstorm.engine.GameMode
 import com.brainstorm.engine.Question
 import com.brainstorm.engine.TimerMode
-import com.brainstorm.engine.Format
 import com.brainstorm.engine.GameEngine
 import com.brainstorm.engine.GameLength
 import com.brainstorm.engine.GameSetup
@@ -418,6 +417,8 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     fun guess() {
         val g = game ?: return
         if (paused || glimpsing || g.phase != Phase.QUESTION || g.challenge != Challenge.CLOSEST) return
+        // Nothing dialled yet, so a stray press does not lock in a nought.
+        if (picked <= 0) return
         presenter.stop()
         narrating = false
         audio.effect(Sfx.LOCK)
@@ -692,14 +693,8 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             narrating = false
             return
         }
-        val picture = q.options.any { it.startsWith("@") }
-        val answers = when {
-            picture -> ""
-            q.format == Format.TRUE_FALSE -> " True, or false?"
-            else -> " " + s.optionOrder.joinToString(". ") { q.options[it] } + "."
-        }
         narrating = true
-        presenter.say(q.text + answers) { narrating = false }
+        presenter.say(lines.question(q, s.optionOrder, guessing = s.challenge == Challenge.CLOSEST)) { narrating = false }
     }
 
     fun question() = game?.let { engine.question(it) }

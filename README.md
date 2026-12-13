@@ -82,6 +82,7 @@ The questions, pictures and music were made with Claude (AI). The questions have
 Every build runs:
 
 - **Rules** (26 tests): scoring, difficulty by age, equal question counts, ties and sudden death, every game mode and wheel challenge, achievements and history, saving and restoring, and checks on the real question packs.
+- **Speech** (2 tests): the presenter reads choices in the order shown and never reads out a number being guessed.
 - **Remote control** (15 tests) on a simulated 960×540 TV: whole games in all four modes and three lengths with 2 to 8 players (ages 4 to 99); every wheel challenge; the Hall of Fame, titles and locked pictures; adding players, settings and player pages; pause, save and continue; time running out.
 
 **Not tested:** anything on a real TV. The presenter's voice, how the sound and music actually come across, speed on the Thomson box and the minified release APK still need trying on the television.
