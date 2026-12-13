@@ -1,5 +1,6 @@
 package com.brainstorm.tv.ui
 
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -9,11 +10,16 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -26,6 +32,7 @@ import com.brainstorm.tv.AppModel
 import com.brainstorm.tv.Screen
 import com.brainstorm.tv.data.Narration
 import com.brainstorm.tv.data.Settings
+import kotlinx.coroutines.launch
 
 @Composable
 fun PlayersScreen(model: AppModel) {
@@ -140,8 +147,11 @@ private fun onOff(value: Boolean) = if (value) "On" else "Off"
 
 private fun volume(value: Int) = if (value == 0) "Off" else "■".repeat(value) + "□".repeat(10 - value)
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun OptionsScreen(model: AppModel) {
+    val buttons = remember { BringIntoViewRequester() }
+    val scope = rememberCoroutineScope()
     val s = model.settings
     val voices = model.voices()
     val first = rememberFirstFocus("options")
@@ -195,8 +205,15 @@ fun OptionsScreen(model: AppModel) {
             row("Larger text", onOff(s.largeText)) { s.copy(largeText = !s.largeText) }
             row("High contrast", onOff(s.highContrast)) { s.copy(highContrast = !s.highContrast) }
             Txt("Timer, difficulty and wheel changes apply to the next game.", 14.sp, Soft)
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                BigButton("Forget which questions were asked", {
+            // The last row is scrolled fully into view, with room for the edge of the selected button.
+            Row(
+                Modifier
+                    .bringIntoViewRequester(buttons)
+                    .onFocusChanged { if (it.hasFocus) scope.launch { buttons.bringIntoView() } }
+                    .padding(vertical = 6.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                BigButton("Forget asked questions", {
                     model.confirm("Forget question history?", "Questions you have already seen may come up again sooner.", "Forget") {
                         model.clearHistory()
                     }

@@ -180,6 +180,37 @@ class UpdateTest {
         assertOn("Back")
     }
 
+    /** The screens this version changed, with Larger text on, which is where things run out of room. */
+    @Test
+    fun largerTextStillFitsAndTheLastButtonsAreNotCutOff() {
+        begin()
+        compose.runOnUiThread { model.update(model.settings.copy(largeText = true)) }
+        pass()
+        picture("large-home")
+        moveTo("Settings", KeyEvent.KEYCODE_DPAD_DOWN)
+        ok()
+        repeat(18) { press(KeyEvent.KEYCODE_DPAD_DOWN) }
+        repeat(2) { press(KeyEvent.KEYCODE_DPAD_LEFT) }
+        for (label in listOf("Forget asked questions", "About and questions", "Check for updates")) {
+            moveTo(label, KeyEvent.KEYCODE_DPAD_RIGHT)
+            val button = compose.onNode(isFocused()).fetchSemanticsNode()
+            assertTrue("'$label' is cut off", button.boundsInRoot.height >= button.size.height - 0.5f)
+        }
+        picture("large-settings-end")
+        moveTo("About", KeyEvent.KEYCODE_DPAD_LEFT)
+        ok()
+        picture("large-about")
+        assertOn("Back")
+        ok()
+        compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
+        pass()
+        assertEquals(Screen.Home, model.screen)
+        moveTo("Update available", KeyEvent.KEYCODE_DPAD_DOWN)
+        ok()
+        picture("large-update")
+        assertOn("Download and install")
+    }
+
     @Test
     fun onlyBrainstormsOwnDownloadsAreAccepted() {
         val release = Updates.read(PretendGitHub.release(12))
