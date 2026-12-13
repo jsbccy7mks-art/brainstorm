@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.brainstorm.engine.RealPacksTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-13T01:14:44.546Z" hostname="runnervm5g69j" time="0.819">
+  <properties/>
+  <testcase name="everyPackReadsCleanlyAndThereAreOverFiveThousand" classname="com.brainstorm.engine.RealPacksTest" time="0.055"/>
+  <testcase name="everyAgeHasEnoughForLongGames" classname="com.brainstorm.engine.RealPacksTest" time="0.042"/>
+  <testcase name="familyOfFiveThirtyAndThirtyFivePlaysMarathonsWithoutRepeats" classname="com.brainstorm.engine.RealPacksTest" time="0.719"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

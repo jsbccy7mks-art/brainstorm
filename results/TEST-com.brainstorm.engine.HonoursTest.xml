@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.brainstorm.engine.HonoursTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-13T01:14:37.948Z" hostname="runnervm5g69j" time="0.01">
+  <properties/>
+  <testcase name="historyIsSavedAndAPlayerCanBeTakenOutOfIt" classname="com.brainstorm.engine.HonoursTest" time="0.004"/>
+  <testcase name="achievementsFollowWhatHappened" classname="com.brainstorm.engine.HonoursTest" time="0.003"/>
+  <testcase name="profilesKeepTheirHonoursAndOldSavesStillRead" classname="com.brainstorm.engine.HonoursTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

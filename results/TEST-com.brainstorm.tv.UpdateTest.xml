@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.brainstorm.tv.UpdateTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-13T11:35:07.124Z" hostname="runnervm5g69j" time="2.108">
+  <properties/>
+  <testcase name="largerTextStillFitsAndTheLastButtonsAreNotCutOff" classname="com.brainstorm.tv.UpdateTest" time="0.865"/>
+  <testcase name="aNewerBuildIsOfferedFetchedAndHandedToTheBox" classname="com.brainstorm.tv.UpdateTest" time="0.601"/>
+  <testcase name="onlyBrainstormsOwnDownloadsAreAccepted" classname="com.brainstorm.tv.UpdateTest" time="0.106"/>
+  <testcase name="noInternetSaysNothingUntilSomeoneAsks" classname="com.brainstorm.tv.UpdateTest" time="0.265"/>
+  <testcase name="aDownloadThatStopsShortIsNeverInstalled" classname="com.brainstorm.tv.UpdateTest" time="0.268"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

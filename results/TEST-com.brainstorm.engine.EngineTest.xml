@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.brainstorm.engine.EngineTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-13T01:14:35.737Z" hostname="runnervm5g69j" time="2.206">
+  <properties/>
+  <testcase name="a tie is settled by sudden death with equal goes" classname="com.brainstorm.engine.EngineTest" time="0.325"/>
+  <testcase name="durations are sensible" classname="com.brainstorm.engine.EngineTest" time="0.031"/>
+  <testcase name="no timers means no speed bonus" classname="com.brainstorm.engine.EngineTest" time="0.062"/>
+  <testcase name="complete games for 2, 4 and 8 players give everyone the same number of questions" classname="com.brainstorm.engine.EngineTest" time="1.607"/>
+  <testcase name="a five year old only ever gets questions suited to them" classname="com.brainstorm.engine.EngineTest" time="0.044"/>
+  <testcase name="perfect play scores the same at every age" classname="com.brainstorm.engine.EngineTest" time="0.031"/>
+  <testcase name="packs are read and mistakes reported" classname="com.brainstorm.engine.EngineTest" time="0.034"/>
+  <testcase name="profiles survive saving" classname="com.brainstorm.engine.EngineTest" time="0.014"/>
+  <testcase name="a five year old who answers well beats adults who do not" classname="com.brainstorm.engine.EngineTest" time="0.021"/>
+  <testcase name="seen questions are avoided until the rest are used" classname="com.brainstorm.engine.EngineTest" time="0.011"/>
+  <testcase name="the finale is played with the leader last" classname="com.brainstorm.engine.EngineTest" time="0.007"/>
+  <system-out><![CDATA[players=2 quick=10 standard=19 marathon=37
+players=3 quick=13 standard=26 marathon=54
+players=4 quick=16 standard=34 marathon=70
+players=5 quick=14 standard=26 marathon=43
+players=6 quick=16 standard=30 marathon=51
+players=7 quick=18 standard=34 marathon=59
+players=8 quick=20 standard=39 marathon=66
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

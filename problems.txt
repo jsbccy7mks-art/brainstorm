@@ -1,0 +1,1 @@
+40:w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage

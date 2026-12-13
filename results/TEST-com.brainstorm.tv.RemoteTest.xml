@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.brainstorm.tv.RemoteTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-13T11:34:14.775Z" hostname="runnervm5g69j" time="52.345">
+  <properties/>
+  <testcase name="timeRunsOut" classname="com.brainstorm.tv.RemoteTest" time="7.289"/>
+  <testcase name="oneHeldPressCannotSkipAhead" classname="com.brainstorm.tv.RemoteTest" time="0.453"/>
+  <testcase name="pauseSaveAndCarryOn" classname="com.brainstorm.tv.RemoteTest" time="1.059"/>
+  <testcase name="totalChaosFromTheMenu" classname="com.brainstorm.tv.RemoteTest" time="5.806"/>
+  <testcase name="lockedPicturesCannotBePicked" classname="com.brainstorm.tv.RemoteTest" time="0.404"/>
+  <testcase name="aMarathonWithoutTimers" classname="com.brainstorm.tv.RemoteTest" time="9.057"/>
+  <testcase name="quickPlayMovesItselfOn" classname="com.brainstorm.tv.RemoteTest" time="1.416"/>
+  <testcase name="everyWheelChallengeWorksWithTheRemote" classname="com.brainstorm.tv.RemoteTest" time="5.794"/>
+  <testcase name="settingsAndPlayerPages" classname="com.brainstorm.tv.RemoteTest" time="1.118"/>
+  <testcase name="theFamilyPlaysAStandardGame" classname="com.brainstorm.tv.RemoteTest" time="3.887"/>
+  <testcase name="lastBrainStandingToTheEnd" classname="com.brainstorm.tv.RemoteTest" time="1.557"/>
+  <testcase name="eightPlayersPlayAStandardGameWithLargeText" classname="com.brainstorm.tv.RemoteTest" time="4.566"/>
+  <testcase name="menusAndNewPlayersWithOnlyTheRemote" classname="com.brainstorm.tv.RemoteTest" time="1.196"/>
+  <testcase name="twoPlayersPlayAQuickGame" classname="com.brainstorm.tv.RemoteTest" time="2.389"/>
+  <testcase name="hallOfFameTitlesAndHistory" classname="com.brainstorm.tv.RemoteTest" time="3.247"/>
+  <system-out><![CDATA[FocusRelatedWarning: 
+   FocusRequester is not initialized. Here are some possible fixes:
+
+   1. Remember the FocusRequester: val focusRequester = remember { FocusRequester() }
+   2. Did you forget to add a Modifier.focusRequester() ?
+   3. Are you attempting to request focus during composition? Focus requests should be made in
+   response to some event. Eg Modifier.clickable { focusRequester.requestFocus() }
+
+FocusRelatedWarning: 
+   FocusRequester is not initialized. Here are some possible fixes:
+
+   1. Remember the FocusRequester: val focusRequester = remember { FocusRequester() }
+   2. Did you forget to add a Modifier.focusRequester() ?
+   3. Are you attempting to request focus during composition? Focus requests should be made in
+   response to some event. Eg Modifier.clickable { focusRequester.requestFocus() }
+
+FocusRelatedWarning: 
+   FocusRequester is not initialized. Here are some possible fixes:
+
+   1. Remember the FocusRequester: val focusRequester = remember { FocusRequester() }
+   2. Did you forget to add a Modifier.focusRequester() ?
+   3. Are you attempting to request focus during composition? Focus requests should be made in
+   response to some event. Eg Modifier.clickable { focusRequester.requestFocus() }
+
+FocusRelatedWarning: 
+   FocusRequester is not initialized. Here are some possible fixes:
+
+   1. Remember the FocusRequester: val focusRequester = remember { FocusRequester() }
+   2. Did you forget to add a Modifier.focusRequester() ?
+   3. Are you attempting to request focus during composition? Focus requests should be made in
+   response to some event. Eg Modifier.clickable { focusRequester.requestFocus() }
+
+FocusRelatedWarning: 
+   FocusRequester is not initialized. Here are some possible fixes:
+
+   1. Remember the FocusRequester: val focusRequester = remember { FocusRequester() }
+   2. Did you forget to add a Modifier.focusRequester() ?
+   3. Are you attempting to request focus during composition? Focus requests should be made in
+   response to some event. Eg Modifier.clickable { focusRequester.requestFocus() }
+
+FocusRelatedWarning: 
+   FocusRequester is not initialized. Here are some possible fixes:
+
+   1. Remember the FocusRequester: val focusRequester = remember { FocusRequester() }
+   2. Did you forget to add a Modifier.focusRequester() ?
+   3. Are you attempting to request focus during composition? Focus requests should be made in
+   response to some event. Eg Modifier.clickable { focusRequester.requestFocus() }
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

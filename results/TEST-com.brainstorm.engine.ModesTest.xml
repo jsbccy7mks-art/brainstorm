@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.brainstorm.engine.ModesTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-13T01:14:37.964Z" hostname="runnervm5g69j" time="6.579">
+  <properties/>
+  <testcase name="everyModeFinishesAndSuitsEveryAge" classname="com.brainstorm.engine.ModesTest" time="4.5"/>
+  <testcase name="madeUpChallengesAreSoundAndTheirPicturesExist" classname="com.brainstorm.engine.ModesTest" time="0.421"/>
+  <testcase name="goingOutOnTheSameTimeRoundMeansSuddenDeath" classname="com.brainstorm.engine.ModesTest" time="0.141"/>
+  <testcase name="aSurvivalGameWhereNobodyMissesStillEnds" classname="com.brainstorm.engine.ModesTest" time="0.297"/>
+  <testcase name="quickfireIsShortWithAShorterClock" classname="com.brainstorm.engine.ModesTest" time="0.108"/>
+  <testcase name="closestGivesYoungPlayersAWiderMarginAndHidesTheirGuesses" classname="com.brainstorm.engine.ModesTest" time="0.07"/>
+  <testcase name="lastBrainStandingIsTheOneStillIn" classname="com.brainstorm.engine.ModesTest" time="0.122"/>
+  <testcase name="theWheelDoesNotRepeatItselfAndClassicHasNoCategoryClash" classname="com.brainstorm.engine.ModesTest" time="0.28"/>
+  <testcase name="everyChallengeCanBePlayedByEveryAge" classname="com.brainstorm.engine.ModesTest" time="0.634"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
