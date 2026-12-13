@@ -29,6 +29,9 @@ fun lookFor(type: RoundType): Look = when (type) {
     RoundType.PICTURE -> Look(Color(0xFF05505C), Color(0xFF03141E), Color(0xFF073A48), Color(0xFF2FE0F5), Color(0xFF2EE6B5))
     RoundType.CHOICE -> Look(Color(0xFF5C0F46), Color(0xFF170414), Color(0xFF430C35), Color(0xFFFF4FB0), Color(0xFFD05CFF))
     RoundType.FINAL -> Look(Color(0xFF52081C), Color(0xFF11031C), Color(0xFF3A0A22), Color(0xFFFF4D5E), Color(0xFF9B5CFF))
+    RoundType.MYSTERY -> Look(Color(0xFF3B0A6B), Color(0xFF0E0526), Color(0xFF2E0F5C), Color(0xFFD98CFF), Color(0xFFFFD23F))
+    RoundType.QUICKFIRE -> Look(Color(0xFF5E2405), Color(0xFF160802), Color(0xFF441C05), Color(0xFFFF9A3D), Color(0xFFFFC21A))
+    RoundType.SURVIVAL -> Look(Color(0xFF0A4A3A), Color(0xFF031410), Color(0xFF0A3A30), Color(0xFF3EE6A8), Color(0xFFFF6B6B))
     RoundType.SUDDEN_DEATH -> Look(Color(0xFF5E0606), Color(0xFF100202), Color(0xFF3C0808), Color(0xFFFF6B6B), Color(0xFFFFC21A))
 }
 

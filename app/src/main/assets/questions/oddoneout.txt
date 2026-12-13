@@ -1,0 +1,96 @@
+!pack oddoneout
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ logic 0 odd
+1|Odd one out: which is not an animal?|@obj_car=Car|@animal_cat=Cat;@animal_dog=Dog;@animal_pig=Pig|A car is a machine.
+1|Which one can you not eat?|@obj_drum=Drum|@obj_apple=Apple;@obj_banana=Banana|A drum is for banging.
+1|Only one has wheels. Which is it?|@obj_bicycle=Bicycle|@animal_bear=Bear;@animal_duck=Duck;@obj_tree=Tree|A bicycle has two wheels.
+1|Only one lives in the sea. Which is it?|@animal_whale=Whale|@animal_lion=Lion;@animal_giraffe=Giraffe;@animal_rabbit=Rabbit|Whales live in the sea.
+1|Only one of these can fly. Which?|@animal_butterfly=Butterfly|@animal_dog=Dog;@animal_pig=Pig;@animal_turtle=Turtle|A butterfly has wings.
+1|Which one has no legs at all?|@animal_snake=Snake|@animal_cat=Cat;@animal_frog=Frog;@animal_panda=Panda|A snake slithers.
+2|Odd one out: which is not a shape?|@obj_key=Key|@shape_circle=Circle;@shape_square=Square;@shape_triangle=Triangle|A key opens doors.
+1|Which one do you wear on your face?|@obj_glasses=Glasses|@obj_cup=Cup;@obj_balloon=Balloon;@obj_drum=Drum|Glasses help people see.
+2|Only one has strings you play. Which?|@obj_guitar=Guitar|@obj_scissors=Scissors;@obj_umbrella=Umbrella;@obj_key=Key|You strum a guitar.
+2|Which one keeps the rain off you?|@obj_umbrella=Umbrella|@obj_drum=Drum;@obj_football=Football;@obj_apple=Apple|An umbrella keeps you dry.
+1|Only one of these grows. Which?|@obj_tree=Tree|@obj_car=Car;@obj_clock=Clock;@obj_cup=Cup|A tree is alive.
+2|Which one tells you the time?|@obj_clock=Clock|@obj_house=House;@obj_tree=Tree;@obj_balloon=Balloon|A clock has hands that go round.
+2|Only one goes into space. Which?|@obj_rocket=Rocket|@obj_bicycle=Bicycle;@obj_car=Car|Rockets fly into space.
+1|Whose neck is much longer than the rest?|@animal_giraffe=Giraffe|@animal_pig=Pig;@animal_frog=Frog;@animal_bee=Bee|Giraffes reach the tops of trees.
+2|Which one carries a shell and has no legs?|@animal_snail=Snail|@animal_zebra=Zebra;@animal_monkey=Monkey;@animal_duck=Duck|A snail slides along.
+@ logic 1 odd
+1|Which is the odd one out?|Onion|Mango;Peach;Melon|An onion is a vegetable. The others are fruit.
+2|Which is the odd one out?|Shark|Dolphin;Whale;Seal|A shark is a fish. The others are mammals.
+1|Which is the odd one out?|The Moon|Mars;Venus;Jupiter|The Moon is not a planet.
+1|Which is the odd one out?|Paris|Spain;Italy;France|Paris is a city. The others are countries.
+1|Which is the odd one out?|Triangle|Square;Rectangle;Diamond|A triangle has three sides, not four.
+2|Which is the odd one out?|Guitar|Flute;Trumpet;Recorder|A guitar is not blown.
+2|Which is the odd one out?|Spider|Ant;Bee;Beetle|A spider is not an insect.
+1|Which is the odd one out?|Penguin|Eagle;Robin;Owl|A penguin cannot fly.
+1|Which is the odd one out?|Tennis|Football;Netball;Rugby|Tennis is played with a racket.
+1|Which is the odd one out?|Elbow|Nose;Eye;Mouth|An elbow is not on your face.
+1|Which is the odd one out?|Tuesday|March;June;August|Tuesday is a day. The others are months.
+2|Which number does not belong?|9|2;4;6|9 is an odd number.
+1|Which of these is not a tool for building?|Spoon|Hammer;Saw;Screwdriver|A spoon is for eating.
+2|Which of these is not a tree?|Daffodil|Oak;Willow;Beech|A daffodil is a flower.
+1|Which of these does not leave the ground?|Train|Aeroplane;Helicopter;Glider|Trains run on rails.
+@ logic 2 odd
+2|Which is the odd one out?|Pluto|Mercury;Venus;Neptune|Pluto is classed as a dwarf planet.
+1|Which is the odd one out?|Dolphin|Salmon;Trout;Cod|A dolphin is a mammal. The others are fish.
+2|Which is the odd one out?|Cardiff|Manchester;Liverpool;Leeds|Cardiff is a capital city.
+2|Which number is the odd one out?|15|7;11;13|15 is not a prime number.
+2|Which is the odd one out?|Copper|Oxygen;Nitrogen;Helium|Copper is a metal. The others are gases.
+1|Which is the odd one out?|Trombone|Banjo;Ukulele;Guitar|A trombone is blown. The others have strings.
+1|Which country is not in Europe?|Brazil|France;Spain;Poland|Brazil is in South America.
+1|Which of these is not a bird?|Bat|Owl;Swan;Emu|A bat is a mammal.
+2|Which is not used as a Roman numeral?|B|V;X;L|V is 5, X is 10 and L is 50.
+1|Which shape has no straight sides?|Circle|Hexagon;Pentagon;Octagon|A circle is one curve.
+1|Which of these is not usually called a fruit?|Potato|Strawberry;Cherry;Plum|A potato is a vegetable.
+2|Which is not used to put information into a computer?|Monitor|Keyboard;Mouse;Microphone|A monitor shows information.
+1|Which of these is not a river?|Ben Nevis|Thames;Severn;Mersey|Ben Nevis is a mountain.
+2|Who was not a Tudor monarch?|Victoria|Henry VIII;Mary I;Elizabeth I|Victoria reigned centuries later.
+@ logic 3 odd
+2|Which is not a noble gas?|Nitrogen|Helium;Neon;Argon|Nitrogen is reactive enough to form many compounds.
+3|Which is not a prime number?|51|53;59;61|51 is 3 times 17.
+2|Which is not a programming language?|HTTP|Python;Java;Swift|HTTP is a way of sending web pages.
+1|Which was not written by Shakespeare?|Oliver Twist|Hamlet;Macbeth;Othello|Oliver Twist is by Charles Dickens.
+1|Which of these is not a mammal?|Komodo dragon|Platypus;Walrus;Hedgehog|A Komodo dragon is a reptile.
+2|Which capital is not in South America?|Havana|Lima;Bogotá;Quito|Havana is the capital of Cuba.
+1|Which is not a renewable energy source?|Natural gas|Wind;Solar;Tidal|Gas is a fossil fuel.
+2|Which is not a primary colour of light?|Yellow|Red;Green;Blue|Screens mix red, green and blue light.
+2|Which is not a square number?|27|16;25;36|27 is a cube number.
+1|Which planet has no rings?|Earth|Saturn;Uranus;Neptune|The giant planets all have rings.
+1|Which of these is not a bone?|Biceps|Femur;Tibia;Radius|The biceps is a muscle.
+1|Which is not a string instrument?|Bassoon|Cello;Harp;Viola|A bassoon is a woodwind.
+1|Which of these is not an island country?|Portugal|Iceland;Madagascar;Cuba|Portugal is on the European mainland.
+3|Which does not measure energy?|Watt|Joule;Calorie;Kilowatt-hour|A watt measures power.
+1|Which is not part of the United Kingdom?|Republic of Ireland|Wales;Scotland;Northern Ireland|The Republic of Ireland is a separate country.
+@ logic 4 odd
+1|Which is not a chemical element?|Water|Carbon;Silicon;Sulphur|Water is a compound.
+2|Which has no Nobel Prize of its own?|Mathematics|Physics;Chemistry;Literature|Mathematics has other prizes instead.
+1|Who was not one of the Brontë sisters?|Jane|Charlotte;Emily;Anne|Jane Eyre is Charlotte's heroine.
+2|Which country does not use the euro?|Sweden|Austria;Finland;Ireland|Sweden uses the krona.
+2|Which is not a vector quantity?|Mass|Velocity;Force;Acceleration|Mass has no direction.
+1|Which is not a Romance language?|German|Spanish;Italian;Romanian|German is a Germanic language.
+2|Which is not one of Jupiter's four largest moons?|Titan|Io;Europa;Ganymede|Titan is a moon of Saturn.
+3|Which is a mineral rather than a rock?|Quartz|Granite;Basalt;Slate|Rocks are made of minerals.
+1|Which of these is not a part of speech?|Syllable|Noun;Verb;Adverb|A syllable is a unit of sound.
+2|Which is not one of the Baltic states?|Finland|Estonia;Latvia;Lithuania|Finland is counted as Nordic.
+2|Which number can be written exactly as a fraction?|0.75|Pi;Root 2;Root 3|0.75 is three quarters.
+2|Which of these is not a hormone?|Haemoglobin|Insulin;Adrenaline;Oestrogen|Haemoglobin carries oxygen in the blood.
+1|Which is not a type of triangle?|Rhombus|Isosceles;Scalene;Equilateral|A rhombus has four sides.
+@ logic 5 odd
+1|Which was not one of the Seven Wonders of the ancient world?|The Colosseum|Great Pyramid;Hanging Gardens;Colossus of Rhodes|The Colosseum came later.
+2|Who has not played James Bond in the official films?|Clive Owen|Roger Moore;Timothy Dalton;Pierce Brosnan|Clive Owen never took the role.
+2|Who was not one of the Beatles?|Brian Jones|John Lennon;George Harrison;Ringo Starr|Brian Jones was in the Rolling Stones.
+1|Which of these cheeses is not French?|Gouda|Brie;Roquefort;Camembert|Gouda is Dutch.
+2|Which of these countries has a coastline?|Croatia|Austria;Hungary;Switzerland|Croatia lies on the Adriatic.
+2|Which novel is not by Charles Dickens?|Middlemarch|Bleak House;Hard Times;Little Dorrit|Middlemarch is by George Eliot.
+3|Which is usually classed as a metalloid, not a metal?|Silicon|Lithium;Tungsten;Cobalt|Silicon sits between metals and non-metals.
+2|Which of these is not a wine grape?|Kalamata|Merlot;Riesling;Shiraz|Kalamata is an olive.
+1|Which is not a London Underground line?|Oxford|Central;Victoria;Jubilee|Oxford Circus is a station, not a line.
+1|Which is not a sign of the zodiac?|Orion|Leo;Libra;Gemini|Orion is a constellation outside the zodiac.
+2|Which river is not in England?|Clyde|Trent;Ouse;Tyne|The Clyde flows through Glasgow.
+3|Which is not a Greek letter?|Gimel|Sigma;Lambda;Kappa|Gimel is a Hebrew letter.
+2|Which is not a tennis Grand Slam?|Indian Wells|Wimbledon;French Open;US Open|The fourth is the Australian Open.
+3|Which element's symbol does not come from a Latin name?|Zinc|Iron;Lead;Tin|Fe, Pb and Sn are from Latin. Zn is not.
+2|Which opera is not by Mozart?|Carmen|Don Giovanni;The Magic Flute;Così fan tutte|Carmen is by Bizet.

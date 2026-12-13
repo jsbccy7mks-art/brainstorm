@@ -50,6 +50,8 @@ object Persist {
             "timers" to s.setup.timers.name,
             "adaptive" to s.setup.adaptive,
             "season" to s.setup.season.map { it.id },
+            "mode" to s.setup.mode.name,
+            "mystery" to s.setup.mystery,
             "players" to s.players.map { p ->
                 mapOf(
                     "profileId" to p.profileId, "name" to p.name, "age" to p.age, "avatar" to p.avatar,
@@ -60,10 +62,17 @@ object Persist {
                     "roundAnswered" to p.roundAnswered, "roundScores" to p.roundScores, "ranks" to p.ranks,
                     "perfectRounds" to p.perfectRounds, "fastestMs" to p.fastestMs,
                     "categoryCorrect" to p.categoryCorrect, "categoryAnswered" to p.categoryAnswered,
-                    "lastCategory" to p.lastCategory,
+                    "lastCategory" to p.lastCategory, "lives" to p.lives, "outRotation" to p.outRotation,
                 )
             },
-            "rounds" to s.rounds.map { mapOf("type" to it.type.name, "turns" to it.turns, "perTurn" to it.perTurn) },
+            "rounds" to s.rounds.map {
+                mapOf(
+                    "type" to it.type.name, "turns" to it.turns, "perTurn" to it.perTurn,
+                    "challenge" to it.challenge?.name, "category" to it.category?.id,
+                )
+            },
+            "guesses" to s.guesses.mapKeys { it.key.toString() },
+            "estimatePoints" to s.estimatePoints.mapKeys { it.key.toString() },
             "order" to s.order,
             "roundIndex" to s.roundIndex,
             "turnIndex" to s.turnIndex,
@@ -109,11 +118,16 @@ object Persist {
                 roundScores = p.ints("roundScores"), ranks = p.ints("ranks"), perfectRounds = p.int("perfectRounds"),
                 fastestMs = (p["fastestMs"] as? Number)?.toLong(), categoryCorrect = p.intMap("categoryCorrect"),
                 categoryAnswered = p.intMap("categoryAnswered"), lastCategory = p["lastCategory"] as? String,
+                lives = p.int("lives", Plan.LIVES), outRotation = (p["outRotation"] as? Number)?.toInt(),
             )
         }
         val rounds = m["rounds"].list().map { item ->
             val r = item.map()
-            RoundPlan(RoundType.valueOf(r.text("type")), r.int("turns"), r.int("perTurn"))
+            RoundPlan(
+                RoundType.valueOf(r.text("type")), r.int("turns"), r.int("perTurn"),
+                (r["challenge"] as? String)?.let { Challenge.valueOf(it) },
+                (r["category"] as? String)?.let { Category.byId(it) },
+            )
         }
         val reveal = (m["reveal"] as? Map<*, *>)?.let {
             Reveal(it.int("chosen"), it["correct"] == true, Points(it.int("base"), it.int("speed"), it.int("streak")))
@@ -129,7 +143,11 @@ object Persist {
             setup = GameSetup(
                 GameLength.valueOf(m.text("length")), TimerMode.valueOf(m.text("timers")), m["adaptive"] == true,
                 m.texts("season").mapNotNull { Category.byId(it) }.toSet(),
+                GameMode.entries.firstOrNull { it.name == m["mode"] } ?: GameMode.CLASSIC,
+                m["mystery"] == true,
             ),
+            guesses = m.intMap("guesses").mapKeys { it.key.toInt() },
+            estimatePoints = m.intMap("estimatePoints").mapKeys { it.key.toInt() },
             players = players,
             rounds = rounds,
             order = order,

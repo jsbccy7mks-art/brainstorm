@@ -34,6 +34,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.brainstorm.engine.Challenge
 import com.brainstorm.engine.Phase
 import com.brainstorm.engine.Question
 import com.brainstorm.engine.RoundType
@@ -51,6 +52,12 @@ fun QuestionScreen(model: AppModel) {
     val revealing = g.phase == Phase.REVEAL
     val shown = revealing && model.revealShown
     val key = "question-${g.roundIndex}-${g.turnIndex}-${g.questionInTurn}-${g.sudden?.rotation}-${g.sudden?.position}"
+    val image = q.image
+    if (model.glimpsing && g.phase == Phase.QUESTION && image != null) {
+        GlimpseScreen(model, q)
+        return
+    }
+    val closest = g.challenge == Challenge.CLOSEST
     val first = rememberFirstFocus("$key-$shown")
 
     // The clock only runs while there is a question to answer.
@@ -64,6 +71,13 @@ fun QuestionScreen(model: AppModel) {
                 if (ready()) model.tick((now - last).coerceIn(0, 250))
                 last = now
             }
+        }
+    }
+    // Quickfire does not wait to be asked before moving on.
+    if (shown && g.roundType == RoundType.QUICKFIRE) {
+        LaunchedEffect(key) {
+            delay(if (g.reveal?.correct == true) 2200L else 3200L)
+            model.next()
         }
     }
     // A short pause between locking in and finding out.
@@ -80,18 +94,29 @@ fun QuestionScreen(model: AppModel) {
             TimerBar(model, look)
             Spacer(Modifier.height(10.dp))
             Column(Modifier.weight(1f).fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-                val image = q.image
                 Txt(
                     q.text, if (image != null) 23.sp else if (q.text.length > 90) 28.sp else 34.sp, White,
                     Modifier.fillMaxWidth().testTag("question"), weight = FontWeightBold, align = TextAlign.Center, lines = 4,
                 )
                 if (image != null) {
                     Spacer(Modifier.height(6.dp))
-                    QuestionPicture(image, q.id, Modifier.weight(1f).fillMaxWidth())
+                    val room = Modifier.weight(1f).fillMaxWidth()
+                    if (image.startsWith("hidden:")) HiddenPicture(model, q, shown, room)
+                    else QuestionPicture(
+                        image, q.id, room,
+                        // A memory picture stays face down until the answer is out.
+                        covered = !shown && (image.startsWith("memory:") || image.startsWith("jar:")),
+                    )
                 }
             }
             Spacer(Modifier.height(10.dp))
-            Answers(model, q, look, revealing, shown, if (revealing) null else first)
+            if (closest) {
+                Box(Modifier.fillMaxWidth().height(138.dp), contentAlignment = Alignment.Center) {
+                    NumberPicker(model, look, "picker-$key")
+                }
+            } else {
+                Answers(model, q, look, revealing, shown, if (revealing) null else first)
+            }
             Spacer(Modifier.height(8.dp))
             Box(Modifier.fillMaxWidth().height(58.dp), contentAlignment = Alignment.Center) {
                 if (shown) {
@@ -133,9 +158,10 @@ private fun Header(model: AppModel, look: Look, shown: Boolean) {
                 )
                 if (extra.isNotEmpty()) Txt(extra.joinToString("  ·  "), 12.sp, Soft, lines = 1)
             } else {
-                Title(g.roundType.title, 24.sp, look.accent)
+                Title(g.challenge?.title ?: g.roundType.title, 24.sp, look.accent)
                 val where = when {
                     g.sudden != null -> "One question each"
+                    g.survival -> "Lives: ${hearts(player.lives)}"
                     g.roundType == RoundType.LIGHTNING -> "Question ${g.questionInTurn + 1} of ${g.round.perTurn}  ·  ${g.turnCorrect} right"
                     else -> "Question ${g.questionNumber} of ${g.round.perPlayer}"
                 }
@@ -275,7 +301,8 @@ private fun Scoreboard(model: AppModel) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Avatar(p.avatar, p.colour, if (mine) 30.dp else 24.dp)
                 Spacer(Modifier.width(5.dp))
-                Txt(p.score.points(), if (mine) 15.sp else 13.sp, if (mine) White else Soft, weight = FontWeightBold)
+                val line = if (g.survival) hearts(p.lives) else p.score.points()
+                Txt(line, if (mine) 15.sp else 13.sp, if (mine) White else Soft, weight = FontWeightBold)
             }
         }
     }

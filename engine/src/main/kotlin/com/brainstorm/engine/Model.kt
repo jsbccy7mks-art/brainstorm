@@ -57,6 +57,34 @@ enum class Category(val id: String, val title: String, val minAge: Int, val emoj
 
 enum class Format { CHOICE, TRUE_FALSE, PICTURE }
 
+/** The ways to play. */
+enum class GameMode(val title: String, val blurb: String) {
+    CLASSIC("Classic Brainstorm", "The full game show, round by round"),
+    QUICKFIRE("Quickfire", "Fast questions, short clocks, straight to the winner"),
+    SURVIVAL("Last Brain Standing", "Three lives each. The last one in wins"),
+    CHAOS("Total Chaos", "The wheel decides what comes next"),
+}
+
+/** What the mystery wheel can land on. [id] is how question packs name it. */
+enum class Challenge(val id: String, val title: String, val blurb: String, val emoji: String) {
+    TRUE_FALSE("truefalse", "True or False", "Is it true, or is it made up?", "👍"),
+    ODD_ONE_OUT("odd", "Odd One Out", "One of these does not belong", "🔍"),
+    MEMORY("memory", "Memory Challenge", "Look hard, then it vanishes", "🧠"),
+    YEAR("year", "When Was It?", "Put your history in order", "📅"),
+    NUMBERS("numbers", "Number Puzzle", "Crack the sum", "🔢"),
+    RIDDLE("riddle", "Riddles", "Work out what it is", "❓"),
+    PATTERN("pattern", "Complete the Pattern", "What goes in the gap?", "🔷"),
+    CLOSEST("closest", "Closest Wins", "Count them if you can, guess if you can't", "🎯"),
+    NEXT("next", "What Comes Next?", "Finish the sequence", "⏩"),
+    HIDDEN("hidden", "Hidden Picture", "Name it before it is all showing", "🎁"),
+    CATEGORY("category", "Category Clash", "One subject for everybody", "⭐"),
+    ;
+
+    companion object {
+        fun byId(id: String): Challenge? = entries.firstOrNull { it.id == id }
+    }
+}
+
 /** One question. The correct answer is always [options]`[0]`; the screen shuffles them. */
 data class Question(
     val id: String,
@@ -71,6 +99,8 @@ data class Question(
     val pack: String = "",
     val packVersion: Int = 1,
     val source: String = "",
+    /** Set for questions that only appear when the mystery wheel lands on this challenge. */
+    val challenge: Challenge? = null,
 ) {
     val format: Format = when {
         image != null || options.any { it.startsWith("@") } -> Format.PICTURE
@@ -93,6 +123,9 @@ enum class RoundType(val title: String, val points: Int, val tagline: String) {
     PICTURE("Picture This", 150, "Look closely"),
     CHOICE("Your Choice", 200, "Pick your own category"),
     FINAL("The Final Storm", 300, "Everything to play for"),
+    MYSTERY("Mystery Round", 150, "Spin the wheel to find out"),
+    QUICKFIRE("Quickfire", 100, "No hanging about"),
+    SURVIVAL("Last Brain Standing", 100, "Three lives each, one winner"),
     SUDDEN_DEATH("Sudden Death", 0, "One question each until there is a winner"),
 }
 

@@ -9,6 +9,8 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isFocused
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.lifecycle.Lifecycle
+import com.brainstorm.engine.Challenge
+import com.brainstorm.engine.GameMode
 import com.brainstorm.engine.GameLength
 import com.brainstorm.engine.Phase
 import com.brainstorm.engine.Plan
@@ -130,23 +132,46 @@ class RemoteTest {
     private fun where(): String {
         val g = model.game ?: return "no game"
         return "${g.phase} r${g.roundIndex} t${g.turnIndex} q${g.questionInTurn} " +
-            "s${g.sudden?.rotation}/${g.sudden?.position} ${model.revealShown}"
+            "s${g.sudden?.rotation}/${g.sudden?.position} ${model.revealShown} " +
+            "${g.round.challenge} ${model.glimpsing} ${model.wheelTurning}"
+    }
+
+    private val played = HashSet<Challenge>()
+
+    /** Does whatever this screen asks for, with the remote. Fails if that changed nothing. */
+    private fun advance(label: String) {
+        // Let the wheel stop before pressing anything else.
+        var waits = 0
+        while (model.wheelTurning) {
+            assertSelected("the turning wheel")
+            pass(500)
+            assertTrue("The wheel never stopped", ++waits < 20)
+        }
+        val g = model.game!!
+        val before = where()
+        assertSelected(before)
+        g.challenge?.let { if (g.phase == Phase.QUESTION) played.add(it) }
+        val closest = g.challenge == Challenge.CLOSEST && g.phase == Phase.QUESTION && !model.glimpsing
+        when {
+            model.glimpsing && g.phase == Phase.QUESTION -> picture("$label-glimpse-${g.challenge?.id}")
+            g.phase == Phase.QUESTION -> picture("$label-question-${g.challenge?.id ?: g.roundType.name.lowercase()}")
+            g.phase == Phase.REVEAL -> picture("$label-reveal-${g.challenge?.id ?: g.roundType.name.lowercase()}")
+            g.phase == Phase.ROUND_INTRO && g.round.challenge != null -> picture("$label-wheel-stopped")
+            else -> picture("$label-${g.phase.name.lowercase()}")
+        }
+        if (closest) {
+            up(); right()
+            assertEquals(11, model.picked)
+        }
+        ok(1800)
+        assertNotEquals("OK did nothing", before, where())
     }
 
     /** Presses OK on whatever each screen offers first until the game is over. */
     private fun playToTheEnd(label: String) {
         var presses = 0
         while (model.game!!.phase != Phase.FINISHED) {
-            val g = model.game!!
-            val before = where()
-            assertSelected(before)
-            when (g.phase) {
-                Phase.QUESTION -> picture("$label-question-${g.roundType.name.lowercase()}")
-                Phase.REVEAL -> picture("$label-reveal")
-                else -> picture("$label-${g.phase.name.lowercase()}")
-            }
-            ok(1800)
-            assertNotEquals("OK did nothing", before, where())
+            advance(label)
             assertTrue("The game never ended", ++presses < 1500)
         }
     }
@@ -159,7 +184,10 @@ class RemoteTest {
         picture("$label-winner")
         assertOn("Full results")
         val g = model.game!!
-        for (p in g.players) assertEquals("questions for ${p.name}", Plan.questionsPerPlayer(length, players), p.answered)
+        if (g.setup.mode != GameMode.SURVIVAL) {
+            val each = Plan.questionsPerPlayer(length, players, g.setup.mode, g.setup.mystery)
+            for (p in g.players) assertEquals("questions for ${p.name}", each, p.answered)
+        }
         ok()
         assertEquals(Finale.FIGURES, model.finale)
         picture("$label-results")
@@ -400,6 +428,96 @@ class RemoteTest {
         checkFinale("eight", 8, GameLength.STANDARD)
     }
 
+    /** Starts a game from the home screen's mode list, using only the remote. */
+    private fun pick(mode: String, players: Int) {
+        moveTo("Game modes", ::down, 6)
+        ok()
+        assertEquals(Screen.Modes, model.screen)
+        picture("menu-modes")
+        moveTo(mode, ::right, 4)
+        ok()
+        assertEquals(Screen.PlayerCount, model.screen)
+        moveTo("$players", ::left, 8)
+        ok()
+        repeat(players) {
+            moveTo(names[it], ::right, 8)
+            ok()
+        }
+    }
+
+    @Test
+    fun quickPlayMovesItselfOn() {
+        begin()
+        addPlayers(30, 35)
+        moveTo("Quick play", ::down, 6)
+        ok()
+        assertEquals(Screen.PlayerCount, model.screen)
+        assertEquals(GameMode.QUICKFIRE, model.mode)
+        back()
+        pick("Quickfire", 2)
+        assertEquals(Screen.Game, model.screen)
+        assertEquals(GameMode.QUICKFIRE, model.game!!.setup.mode)
+        ok(1800); ok(1800); ok(1800)
+        assertEquals(Phase.QUESTION, model.game!!.phase)
+        val first = model.game!!.questionId
+        ok(1200)
+        assertEquals(Phase.REVEAL, model.game!!.phase)
+        pass(4000)
+        assertEquals("the next question should arrive by itself", Phase.QUESTION, model.game!!.phase)
+        assertNotEquals(first, model.game!!.questionId)
+        playToTheEnd("quickfire")
+        checkFinale("quickfire", 2, GameLength.QUICK)
+    }
+
+    @Test
+    fun lastBrainStandingToTheEnd() {
+        begin()
+        addPlayers(6, 30, 35)
+        pick("Last Brain Standing", 3)
+        assertEquals(GameMode.SURVIVAL, model.game!!.setup.mode)
+        playToTheEnd("survival")
+        checkFinale("survival", 3, GameLength.STANDARD)
+        assertTrue(model.game!!.players.count { it.lives > 0 } <= 1)
+    }
+
+    @Test
+    fun totalChaosFromTheMenu() {
+        begin()
+        addPlayers(5, 35)
+        pick("Total Chaos", 2)
+        assertEquals(Screen.Length, model.screen)
+        picture("menu-length-chaos")
+        ok()
+        assertEquals(GameMode.CHAOS, model.game!!.setup.mode)
+        playToTheEnd("chaos")
+        checkFinale("chaos", 2, GameLength.STANDARD)
+    }
+
+    @Test
+    fun everyWheelChallengeWorksWithTheRemote() {
+        begin()
+        val ids = addPlayers(5, 10, 35)
+        rule.runOnUiThread { model.startGame(ids, GameLength.STANDARD, GameMode.CHAOS) }
+        pass(800)
+        for (challenge in Challenge.entries) {
+            rule.runOnUiThread { model.startGame(ids, GameLength.STANDARD, GameMode.CHAOS) }
+            pass(800)
+            ok(1800)
+            assertEquals(Phase.ROUND_INTRO, model.game!!.phase)
+            picture("wheel-before")
+            rule.runOnUiThread { model.spin(challenge) }
+            pass(1200)
+            picture("wheel-turning")
+            var guard = 0
+            while (model.game!!.phase != Phase.LEADERBOARD) {
+                advance("wheel")
+                assertTrue("$challenge never ended its round", ++guard < 80)
+            }
+            assertEquals(challenge, model.game!!.round.challenge)
+        }
+        assertEquals(Challenge.entries.toSet(), played)
+    }
+
     @Test
     fun aMarathonWithoutTimers() {
         begin()
@@ -412,10 +530,7 @@ class RemoteTest {
         var seenFinal = false
         while (!seenFinal) {
             seenFinal = model.game!!.roundType == RoundType.FINAL
-            val before = where()
-            assertSelected(before)
-            ok(1800)
-            assertNotEquals("OK did nothing", before, where())
+            advance("marathon")
         }
         playToTheEnd("marathon")
         checkFinale("marathon", 4, GameLength.MARATHON)

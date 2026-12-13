@@ -1,0 +1,95 @@
+!pack riddles
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ logic 0 riddle
+1|I have a long trunk and big ears. What am I?|@animal_elephant=Elephant|@animal_giraffe=Giraffe;@animal_snail=Snail;@animal_frog=Frog|Elephants use their trunks like hands.
+1|I say buzz and I make honey. What am I?|@animal_bee=Bee|@animal_fish=Fish;@animal_cat=Cat;@animal_pig=Pig|Bees make honey.
+1|I hop and I say ribbit. What am I?|@animal_frog=Frog|@animal_snake=Snake;@animal_owl=Owl;@animal_whale=Whale|Frogs hop on strong legs.
+1|I say quack and I love the pond. What am I?|@animal_duck=Duck|@animal_dog=Dog;@animal_bear=Bear;@animal_fox=Fox|Ducks paddle in ponds.
+2|I have a shell and four short legs. What am I?|@animal_turtle=Turtle|@animal_snake=Snake;@animal_fish=Fish;@animal_rabbit=Rabbit|A turtle hides inside its shell.
+2|I am a bird that swims but cannot fly. What am I?|@animal_penguin=Penguin|@animal_owl=Owl;@animal_butterfly=Butterfly;@animal_duck=Duck|Penguins are great swimmers.
+1|I am long and yellow and you peel me. What am I?|@obj_banana=Banana|@obj_apple=Apple;@obj_car=Car;@obj_drum=Drum|Peel a banana before you eat it.
+2|I have two hands but no fingers. What am I?|@obj_clock=Clock|@animal_monkey=Monkey;@obj_cup=Cup;@obj_tree=Tree|A clock's hands point to the time.
+1|I open up when it rains. What am I?|@obj_umbrella=Umbrella|@obj_key=Key;@obj_football=Football;@obj_guitar=Guitar|An umbrella keeps you dry.
+1|You drink out of me. What am I?|@obj_cup=Cup|@obj_clock=Clock;@obj_drum=Drum;@obj_scissors=Scissors|A cup holds your drink.
+1|I have a door and windows and you live in me. What am I?|@obj_house=House|@obj_tree=Tree;@obj_rocket=Rocket;@obj_balloon=Balloon|A house is a home.
+1|I am full of air and float on a string. What am I?|@obj_balloon=Balloon|@obj_football=Football;@obj_apple=Apple;@obj_lightbulb=Lightbulb|Balloons are full of air.
+2|You bang me to make a noise. What am I?|@obj_drum=Drum|@obj_glasses=Glasses;@obj_umbrella=Umbrella;@obj_banana=Banana|Boom, boom goes the drum.
+2|I am small and made of metal, and I unlock doors. What am I?|@obj_key=Key|@obj_cup=Cup;@obj_bicycle=Bicycle;@obj_house=House|A key opens a lock.
+1|I look like a horse with black and white stripes. What am I?|@animal_zebra=Zebra|@animal_lion=Lion;@animal_panda=Panda;@animal_pig=Pig|Zebras are stripy.
+@ logic 1 riddle
+1|What has keys but cannot open any doors?|A piano|A map;A clock;A coat|Piano keys play notes.
+1|What has a ring but no finger?|A telephone|A crown;A glove;A necklace|A phone rings when someone calls.
+1|What gets bigger the more air you blow into it?|A balloon|A drum;A kite;A candle|Blowing fills it up.
+1|What follows you all day but never says a word?|Your shadow|Your teacher;A parrot;A dog|Your shadow copies you in the light.
+1|What goes up but never comes down?|Your age|A ball;A kite;A lift|You only ever get older.
+1|What has teeth but cannot bite?|A comb|A shark;A dog;A baby|A comb's teeth tidy your hair.
+2|What has one eye but cannot see?|A needle|A button;A mole;A spoon|The hole in a needle is its eye.
+2|I am tall when I am young and short when I am old. What am I?|A candle|A tree;A giraffe;A mountain|A candle burns down.
+1|What must be broken before you can use it?|An egg|A cup;A pencil;A window|You crack an egg to cook it.
+2|What can you catch but never throw?|A cold|A ball;A frisbee;A boomerang|You catch a cold from germs.
+1|What has lots of words but never speaks?|A book|A parrot;A teacher;A radio|You read a book's words.
+1|What has four legs but never walks?|A table|A dog;A horse;A cat|A table stands still.
+2|What runs all day but never gets tired?|A river|A dog;A sprinter;A cheetah|A river keeps flowing.
+2|What has a head and a tail but no body?|A coin|A fish;A kite;A worm|Coins have heads and tails.
+3|The more you take, the more you leave behind. What are they?|Footsteps|Sweets;Photos;Pencils|Every step leaves a footprint.
+@ logic 2 riddle
+1|What has cities but no houses, and water but no fish?|A map|A desert;A puddle;An island|A map only shows them.
+2|What can travel around the world while staying in a corner?|A stamp|A plane;A satellite;A snail|It sits in the corner of an envelope.
+2|What belongs to you, but other people use it more than you do?|Your name|Your phone;Your bed;Your shoes|People call you by it.
+2|What can fill a room but takes up no space?|Light|Water;Sand;Smoke|Light fills a room without taking room.
+2|What has many rings but no fingers?|A tree|A jeweller;A hand;A foot|A tree trunk grows a ring each year.
+2|Which word is spelt wrong in every dictionary?|Wrong|Right;Word;Spell|W, R, O, N, G spells wrong.
+2|What disappears as soon as you say its name?|Silence|A shadow;A secret;A rainbow|Speaking breaks the silence.
+2|What can you hold in your right hand but never in your left hand?|Your left hand|A pencil;A ball;Your nose|A hand cannot hold itself.
+1|Which months of the year have 28 days?|All of them|February only;April only;None of them|Every month has at least 28 days.
+1|What goes through towns and over hills but never moves?|A road|A train;A river;A cloud|A road stays where it is.
+1|What can be broken without ever being touched?|A promise|A window;A plate;A stick|You break a promise by not keeping it.
+3|What comes once in a minute, twice in a moment, but never in a day?|The letter M|A second;A blink;A bell|Look for the Ms in the words.
+1|What gets bigger the more you take away from it?|A hole|A cake;A pile;A jar|Digging makes a hole bigger.
+1|What can you never eat for breakfast?|Lunch and dinner|Toast and jam;Eggs and beans;Porridge|Then it would be breakfast.
+@ logic 3 riddle
+1|I speak without a mouth and hear without ears. What am I?|An echo|A radio;A ghost;A shadow|An echo repeats what it gets.
+1|What is always ahead of you but cannot be seen?|The future|The air;Your nose;A mirror|It has not happened yet.
+1|The more of it there is, the less you see. What is it?|Darkness|Money;Noise;Light|Darkness hides things.
+2|Drop me and I crack. Smile at me and I smile back. What am I?|A mirror|A window;A phone;A friend|A mirror copies your face.
+2|What can you serve but never eat?|A tennis ball|Soup;A roast;A cake|A serve starts a point in tennis.
+2|Who shaves many times a day but still has a beard?|A barber|A wizard;A sailor;A gardener|A barber shaves other people.
+1|What has a mouth but never eats, and a bed but never sleeps?|A river|A hotel;A baby;A volcano|Rivers have mouths and beds.
+1|Which is heavier: a tonne of feathers or a tonne of bricks?|Neither|The bricks;The feathers;It depends|A tonne is a tonne.
+2|What begins with T, ends with T and has T in it?|A teapot|A kettle;A cup;A tray|A teapot holds tea.
+1|Which old invention lets you see straight through a wall?|A window|A mirror;A door;A ladder|Glass is see-through.
+2|If two is company and three is a crowd, what are four and five?|Nine|A party;A mob;A band|4 plus 5 is 9.
+2|What goes up and down without ever moving?|A staircase|A lift;A yo-yo;A bird|Stairs lead up and down but stay put.
+3|What can you give to someone and still keep?|Your word|A present;A coin;A sweet|Keeping your word means doing what you said.
+3|Forwards I am heavy, but backwards I am not. What am I?|A ton|A log;A bar;A rock|Ton backwards spells not.
+@ logic 4 riddle
+1|Which five-letter word becomes shorter when you add two letters?|Short|Small;Brief;Tiny|Add e and r to make shorter.
+2|A woman has four daughters and each has one brother. How many children?|Five|Eight;Four;Six|The daughters share one brother.
+2|What comes once in a year, twice in a week, but never in a day?|The letter E|The letter A;A holiday;A new moon|Count the Es in the words.
+2|Which word sounds the same after you remove four of its five letters?|Queue|Quiet;Quite;Aisle|Q sounds just like queue.
+1|What has a heart that does not beat?|An artichoke|A robot;A drum;A statue|The middle of an artichoke is its heart.
+2|How many times can you subtract 5 from 25?|Once|Five times;Four times;Six times|After once, you are subtracting from 20.
+1|A cockerel lays an egg on a sloping roof. Which way does it roll?|Cockerels lay no eggs|To the left;To the right;Straight down|Only hens lay eggs.
+3|A boat is full of people, yet there is not a single person aboard. Why?|They are all married|It is a ghost ship;The boat is sinking;It is a photo|Not one of them is single.
+3|A father is four times as old as his son. In 20 years he will be twice as old. How old is the son?|10|5;15;20|At 10 and 40, then 30 and 60.
+1|Multiply together every number on a phone keypad. What do you get?|0|362880;45;100|The keypad includes zero.
+1|If you have it you want to share it. Once shared, it is gone. What is it?|A secret|A cake;A joke;A cold|A shared secret is no longer secret.
+3|Which English word has three double letters in a row?|Bookkeeper|Committee;Balloon;Success|Double o, double k, double e.
+3|A snail climbs 3 metres each day and slips 2 each night. On which day does it top a 10 metre wall?|The eighth|The tenth;The ninth;The seventh|After 7 nights it is at 7 metres, then climbs the last 3.
+1|What has thirteen hearts but no other organs?|A pack of cards|A hospital;A choir;An octopus|One suit is hearts.
+@ logic 5 riddle
+1|What is always coming but never arrives?|Tomorrow|A bus;Christmas;The tide|When it arrives, it is today.
+2|There are three apples and you take away two. How many do you have?|Two|One;Three;None|You took two, so you have two.
+2|I have many branches but no fruit, trunk or leaves. What am I?|A bank|A hedge;A fork;A key|Banks have branches.
+2|A man pushes his car to a hotel and loses his fortune. What is going on?|He is playing Monopoly|His car broke down;He was robbed;He is at a casino|The car is his playing piece.
+1|What is full of holes yet still holds water?|A sponge|A bucket;A net;A sieve|A sponge soaks water up.
+2|Which word contains 26 letters but only three syllables?|Alphabet|Dictionary;Antelope;Envelope|The alphabet has 26 letters.
+3|Two days ago I was 25. Next year I turn 28. When is my birthday?|31 December|1 January;29 February;1 March|Said on 1 January, after turning 26 the day before.
+1|What has a neck and two arms but no head or hands?|A shirt|A bottle;A violin;A chair|Shirts have necks and arms.
+3|A six-foot man works in a butcher's shop. What does he weigh?|Meat|Twelve stone;Nothing;Himself|Weighing meat is his job.
+2|Two fathers and two sons each catch one fish, yet there are only three fish. How?|A grandad, dad and son|One got away;One of them lied;They shared a rod|The dad is both a father and a son.
+1|An electric train heads east while the wind blows west. Which way does its smoke go?|There is no smoke|East;West;Straight up|Electric trains make no smoke.
+1|What can you hold without ever touching it?|Your breath|A cup;A phone;A pencil|You hold your breath.
+3|What breaks but never falls, and what falls but never breaks?|Day and night|Glass and rain;Rain and snow;Waves and leaves|Day breaks and night falls.
+3|Which word still makes a word each time you remove one letter?|Starting|Stranger;Sparkles;Planting|Staring, string, sting, sing, sin, in, I.

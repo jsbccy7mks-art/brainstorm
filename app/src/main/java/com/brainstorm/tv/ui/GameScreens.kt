@@ -30,6 +30,8 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.brainstorm.engine.Challenge
+import com.brainstorm.engine.Plan
 import com.brainstorm.engine.RoundType
 import com.brainstorm.engine.rankOf
 import com.brainstorm.engine.standings
@@ -75,12 +77,15 @@ fun RoundIntroScreen(model: AppModel) {
         Txt(round.type.tagline, 24.sp, White, weight = FontWeightBold)
         Spacer(Modifier.height(24.dp))
         val detail = when (round.type) {
+            RoundType.QUICKFIRE -> "${round.perPlayer} fast questions each, short clocks"
+            RoundType.SURVIVAL -> "Two questions a turn. A wrong answer loses one of your three lives."
             RoundType.LIGHTNING -> "${round.perTurn} quick questions each, one clock for the lot"
             RoundType.CHOICE -> "${round.perPlayer} questions each, ${round.type.points} points"
             else -> "${round.perPlayer} ${if (round.perPlayer == 1) "question" else "questions"} each, ${round.type.points} points a go"
         }
         Txt(detail, 18.sp, Soft)
         val bonus = when (round.type) {
+            RoundType.SURVIVAL -> "Stay in the longest to win."
             RoundType.LIGHTNING -> "Finish with time to spare for a speed bonus."
             else -> "Quick answers and winning streaks earn extra."
         }
@@ -107,19 +112,24 @@ fun HandoverScreen(model: AppModel) {
         }
         Spacer(Modifier.height(10.dp))
         Title("It's ${p.name}'s turn!", 56.sp, White, Modifier.testTag("handover"))
-        Txt("Pass the remote to ${p.name}.", 22.sp, Soft, weight = FontWeightBold)
+        val secret = if (g.challenge == Challenge.CLOSEST) " Everyone else, no peeking!" else ""
+        Txt("Pass the remote to ${p.name}.$secret", 22.sp, Soft, weight = FontWeightBold)
         Spacer(Modifier.height(16.dp))
         val rank = g.rankOf(g.currentIndex)
         Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
             Fact("Score", p.score.points(), look)
-            Fact("Position", ordinal(rank), look)
+            if (g.survival && g.sudden == null) Fact("Lives", hearts(p.lives), look)
+            else Fact("Position", ordinal(rank), look)
             Fact("Streak", if (p.streak >= 2) "🔥 ${p.streak}" else "${p.streak}", look)
-            Fact("Up next", g.roundType.title, look)
+            Fact("Up next", g.challenge?.title ?: g.roundType.title, look)
         }
         Spacer(Modifier.height(24.dp))
         BigButton("I'm ready", model::ready, focus = first, accent = look.accent, fill = look.panel, size = 26.sp)
     }
 }
+
+/** Lives left in Last Brain Standing. */
+fun hearts(lives: Int): String = if (lives <= 0) "Out" else "♥".repeat(lives) + "♡".repeat(Plan.LIVES - lives)
 
 @Composable
 private fun Fact(label: String, value: String, look: Look) {
@@ -248,7 +258,7 @@ fun SuddenIntroScreen(model: AppModel) {
     val first = rememberFirstFocus("sudden")
     Page(look) {
         Title("SUDDEN DEATH", 64.sp, look.accent)
-        Txt("It's a tie at the top!", 22.sp, White, weight = FontWeightBold)
+        Txt(if (g.survival) "Still level at the end!" else "It's a tie at the top!", 22.sp, White, weight = FontWeightBold)
         Spacer(Modifier.height(20.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
             for (i in g.sudden?.contenders.orEmpty()) {

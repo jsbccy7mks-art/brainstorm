@@ -15,6 +15,7 @@ DRAWABLE = os.path.join(ROOT, "app/src/main/res/drawable")
 CATEGORIES = {"general", "animals", "colours", "science", "maths", "geography", "history", "screen", "music", "gaming",
               "sports", "football", "food", "tech", "logic", "space", "books", "landmarks", "everyday", "christmas",
               "halloween"}
+CHALLENGES = {"truefalse", "odd", "memory", "year", "numbers", "riddle", "pattern", "closest", "next", "hidden"}
 MAX_QUESTION = {0: 72, 1: 95}
 MAX_OPTION = {0: 22, 1: 28}
 
@@ -60,9 +61,9 @@ def main():
             if not line or line.startswith("#") or line.startswith("!"):
                 continue
             if line.startswith("@ "):
-                _, category, band_text = line.split()
+                _, category, band_text, *challenge = line.split()
                 band = int(band_text)
-                if category not in CATEGORIES or not 0 <= band <= 5:
+                if category not in CATEGORIES or not 0 <= band <= 5 or any(c not in CHALLENGES for c in challenge):
                     errors.append(f"{where}: unknown category or age band")
                 continue
             parts = [p.strip() for p in line.split("|")]

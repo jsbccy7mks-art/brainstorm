@@ -167,11 +167,12 @@ fun OptionsScreen(model: AppModel) {
             row("Explanations after answers", onOff(s.explanations)) { s.copy(explanations = !s.explanations) }
             row("Timers", s.timers.title) { s.copy(timers = TimerMode.entries.step(s.timers, it)) }
             row("Adapt difficulty as you play", onOff(s.adaptive)) { s.copy(adaptive = !s.adaptive) }
+            row("Mystery wheel round", onOff(s.mystery)) { s.copy(mystery = !s.mystery) }
             row("Seasonal questions", onOff(s.seasonal)) { s.copy(seasonal = !s.seasonal) }
             row("Animations", if (s.reducedMotion) "Reduced" else "Full") { s.copy(reducedMotion = !s.reducedMotion) }
             row("Larger text", onOff(s.largeText)) { s.copy(largeText = !s.largeText) }
             row("High contrast", onOff(s.highContrast)) { s.copy(highContrast = !s.highContrast) }
-            Txt("Timer and difficulty changes apply to the next game.", 14.sp, Soft)
+            Txt("Timer, difficulty and wheel changes apply to the next game.", 14.sp, Soft)
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 BigButton("Forget which questions were asked", {
                     model.confirm("Forget question history?", "Questions you have already seen may come up again sooner.", "Forget") {
@@ -189,10 +190,11 @@ fun AboutScreen(model: AppModel) {
     val first = rememberFirstFocus("about")
     val context = LocalContext.current
     val version = runCatching { context.packageManager.getPackageInfo(context.packageName, 0).versionName }.getOrNull().orEmpty()
-    val all = model.bank.all
+    // Written questions only; the sums, patterns and other puzzles made up by rule are not counted.
+    val all = model.bank.all.filter { it.pack != "made" }
     Page {
         Title("About Brainstorm", 34.sp)
-        Txt("Version $version  ·  ${all.size.points()} questions  ·  nothing leaves this device", 16.sp, Gold)
+        Txt("Version $version  ·  ${all.size.points()} written questions, plus made-up puzzles  ·  nothing leaves this device", 16.sp, Gold)
         Spacer(Modifier.height(12.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(40.dp)) {
             Column {

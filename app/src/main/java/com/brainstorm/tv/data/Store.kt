@@ -2,6 +2,7 @@ package com.brainstorm.tv.data
 
 import android.content.Context
 import android.util.Log
+import com.brainstorm.engine.Challenges
 import com.brainstorm.engine.GameState
 import com.brainstorm.engine.Json
 import com.brainstorm.engine.Persist
@@ -47,7 +48,8 @@ class Store(context: Context) {
             Packs.parse(text, name, errors)
         }
         errors.forEach { Log.w("Brainstorm", "Question pack: $it") }
-        return questions
+        // The puzzles that are made up by rule sit alongside the written ones.
+        return questions + Challenges.all()
     }
 
     fun profiles(): List<Profile> {

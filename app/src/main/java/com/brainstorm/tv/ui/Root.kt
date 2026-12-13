@@ -17,6 +17,7 @@ import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
 import com.brainstorm.engine.Phase
+import com.brainstorm.engine.RoundType
 import com.brainstorm.tv.AppModel
 import com.brainstorm.tv.Screen
 import kotlinx.coroutines.delay
@@ -30,7 +31,8 @@ private fun screenKey(model: AppModel): String {
     return when {
         screen == Screen.Game && g != null ->
             "game/${model.paused}/${g.phase}/${g.roundIndex}/${g.turnIndex}/${g.questionInTurn}/" +
-                "${g.sudden?.rotation}/${g.sudden?.position}/${model.finale}/${model.revealShown}"
+                "${g.sudden?.rotation}/${g.sudden?.position}/${model.finale}/${model.revealShown}/" +
+                "${model.glimpsing}/${model.wheelTurning}/${g.round.challenge}"
         screen is Screen.Seats -> "seats/${screen.chosen.size}"
         screen == Screen.Editor -> "editor/${model.draft.step}"
         screen is Screen.Confirm -> "confirm/${screen.title}"
@@ -64,6 +66,7 @@ fun BrainstormApp(model: AppModel) {
         Box(Modifier.fillMaxSize().onFocusChanged { FocusKeeper.hasFocus = it.hasFocus }) {
             when (val screen = model.screen) {
                 Screen.Home -> HomeScreen(model)
+                Screen.Modes -> ModesScreen(model)
                 Screen.PlayerCount -> PlayerCountScreen(model)
                 is Screen.Seats -> SeatsScreen(model, screen)
                 Screen.Editor -> EditorScreen(model)
@@ -94,11 +97,12 @@ private fun GameHost(model: AppModel) {
     key(step) {
         when (g.phase) {
             Phase.CONTESTANTS -> ContestantsScreen(model)
-            Phase.ROUND_INTRO -> RoundIntroScreen(model)
+            Phase.ROUND_INTRO -> if (g.round.type == RoundType.MYSTERY) WheelScreen(model) else RoundIntroScreen(model)
             Phase.HANDOVER -> HandoverScreen(model)
             Phase.CATEGORY -> CategoryScreen(model)
             Phase.QUESTION, Phase.REVEAL -> QuestionScreen(model)
             Phase.TURN_SUMMARY -> TurnSummaryScreen(model)
+            Phase.ESTIMATE_REVEAL -> EstimateScreen(model)
             Phase.LEADERBOARD -> LeaderboardScreen(model)
             Phase.SUDDEN_INTRO -> SuddenIntroScreen(model)
             Phase.FINISHED -> FinaleScreen(model)

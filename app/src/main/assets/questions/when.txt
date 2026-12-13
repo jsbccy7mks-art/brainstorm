@@ -1,0 +1,100 @@
+!pack when
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ everyday 0 year
+1|Which lived long, long ago?|Dinosaurs|Robots;Aeroplanes|Dinosaurs lived millions of years ago.
+2|Which did people travel in first?|A horse and cart|A rocket;A racing car|Horses pulled carts long before engines.
+1|Who is usually the oldest?|A grandad|A baby;A child|Grandads have had lots of birthdays.
+1|Which meal comes first in the day?|Breakfast|Tea;Supper|Breakfast is in the morning.
+1|What do you do first in the morning?|Wake up|Go to sleep;Have tea|The day starts when you wake.
+1|Which goes on your foot first?|Sock|Shoe;Wellington|Socks go on under shoes.
+2|Which happens first to a flower?|A seed is planted|The flower opens;The petals fall|Flowers grow from seeds.
+2|Which season comes after winter?|Spring|Summer;Autumn|Spring follows winter.
+1|Who is the youngest?|A baby|A mum;A granny|Babies are newly born.
+2|Which month comes first in the year?|January|May;December|January starts the year.
+1|Which day comes after Monday?|Tuesday|Sunday;Friday|Monday, then Tuesday.
+2|Which is probably the oldest?|A castle|A new toy;A new car|Castles were built long ago.
+2|What did people use for light before light bulbs?|Candles|Torches;Phones|Candles and lamps lit homes.
+1|What do you do at the very end of the day?|Go to sleep|Have breakfast;Go to school|Bedtime comes last.
+2|Which comes first: a chick or the egg it hatches from?|The egg|The chick;Both together|A chick hatches out of an egg.
+@ everyday 1 year
+1|Which people lived first?|Cave people|Victorians;Tudors|Cave people lived many thousands of years ago.
+1|Which was invented first?|The wheel|The telephone;The computer|Wheels are thousands of years old.
+1|Who came first?|The Romans|The Victorians;The astronauts|The Romans lived about 2,000 years ago.
+2|Which was made first: the bicycle or the aeroplane?|The bicycle|The aeroplane;Both at once|Bicycles came in the 1800s, planes in 1903.
+1|What did people send before there was email?|Letters|Text messages;Video calls|Letters went by post.
+1|Which of these was built first?|The Pyramids|Big Ben;Tower Bridge|The Pyramids are over 4,000 years old.
+3|Which century are we living in now?|The 21st|The 19th;The 20th|The years starting 20 are the 21st century.
+1|How many years are in a decade?|10|100;5|A decade is ten years.
+1|How many years are in a century?|100|10;1000|A century is a hundred years.
+2|Which of these is the oldest?|Stonehenge|A Tudor house;The London Eye|Stonehenge is thousands of years old.
+2|Which did homes have first?|Television|Tablets;Video streaming|Televisions came decades before tablets.
+1|How did people often travel before cars?|By horse|By aeroplane;By rocket|Horses carried people and carts.
+2|Who was on the throne first?|Queen Victoria|Elizabeth II;Charles III|Victoria reigned in the 1800s.
+@ space 1 year
+2|When did people first walk on the Moon?|In the 1960s|In the 1760s;In the 2010s|Astronauts landed in 1969.
+3|Which went into space first?|A satellite|A space station;A Mars rover|The first satellite flew in 1957.
+@ history 2 year
+1|In which year did the Gunpowder Plot to blow up Parliament fail?|1605|1505;1666;1705|Guy Fawkes was caught in November 1605.
+1|In which year was the Battle of Hastings?|1066|966;1166;1266|William of Normandy won it.
+1|In which year did people first walk on the Moon?|1969|1959;1979;1989|Apollo 11 landed in July 1969.
+1|In which year did the first Star Wars film reach cinemas?|1977|1967;1987;1997|It opened in America in May 1977.
+1|In which year did London host the Great Exhibition in the Crystal Palace?|1851|1751;1901;1951|It was held in Hyde Park.
+1|In which year did the first Toy Story film come out?|1995|1985;2001;2005|It was the first fully computer-animated feature.
+1|In which year did London last host the Summer Olympics?|2012|2004;2008;2016|London 2012 was its third time.
+2|In which year did the first iPhone go on sale?|2007|1997;2002;2012|It arrived in 2007.
+2|In which year did Hong Kong return from British to Chinese rule?|1997|1987;1992;2007|The handover was on 1 July 1997.
+2|In which century did Henry VIII rule England?|16th|12th;14th;18th|He reigned from 1509 to 1547.
+3|In which year did the Berlin Wall come down?|1989|1969;1979;1999|It was opened in November 1989.
+1|In which year did England's men win the football World Cup?|1966|1956;1976;1986|They beat West Germany at Wembley.
+3|In which century did the Romans conquer southern Britain?|1st century AD|5th century AD;9th century AD;11th century AD|The invasion began in AD 43.
+2|In which year was King Charles III crowned?|2023|2019;2021;2025|The coronation was in May 2023.
+2|In which decade did the first Harry Potter book come out?|1990s|1970s;1980s;2000s|It was published in 1997.
+@ history 3 year
+1|In which year did Columbus first reach the Americas?|1492|1392;1512;1592|He landed in the Caribbean in 1492.
+2|In which year did the French Revolution begin?|1789|1689;1815;1848|The Bastille was stormed that July.
+2|In which year was the Battle of Trafalgar?|1805|1795;1815;1825|Nelson won it and died there.
+2|In which year was the Battle of Waterloo?|1815|1805;1825;1835|Napoleon was defeated there.
+3|In which year did Queen Victoria come to the throne?|1837|1819;1851;1861|She was 18 at the time.
+2|In which year did the National Health Service begin?|1948|1938;1958;1968|The NHS opened in July 1948.
+1|In which year did the Battle of the Somme begin?|1916|1906;1914;1918|The first day was 1 July 1916.
+2|In which year did the Spanish Armada sail against England?|1588|1558;1618;1688|Elizabeth I was queen.
+2|In which year did the Wright brothers first fly a powered aeroplane?|1903|1893;1913;1923|Their first flight lasted 12 seconds.
+3|In which year did Tim Berners-Lee propose the World Wide Web?|1989|1979;1995;2001|He was working at CERN.
+3|In which year did euro notes and coins arrive?|2002|1992;1999;2008|Cash followed the currency by three years.
+2|In which year did Nelson Mandela become President of South Africa?|1994|1984;1990;1999|He had been freed in 1990.
+2|In which year did the Channel Tunnel open?|1994|1984;1989;2000|It links England and France.
+3|In which year did New Zealand give women the vote in national elections?|1893|1873;1918;1928|It was the first self-governing country to do so.
+3|In which year were the first modern Olympic Games held?|1896|1876;1906;1920|They were held in Athens.
+@ history 4 year
+1|In which year did the Wall Street Crash happen?|1929|1919;1933;1939|It helped start the Great Depression.
+1|In which year did the Bolsheviks seize power in Russia?|1917|1905;1914;1921|That was the October Revolution.
+1|In which year did India become independent?|1947|1937;1950;1962|Independence came in August 1947.
+2|In which year was the Universal Declaration of Human Rights adopted?|1948|1919;1945;1955|The United Nations adopted it in Paris.
+2|In which year was the Cuban Missile Crisis?|1962|1952;1968;1972|Kennedy and Khrushchev stepped back.
+1|In which year did the American colonies declare independence?|1776|1756;1789;1812|The date was 4 July 1776.
+3|In which year did the Acts of Union create Great Britain?|1707|1603;1688;1801|England and Scotland joined.
+3|In which year was the Battle of Bosworth Field?|1485|1415;1455;1509|Henry Tudor beat Richard III.
+3|In which year did Britain pass the act abolishing the slave trade?|1807|1787;1833;1865|Slavery itself was abolished later.
+2|In which year did Darwin publish On the Origin of Species?|1859|1839;1871;1882|It set out natural selection.
+2|In which year did the Soviet Union break up?|1991|1985;1989;1995|It was dissolved in December 1991.
+2|In which year was the Falklands War?|1982|1976;1986;1990|It lasted about ten weeks.
+2|In which year was Sputnik 1 launched?|1957|1947;1961;1969|It was the first artificial satellite.
+2|In which year did Yuri Gagarin become the first person in space?|1961|1957;1965;1969|He orbited the Earth once.
+1|In which year did the UK vote to leave the European Union?|2016|2014;2019;2020|The referendum was that June.
+@ history 5 year
+2|In which year did Constantinople fall to the Ottomans?|1453|1204;1492;1529|It ended the Byzantine Empire.
+1|In which year was the Treaty of Versailles signed?|1919|1917;1921;1925|It was signed in June 1919.
+1|In which year did the UK switch to decimal money?|1971|1966;1975;1980|Decimal Day was 15 February 1971.
+3|In which year was the first Glastonbury Festival?|1970|1965;1975;1981|Entry was £1, with free milk.
+2|In which year was Elizabeth II's Golden Jubilee?|2002|1997;2005;2012|It marked fifty years on the throne.
+2|In which year did Concorde make its last passenger flight?|2003|1996;2000;2008|It was retired that autumn.
+1|In which year did the Chernobyl disaster happen?|1986|1979;1983;1991|A reactor exploded in April 1986.
+2|In which year was the Good Friday Agreement reached?|1998|1994;2001;2005|It brought peace to Northern Ireland.
+3|In which year did the BBC begin a regular television service?|1936|1926;1946;1953|It broadcast from Alexandra Palace.
+2|In which year did Roger Bannister run the first four-minute mile?|1954|1948;1962;1966|He did it in Oxford.
+2|In which year did Watson and Crick describe DNA's double helix?|1953|1944;1962;1970|Rosalind Franklin's images were vital.
+2|In which year did Alexander Fleming discover penicillin?|1928|1918;1938;1945|He noticed mould killing bacteria.
+3|In which year did the Black Death reach England?|1348|1248;1448;1548|It arrived through a port in Dorset.
+2|In which year was the Penny Black stamp issued?|1840|1800;1870;1901|It was the first adhesive postage stamp.
+3|In which year did the London Underground first open?|1863|1845;1890;1901|Steam trains ran in the tunnels.

@@ -116,7 +116,12 @@ private fun Winner(model: AppModel) {
     val winners = model.winners(g)
     Box(Modifier.fillMaxSize()) {
         Page(MenuLook) {
-            Title(if (winners.size == 1) "${winners[0]} wins Brainstorm!" else "It's a draw!", 46.sp, Gold, Modifier.testTag("winner"))
+            val headline = when {
+                winners.size != 1 -> "It's a draw!"
+                g.survival -> "${winners[0]} is the Last Brain Standing!"
+                else -> "${winners[0]} wins Brainstorm!"
+            }
+            Title(headline, if (g.survival) 40.sp else 46.sp, Gold, Modifier.testTag("winner"))
             if (winners.size > 1) Txt(winners.joinToString(" and ") + " share the crown", 20.sp, White)
             if (winners.size == 1 && g.tiebreakWinner != null) Txt("Won in sudden death", 18.sp, White)
             Spacer(Modifier.height(10.dp))
@@ -138,7 +143,7 @@ private fun Winner(model: AppModel) {
                             verticalArrangement = Arrangement.Center,
                         ) {
                             Title(ordinal(standing.rank), 26.sp, Ink)
-                            Title(p.score.points(), 20.sp, Ink)
+                            Title(if (g.survival) hearts(p.lives) else p.score.points(), 20.sp, Ink)
                         }
                     }
                 }
@@ -198,7 +203,8 @@ private fun Figures(model: AppModel) {
         Spacer(Modifier.height(16.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             BigButton("Play again", model::playAgain, focus = first, accent = Gold, size = 18.sp)
-            BigButton("Change game length", model::changeLength, size = 18.sp)
+            val label = if (model.hasLengths(g.setup.mode)) "Change game length" else "Change game"
+            BigButton(label, model::changeGame, size = 18.sp)
             BigButton("Back to winner", model::backToWinner, size = 18.sp)
             BigButton("Home", model::home, size = 18.sp)
         }

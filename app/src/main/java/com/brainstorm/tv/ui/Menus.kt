@@ -22,6 +22,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.brainstorm.engine.GameLength
+import com.brainstorm.engine.GameMode
 import com.brainstorm.engine.Plan
 import com.brainstorm.tv.AppModel
 import com.brainstorm.tv.Draft
@@ -45,8 +46,9 @@ fun HomeScreen(model: AppModel) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 val wide = Modifier.width(320.dp)
                 if (canContinue) BigButton("Continue game", model::continueGame, wide, focus = first, accent = Gold)
-                BigButton("Play Brainstorm", { model.play(quick = false) }, wide, focus = if (canContinue) null else first, size = 24.sp)
-                BigButton("Quick game", { model.play(quick = true) }, wide)
+                BigButton("Play Brainstorm", { model.play(GameMode.CLASSIC) }, wide, focus = if (canContinue) null else first, size = 24.sp)
+                BigButton("Quick play", { model.play(GameMode.QUICKFIRE) }, wide)
+                BigButton("Game modes", model::openModes, wide)
                 BigButton("Players", model::openPlayers, wide)
                 BigButton("Settings", model::openOptions, wide)
             }
@@ -55,6 +57,36 @@ fun HomeScreen(model: AppModel) {
 }
 
 internal val FontWeightBold = androidx.compose.ui.text.font.FontWeight.Bold
+
+@Composable
+fun ModesScreen(model: AppModel) {
+    val first = rememberFirstFocus("modes")
+    Page {
+        Title("Game modes")
+        Spacer(Modifier.height(28.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+            for (mode in GameMode.entries) {
+                TvButton({ model.play(mode) }, Modifier.size(206.dp, 240.dp), focus = if (mode == GameMode.CLASSIC) first else null) { focused ->
+                    val text = if (focused) Ink else White
+                    Column(Modifier.padding(14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                        Txt(modeEmoji(mode), 40.sp, text)
+                        Spacer(Modifier.height(10.dp))
+                        Txt(mode.title, 20.sp, text, weight = FontWeightBold, align = TextAlign.Center)
+                        Spacer(Modifier.height(10.dp))
+                        Txt(mode.blurb, 15.sp, if (focused) Ink else Soft, align = TextAlign.Center)
+                    }
+                }
+            }
+        }
+    }
+}
+
+private fun modeEmoji(mode: GameMode): String = when (mode) {
+    GameMode.CLASSIC -> "🏆"
+    GameMode.QUICKFIRE -> "⚡"
+    GameMode.SURVIVAL -> "❤️"
+    GameMode.CHAOS -> "🎡"
+}
 
 @Composable
 fun PlayerCountScreen(model: AppModel) {
@@ -251,8 +283,10 @@ private fun PictureStep(model: AppModel, draft: Draft) {
 fun LengthScreen(model: AppModel) {
     val first = rememberFirstFocus("length")
     val players = model.seatCount
+    val mode = model.mode
+    val mystery = model.settings.mystery
     Page {
-        Title("Choose your game")
+        Title(if (mode == GameMode.CHAOS) "How much chaos?" else "Choose your game")
         Spacer(Modifier.height(28.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
             for (length in GameLength.entries) {
@@ -261,10 +295,11 @@ fun LengthScreen(model: AppModel) {
                     Column(Modifier.padding(16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                         Title(length.title, 30.sp, text)
                         Spacer(Modifier.height(12.dp))
-                        Title("about ${Plan.estimateMinutes(length, players)} min", 26.sp, if (focused) Ink else Gold)
+                        Title("about ${Plan.estimateMinutes(length, players, mode, mystery)} min", 26.sp, if (focused) Ink else Gold)
                         Spacer(Modifier.height(12.dp))
-                        Txt("${Plan.questionsPerPlayer(length, players)} questions each", 17.sp, text, align = TextAlign.Center)
-                        Txt(length.blurb, 15.sp, if (focused) Ink else Soft, align = TextAlign.Center)
+                        Txt("${Plan.questionsPerPlayer(length, players, mode, mystery)} questions each", 17.sp, text, align = TextAlign.Center)
+                        val blurb = if (mode == GameMode.CHAOS) "${Plan.rounds(length, players, mode).size} spins of the wheel" else length.blurb
+                        Txt(blurb, 15.sp, if (focused) Ink else Soft, align = TextAlign.Center)
                     }
                 }
             }

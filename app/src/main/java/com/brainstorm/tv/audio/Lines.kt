@@ -1,5 +1,6 @@
 package com.brainstorm.tv.audio
 
+import com.brainstorm.engine.Challenge
 import com.brainstorm.engine.RoundType
 import kotlin.random.Random
 
@@ -25,16 +26,36 @@ class Lines(private val random: Random = Random.Default) {
     )
 
     fun round(number: Int, total: Int, type: RoundType): String {
-        val intro = if (number == total) "And now, the last round." else "Round $number."
+        val intro = when {
+            total == 1 -> "Here we go."
+            number == total -> "And now, the last round."
+            else -> "Round $number."
+        }
         val about = when (type) {
             RoundType.BRAIN_POWER -> "Brain Power. Questions picked just for you."
             RoundType.LIGHTNING -> "The Lightning Round. Answer fast!"
             RoundType.PICTURE -> "Picture This. Look very closely."
             RoundType.CHOICE -> "Your Choice. Pick a category you love."
             RoundType.FINAL -> "The Final Storm. Harder questions, bigger points. Anything can happen."
+            RoundType.MYSTERY -> "The Mystery Round. Spin the wheel!"
+            RoundType.QUICKFIRE -> "Quickfire. Think fast!"
+            RoundType.SURVIVAL -> "Last Brain Standing. Three lives each. Stay in the game!"
             RoundType.SUDDEN_DEATH -> "Sudden Death!"
         }
         return "$intro $about"
+    }
+
+    fun challenge(challenge: Challenge, category: String?): String =
+        if (challenge == Challenge.CATEGORY && category != null) "Category Clash! Everyone gets $category."
+        else "${challenge.title}! ${challenge.blurb}"
+
+    fun lookCarefully(name: String): String = pick("look", "Look carefully, $name!", "Eyes on the screen, $name!")
+
+    fun knockedOut(name: String): String = "That was the last life. $name is out."
+
+    fun estimate(answer: String, nearest: List<String>): String = when (nearest.size) {
+        0 -> "There were $answer. Nobody scores this time."
+        else -> "There were $answer. ${list(nearest)} ${if (nearest.size == 1) "was" else "were"} closest!"
     }
 
     fun handover(name: String): String = pick(

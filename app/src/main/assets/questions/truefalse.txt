@@ -1,0 +1,128 @@
+!pack truefalse
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ animals 0 truefalse
+1|A cow says "moo".|True|False|Cows moo to talk to each other.
+1|A fish can walk to the shops.|False|True|Fish swim, and they live in water.
+1|A bird has wings.|True|False|Wings help most birds to fly.
+1|A dog says "meow".|False|True|Cats meow. Dogs say woof.
+1|A baby cat is called a kitten.|True|False|A baby dog is a puppy.
+2|A spider has two legs.|False|True|A spider has eight legs.
+1|An elephant has a long trunk.|True|False|It uses its trunk to pick things up.
+2|A snake has four legs.|False|True|Snakes have no legs at all.
+@ everyday 0 truefalse
+1|We wear shoes on our feet.|True|False|Shoes keep our feet safe.
+1|Ice is very hot.|False|True|Ice is frozen water, so it is cold.
+1|The sun shines in the daytime.|True|False|At night we see the moon and stars.
+1|We brush our teeth with a fork.|False|True|We use a toothbrush.
+@ colours 0 truefalse
+1|Grass is usually green.|True|False|Healthy grass is green.
+2|A triangle has five sides.|False|True|A triangle has three sides.
+1|A ripe banana is yellow.|True|False|It starts off green.
+2|A circle has four corners.|False|True|A circle has no corners.
+@ animals 1 truefalse
+1|A whale is a mammal.|True|False|Whales breathe air and feed their babies milk.
+2|A spider is an insect.|False|True|Spiders have eight legs. Insects have six.
+1|Frogs start life as tadpoles.|True|False|Tadpoles grow legs and become frogs.
+1|Penguins can fly through the air.|False|True|Penguins use their wings to swim.
+2|A bat is a mammal that can fly.|True|False|Bats are the only mammals that truly fly.
+@ science 1 truefalse
+1|Water freezes at 0 degrees Celsius.|True|False|That is when it turns to ice.
+1|The Sun goes around the Earth.|False|True|The Earth goes around the Sun.
+1|Most plants need light to grow.|True|False|They use light to make their food.
+3|Sound can travel through empty space.|False|True|Sound needs something to travel through.
+@ geography 1 truefalse
+1|London is the capital of England.|True|False|It is also the capital of the United Kingdom.
+2|Africa is a country.|False|True|Africa is a continent with many countries.
+1|Scotland is part of the United Kingdom.|True|False|So are England, Wales and Northern Ireland.
+2|The Atlantic is a mountain.|False|True|The Atlantic is an ocean.
+@ space 1 truefalse
+1|The Moon goes around the Earth.|True|False|It takes about a month.
+2|Mars is known as the Blue Planet.|False|True|Earth is the Blue Planet. Mars is red.
+@ food 1 truefalse
+1|Chocolate is made from potatoes.|False|True|Chocolate is made from cocoa beans.
+1|Bread is usually made with flour.|True|False|Flour often comes from wheat.
+@ science 2 truefalse
+2|An adult human has 106 bones.|False|True|An adult has 206 bones.
+2|Diamonds are made of carbon.|True|False|So is the graphite in a pencil.
+1|Light travels more slowly than sound.|False|True|Light is far faster than sound.
+1|Your heart is a muscle.|True|False|It pumps blood around your body.
+@ animals 2 truefalse
+2|An octopus has three hearts.|True|False|Two pump blood to the gills and one to the body.
+1|Sharks are mammals.|False|True|Sharks are fish.
+1|A group of lions is called a pride.|True|False|A group of wolves is called a pack.
+3|Camels store water in their humps.|False|True|Their humps store fat.
+@ geography 2 truefalse
+1|The River Nile flows through Egypt.|True|False|It reaches the sea north of Cairo.
+1|Australia is the largest continent.|False|True|Asia is the largest continent.
+1|Cardiff is the capital of Wales.|True|False|It became the capital in 1955.
+2|Mount Everest is in the Alps.|False|True|Everest is in the Himalayas.
+@ history 2 truefalse
+1|The Romans built Hadrian's Wall.|True|False|It runs across the north of England.
+1|Henry VIII had eight wives.|False|True|He had six wives.
+@ space 2 truefalse
+1|Jupiter is the largest planet in our solar system.|True|False|More than a thousand Earths would fit inside it.
+3|A light year is a measure of time.|False|True|It is the distance light travels in a year.
+@ science 3 truefalse
+1|The chemical symbol for gold is Au.|True|False|It comes from the Latin word aurum.
+2|The chemical symbol for sodium is So.|False|True|Sodium's symbol is Na.
+2|Sound travels faster in water than in air.|True|False|It is more than four times faster.
+2|Humans usually have five pairs of ribs.|False|True|Most people have twelve pairs.
+@ geography 3 truefalse
+2|The capital of Australia is Sydney.|False|True|The capital is Canberra.
+3|Canada has a longer coastline than any other country.|True|False|Its many islands add to the total.
+3|The River Danube flows into the North Sea.|False|True|It flows into the Black Sea.
+1|Iceland has active volcanoes.|True|False|It sits where two plates are pulling apart.
+@ history 3 truefalse
+1|The Great Fire of London was in 1666.|True|False|It began in a bakery on Pudding Lane.
+1|The Second World War ended in 1918.|False|True|1918 ended the First World War. The Second ended in 1945.
+1|Julius Caesar was a Roman leader.|True|False|He was killed in 44 BC.
+2|People first landed on the Moon in 1959.|False|True|The first crewed landing was in 1969.
+@ tech 3 truefalse
+1|A byte is made up of eight bits.|True|False|A bit is a single 0 or 1.
+2|HTML is a type of computer virus.|False|True|HTML is the language web pages are written in.
+@ sports 3 truefalse
+1|A football team starts a match with eleven players.|True|False|One of them is the goalkeeper.
+2|A netball team has eleven players on court.|False|True|A netball team has seven on court.
+@ science 4 truefalse
+1|Mitochondria release energy inside cells.|True|False|They do it through respiration.
+1|An atom's nucleus contains electrons.|False|True|The nucleus holds protons and neutrons.
+1|The pH of pure water is about 7.|True|False|That is neutral.
+2|Antibiotics cure the common cold.|False|True|Colds are caused by viruses.
+@ geography 4 truefalse
+2|Russia spans eleven time zones.|True|False|It is the widest country on Earth.
+3|The Sahara is the largest desert, counting polar deserts.|False|True|Antarctica is larger.
+2|Lake Baikal is the deepest lake in the world.|True|False|It is in Siberia and over a mile deep.
+1|The capital of Brazil is Rio de Janeiro.|False|True|The capital is Brasília.
+@ history 4 truefalse
+1|Magna Carta was sealed in 1215.|True|False|King John agreed to it at Runnymede.
+2|The Berlin Wall fell in 1979.|False|True|It fell in 1989.
+2|Queen Victoria reigned for more than sixty years.|True|False|She reigned for over 63 years.
+2|The French Revolution began in 1689.|False|True|It began in 1789.
+@ tech 4 truefalse
+1|RAM loses its contents when the power goes off.|True|False|That is why work needs saving to storage.
+1|A terabyte is smaller than a gigabyte.|False|True|A terabyte is about a thousand gigabytes.
+@ space 4 truefalse
+1|Venus is closer to the Sun than Mercury is.|False|True|Mercury is the closest planet to the Sun.
+3|A single spin of Venus takes longer than its orbit of the Sun.|True|False|It turns once in 243 days and orbits in 225.
+@ science 5 truefalse
+1|People only ever use ten per cent of their brains.|False|True|Scans show that we use all of it.
+2|Botanically, a banana is a berry.|True|False|A strawberry, oddly, is not.
+3|Old window glass is thicker at the bottom because glass flows.|False|True|It was made unevenly in the first place.
+1|The skin is the body's largest organ.|True|False|The liver is the largest inside the body.
+1|Lightning never strikes the same place twice.|False|True|Tall buildings are struck again and again.
+@ geography 5 truefalse
+1|Istanbul lies in both Europe and Asia.|True|False|The Bosphorus runs through it.
+2|Toronto is the capital of Canada.|False|True|The capital is Ottawa.
+1|Vatican City is the smallest country in the world.|True|False|It is under half a square kilometre.
+2|Wild penguins live at the North Pole.|False|True|Wild penguins live mostly in the southern half of the world.
+@ history 5 truefalse
+3|Cleopatra lived nearer in time to the Moon landing than to the building of the Great Pyramid.|True|False|The pyramid was about 2,500 years old in her day.
+2|Napoleon was unusually short for a Frenchman of his time.|False|True|He was about average height.
+3|Teaching at Oxford began before the Aztecs founded Tenochtitlan.|True|False|Oxford taught from 1096; the city dates from 1325.
+2|Vikings wore horned helmets into battle.|False|True|There is no evidence that they did.
+@ music 5 truefalse
+1|A standard piano has 88 keys.|True|False|52 are white and 36 are black.
+1|A violin normally has six strings.|False|True|It has four.
+@ food 5 truefalse
+2|Saffron comes from a type of crocus.|True|False|The threads are picked by hand.

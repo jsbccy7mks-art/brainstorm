@@ -9,6 +9,10 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
 import com.brainstorm.engine.Category
+import com.brainstorm.engine.Challenge
+import com.brainstorm.engine.GameMode
+import com.brainstorm.engine.Question
+import com.brainstorm.engine.TimerMode
 import com.brainstorm.engine.Format
 import com.brainstorm.engine.GameEngine
 import com.brainstorm.engine.GameLength
@@ -19,6 +23,7 @@ import com.brainstorm.engine.Profile
 import com.brainstorm.engine.ProfileStats
 import com.brainstorm.engine.QuestionBank
 import com.brainstorm.engine.RoundType
+import com.brainstorm.engine.Scoring
 import com.brainstorm.engine.record
 import com.brainstorm.engine.rankOf
 import com.brainstorm.engine.standings
@@ -36,6 +41,7 @@ import java.util.UUID
 
 sealed interface Screen {
     data object Home : Screen
+    data object Modes : Screen
     data object PlayerCount : Screen
     data class Seats(val chosen: List<String> = emptyList()) : Screen
     data object Editor : Screen
@@ -91,7 +97,9 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         private set
     var seatCount by mutableIntStateOf(3)
         private set
-    private var quickStart = false
+    /** The way to play that is being set up. */
+    var mode by mutableStateOf(GameMode.CLASSIC)
+        private set
     /** Players waiting for a game length to be picked. */
     private var lineUp: List<String> = emptyList()
 
@@ -108,6 +116,15 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     var timeLeft by mutableLongStateOf(0L)
         private set
     var finale by mutableIntStateOf(Finale.SUSPENSE)
+        private set
+    /** True while the mystery wheel is turning. */
+    var wheelTurning by mutableStateOf(false)
+        private set
+    /** True while a memory picture or a jar is on show, before it is hidden and the clock starts. */
+    var glimpsing by mutableStateOf(false)
+        private set
+    /** The number dialled in so far in Closest Wins. */
+    var picked by mutableIntStateOf(0)
         private set
     private var elapsed = 0L
     private var recorded = false
@@ -135,6 +152,8 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         game = null
         paused = false
         narrating = false
+        wheelTurning = false
+        glimpsing = false
         audio.music(Music.MENU)
     }
 
@@ -168,6 +187,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     fun openPlayers() = go(Screen.Players)
     fun openPlayer(id: String) = go(Screen.PlayerDetail(id))
     fun openOptions() = go(Screen.Options)
+    fun openModes() = go(Screen.Modes)
     fun openAbout() = go(Screen.About)
 
     /** Asks before doing something that cannot be undone. */
@@ -178,9 +198,9 @@ class AppModel(app: Application) : AndroidViewModel(app) {
 
     // ---- setting up a game -------------------------------------------------------------------
 
-    fun play(quick: Boolean) {
+    fun play(chosen: GameMode) {
         val start = {
-            quickStart = quick
+            mode = chosen
             go(Screen.PlayerCount)
         }
         if (savedGame == null) start() else confirm(
@@ -206,10 +226,14 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             return
         }
         lineUp = chosen
-        if (quickStart) startGame(chosen, GameLength.QUICK) else go(Screen.Length)
+        when (mode) {
+            GameMode.QUICKFIRE -> startGame(chosen, GameLength.QUICK, mode)
+            GameMode.SURVIVAL -> startGame(chosen, GameLength.STANDARD, mode)
+            else -> go(Screen.Length)
+        }
     }
 
-    fun chooseLength(length: GameLength) = startGame(lineUp, length)
+    fun chooseLength(length: GameLength) = startGame(lineUp, length, mode)
 
     private fun season(): Set<Category> {
         if (!settings.seasonal) return emptySet()
@@ -219,7 +243,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         return Category.entries.filter { it.seasonal && it.inSeason(month, day) }.toSet()
     }
 
-    fun startGame(ids: List<String>, length: GameLength) {
+    fun startGame(ids: List<String>, length: GameLength, gameMode: GameMode = GameMode.CLASSIC) {
         val players = ids.mapNotNull { profile(it) }
         if (players.size < 2) {
             home()
@@ -228,21 +252,34 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         discardSaved()
         presenter.stop()
         lineUp = ids
+        mode = gameMode
         recorded = false
         paused = false
+        wheelTurning = false
+        glimpsing = false
         finale = Finale.SUSPENSE
         stack.clear()
         stack.add(Screen.Home)
         stack.add(Screen.Game)
         game = null
-        apply(engine.newGame(players, GameSetup(length, settings.timers, settings.adaptive, season())))
+        apply(engine.newGame(
+            players,
+            GameSetup(length, settings.timers, settings.adaptive, season(), gameMode, settings.mystery),
+        ))
     }
 
     fun continueGame() {
         var saved = savedGame ?: return
         val id = saved.questionId
         // An app update may have removed the question that was on screen; deal a fresh one instead.
-        if (id != null && bank.get(id) == null) saved = saved.copy(phase = Phase.HANDOVER, questionId = null, reveal = null)
+        if (id != null && bank.get(id) == null) {
+            // Everyone has to guess at the same jar, so that go round starts again from its first player.
+            val turn = if (saved.challenge == Challenge.CLOSEST) saved.turnIndex - saved.turnIndex % saved.players.size
+            else saved.turnIndex
+            saved = saved.copy(
+                phase = Phase.HANDOVER, turnIndex = turn, questionId = null, reveal = null, guesses = emptyMap(),
+            )
+        }
         stack.clear()
         stack.add(Screen.Home)
         stack.add(Screen.Game)
@@ -251,6 +288,10 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         revealShown = saved.phase == Phase.REVEAL
         finale = Finale.SUSPENSE
         recorded = false
+        wheelTurning = false
+        glimpsing = saved.phase == Phase.QUESTION && needsGlimpse(engine.question(saved))
+        picked = 0
+        mode = saved.setup.mode
         lineUp = saved.players.map { it.profileId }
         setPause(true)
     }
@@ -267,6 +308,8 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             timeLeft = next.timeLeftMs
             elapsed = 0
             revealShown = false
+            picked = 0
+            glimpsing = needsGlimpse(engine.question(next))
             markSeen(next)
         }
         if (next.phase == Phase.FINISHED) finish(next) else persist()
@@ -296,17 +339,82 @@ class AppModel(app: Application) : AndroidViewModel(app) {
 
     fun answer(panel: Int) {
         val g = game ?: return
-        if (paused || g.phase != Phase.QUESTION || panel !in g.optionOrder.indices) return
+        if (paused || glimpsing || g.phase != Phase.QUESTION || panel !in g.optionOrder.indices) return
         presenter.stop()
         narrating = false
         audio.effect(Sfx.LOCK)
         apply(engine.answer(engine.tick(g, timeLeft), panel, elapsed))
     }
 
+    // ---- the mystery wheel and its challenges -------------------------------------------------
+
+    /** What can be on the wheel for the people playing. */
+    fun wheelChoices(): List<Challenge> = game?.let { engine.challenges(it) }.orEmpty()
+
+    /** [pick] lets a test ask for one challenge in particular. */
+    fun spin(pick: Challenge? = null) {
+        val g = game ?: return
+        if (paused || !engine.needsSpin(g)) return
+        presenter.stop()
+        wheelTurning = true
+        game = engine.spin(g, pick)
+        persist()
+    }
+
+    fun wheelStopped() {
+        if (!wheelTurning) return
+        wheelTurning = false
+        val challenge = game?.challenge ?: return
+        audio.effect(Sfx.REVEAL)
+        presenter.say(lines.challenge(challenge, game?.round?.category?.title))
+    }
+
+    private fun needsGlimpse(q: Question?): Boolean =
+        q?.image?.let { it.startsWith("memory:") || it.startsWith("jar:") } == true
+
+    /** How long a memory picture or jar stays up, or 0 to wait for OK. */
+    fun glimpseMs(): Long {
+        val g = game ?: return 0
+        if (g.setup.timers == TimerMode.OFF) return 0
+        val parts = engine.question(g)?.image?.split(":") ?: return 0
+        val base = when {
+            parts[0] == "memory" -> 1500L * parts[1].split(",").size
+            g.current.age <= 9 -> 6000L
+            else -> 4500L
+        }
+        return if (g.setup.timers == TimerMode.RELAXED) base * 2 else base
+    }
+
+    /** The picture goes away and the question begins. */
+    fun glimpsed() {
+        val g = game ?: return
+        if (!glimpsing || paused || g.phase != Phase.QUESTION) return
+        glimpsing = false
+        audio.effect(Sfx.WHOOSH)
+        read(g)
+    }
+
+    fun dial(by: Int) {
+        if (paused || glimpsing) return
+        val next = (picked + by).coerceIn(0, MAX_GUESS)
+        if (next != picked) audio.effect(Sfx.MOVE, 0.6f)
+        picked = next
+    }
+
+    /** Locks in the number dialled in for Closest Wins. */
+    fun guess() {
+        val g = game ?: return
+        if (paused || glimpsing || g.phase != Phase.QUESTION || g.challenge != Challenge.CLOSEST) return
+        presenter.stop()
+        narrating = false
+        audio.effect(Sfx.LOCK)
+        apply(engine.guess(engine.tick(g, timeLeft), picked))
+    }
+
     /** Moves the clock on. Called for every frame while a question is on screen. */
     fun tick(ms: Long) {
         val g = game ?: return
-        if (g.phase != Phase.QUESTION || paused || narrating || background) return
+        if (g.phase != Phase.QUESTION || paused || narrating || glimpsing || background) return
         elapsed += ms
         if (g.timeLimitMs <= 0) return
         val before = timeLeft
@@ -317,7 +425,9 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         if (before / 2000 != now / 2000) persist()
         if (now == 0L) {
             presenter.stop()
-            apply(engine.timeUp(engine.tick(g, 0)))
+            val stopped = engine.tick(g, 0)
+            // A number already dialled in still counts when the clock runs out.
+            apply(if (g.challenge == Challenge.CLOSEST && picked > 0) engine.guess(stopped, picked) else engine.timeUp(stopped))
         }
     }
 
@@ -345,9 +455,11 @@ class AppModel(app: Application) : AndroidViewModel(app) {
                 lines.wrong(spokenAnswer)
             }
         }
-        // Lightning keeps moving, so the presenter stays brief there.
-        val explain = settings.explanations && reads(player.age) && g.roundType != RoundType.LIGHTNING
-        presenter.say(if (explain) "$line ${q.explanation}" else line)
+        // The fast rounds keep moving, so the presenter stays brief there.
+        val quick = g.roundType == RoundType.LIGHTNING || g.roundType == RoundType.QUICKFIRE
+        val explain = settings.explanations && reads(player.age) && !quick
+        val out = if (g.survival && g.sudden == null && !reveal.correct && player.lives == 0) " " + lines.knockedOut(player.name) else ""
+        presenter.say((if (explain) "$line ${q.explanation}" else line) + out)
     }
 
     fun showWinner() {
@@ -373,14 +485,19 @@ class AppModel(app: Application) : AndroidViewModel(app) {
 
     fun playAgain() {
         val g = game ?: return
-        startGame(g.players.map { it.profileId }, g.setup.length)
+        startGame(g.players.map { it.profileId }, g.setup.length, g.setup.mode)
     }
 
-    fun changeLength() {
+    /** Whether the finished game had lengths to choose from. */
+    fun hasLengths(gameMode: GameMode): Boolean = gameMode == GameMode.CLASSIC || gameMode == GameMode.CHAOS
+
+    fun changeGame() {
         val g = game ?: return
         lineUp = g.players.map { it.profileId }
+        seatCount = lineUp.size
+        mode = g.setup.mode
         home()
-        go(Screen.Length)
+        go(if (hasLengths(mode)) Screen.Length else Screen.Modes)
     }
 
     fun setPause(on: Boolean) {
@@ -389,6 +506,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         paused = on
         presenter.stop()
         narrating = false
+        wheelTurning = false
         if (on) {
             persist()
             audio.music(Music.MENU)
@@ -462,6 +580,9 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             RoundType.PICTURE -> Music.PICTURE
             RoundType.CHOICE -> Music.CHOICE
             RoundType.FINAL -> Music.FINAL
+            RoundType.MYSTERY -> Music.PICTURE
+            RoundType.QUICKFIRE -> Music.LIGHTNING
+            RoundType.SURVIVAL -> Music.FINAL
             RoundType.SUDDEN_DEATH -> Music.SUSPENSE
         }
     }
@@ -495,7 +616,16 @@ class AppModel(app: Application) : AndroidViewModel(app) {
                     audio.effect(Sfx.GO)
                 }
                 if (s.roundType != RoundType.LIGHTNING && old?.phase != Phase.QUESTION) audio.effect(Sfx.WHOOSH, 0.5f)
-                read(s)
+                if (glimpsing) {
+                    narrating = false
+                    presenter.say(lines.lookCarefully(s.current.name))
+                } else read(s)
+            }
+            Phase.ESTIMATE_REVEAL -> {
+                narrating = false
+                audio.effect(Sfx.REVEAL)
+                val nearest = s.estimatePoints.filterValues { it == Scoring.CLOSEST_WIN }.keys.map { s.players[it].name }
+                presenter.say(lines.estimate(engine.question(s)?.answer.orEmpty(), nearest))
             }
             Phase.REVEAL -> narrating = false
             Phase.TURN_SUMMARY -> {
@@ -646,5 +776,6 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         const val MAX_NAME = 12
         const val MIN_AGE = 4
         const val MAX_AGE = 99
+        const val MAX_GUESS = 199
     }
 }

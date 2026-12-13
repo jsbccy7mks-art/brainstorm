@@ -123,6 +123,8 @@ fun TvButton(
     silent: Boolean = false,
     onLeft: (() -> Unit)? = null,
     onRight: (() -> Unit)? = null,
+    onUp: (() -> Unit)? = null,
+    onDown: (() -> Unit)? = null,
     content: @Composable BoxScope.(focused: Boolean) -> Unit,
 ) {
     var focused by remember { mutableStateOf(false) }
@@ -165,6 +167,14 @@ fun TvButton(
                     }
                     event.key == Key.DirectionRight && onRight != null -> {
                         if (event.type == KeyEventType.KeyDown) onRight()
+                        true
+                    }
+                    event.key == Key.DirectionUp && onUp != null -> {
+                        if (event.type == KeyEventType.KeyDown) onUp()
+                        true
+                    }
+                    event.key == Key.DirectionDown && onDown != null -> {
+                        if (event.type == KeyEventType.KeyDown) onDown()
                         true
                     }
                     else -> false

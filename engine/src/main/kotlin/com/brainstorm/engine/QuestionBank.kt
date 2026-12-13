@@ -18,7 +18,7 @@ object Packs {
 
     /**
      * Reads one pack. Lines are:
-     * `!pack id`, `!version n`, `!source text`, `@ category band` headings, and
+     * `!pack id`, `!version n`, `!source text`, `@ category band [challenge]` headings, and
      * `difficulty|question|correct|wrong;wrong;wrong|explanation|picture`.
      * Problems are collected in [errors]; good lines are still returned.
      */
@@ -28,6 +28,7 @@ object Packs {
         var source = ""
         var category: Category? = null
         var band: AgeBand? = null
+        var challenge: Challenge? = null
         val out = ArrayList<Question>()
         text.lineSequence().forEachIndexed { i, raw ->
             val line = raw.trim()
@@ -41,7 +42,10 @@ object Packs {
                     val parts = line.substring(2).trim().split(" ")
                     category = Category.byId(parts.getOrElse(0) { "" })
                     band = parts.getOrNull(1)?.toIntOrNull()?.let { AgeBand.entries.getOrNull(it) }
-                    if (category == null || band == null) errors.add("$where: bad heading '$line'")
+                    challenge = parts.getOrNull(2)?.let { Challenge.byId(it) }
+                    if (category == null || band == null || (parts.size > 2 && challenge == null)) {
+                        errors.add("$where: bad heading '$line'")
+                    }
                 }
                 else -> {
                     val f = line.split("|").map { it.trim() }
@@ -63,7 +67,7 @@ object Packs {
                                 Question(
                                     id = questionId(f[1], f[2], image), text = f[1], options = options,
                                     explanation = f.getOrElse(4) { "" }, category = c, band = b, difficulty = difficulty,
-                                    image = image, pack = pack, packVersion = version, source = source,
+                                    image = image, pack = pack, packVersion = version, source = source, challenge = challenge,
                                 )
                             )
                         }

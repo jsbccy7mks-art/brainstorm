@@ -17,6 +17,8 @@ data class Settings(
     val timers: TimerMode = TimerMode.NORMAL,
     val adaptive: Boolean = true,
     val seasonal: Boolean = true,
+    /** Whether a Classic game has a mystery wheel round. */
+    val mystery: Boolean = true,
     val reducedMotion: Boolean = false,
     val largeText: Boolean = false,
     val highContrast: Boolean = false,
@@ -38,6 +40,7 @@ class SettingsStore(context: Context) {
             timers = TimerMode.entries.firstOrNull { it.name == prefs.getString("timers", null) } ?: d.timers,
             adaptive = prefs.getBoolean("adaptive", d.adaptive),
             seasonal = prefs.getBoolean("seasonal", d.seasonal),
+            mystery = prefs.getBoolean("mystery", d.mystery),
             reducedMotion = prefs.getBoolean("reducedMotion", d.reducedMotion),
             largeText = prefs.getBoolean("largeText", d.largeText),
             highContrast = prefs.getBoolean("highContrast", d.highContrast),
@@ -56,6 +59,7 @@ class SettingsStore(context: Context) {
             .putString("timers", s.timers.name)
             .putBoolean("adaptive", s.adaptive)
             .putBoolean("seasonal", s.seasonal)
+            .putBoolean("mystery", s.mystery)
             .putBoolean("reducedMotion", s.reducedMotion)
             .putBoolean("largeText", s.largeText)
             .putBoolean("highContrast", s.highContrast)
