@@ -74,6 +74,7 @@ fun BrainstormApp(model: AppModel) {
                 Screen.Players -> PlayersScreen(model)
                 is Screen.PlayerDetail -> PlayerDetailScreen(model, screen.id)
                 Screen.Options -> OptionsScreen(model)
+                Screen.Hall -> HallScreen(model)
                 Screen.About -> AboutScreen(model)
                 is Screen.Confirm -> ConfirmScreen(model, screen)
                 Screen.Game -> GameHost(model)

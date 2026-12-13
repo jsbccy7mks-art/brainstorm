@@ -10,7 +10,9 @@ One-time setup, so that later versions install over the top without losing playe
 
 1. In this repository go to **Settings → Secrets and variables → Actions**.
 2. Add `BRAINSTORM_KEYSTORE_B64` and `BRAINSTORM_KEYSTORE_PASSWORD` with the values you were given. Keep a copy of them somewhere safe.
-3. Go to **Actions → Build APK → Run workflow**.
+3. Go to **Actions → Build APK → Run workflow**, tick **Publish this build as the new release** and run it.
+
+Pushing changes only builds and tests them. The download on the TV changes only when a build is published this way.
 
 The finished APK is then under **Releases** as `brainstorm.apk`. While the repository is private you need to be signed in to GitHub to download it. If it is made public, the Downloader app on the TV can use
 `https://github.com/jsbccy7mks-art/brainstorm/releases/latest/download/brainstorm.apk`.
@@ -29,10 +31,24 @@ Without the two secrets the build still works, but no release is published.
 | Brain Power | 100 | Questions picked for you |
 | Lightning Round | 100 | Several quick ones against one clock |
 | Picture This | 150 | Picture puzzles |
+| Mystery Round | 150 | Spin the wheel (not in Quick games; can be switched off) |
 | Your Choice | 200 | Pick your category |
 | The Final Storm | 300 | Last place plays first |
 
 Bonuses: 3 in a row +20, 4 in a row +30, 5 or more +50, quick answers earn extra (measured against your own time limit), and a perfect round +100. A tie at the top goes to sudden death.
+
+## Game modes
+
+- **Classic Brainstorm**: the rounds above, in Quick, Standard or Marathon length.
+- **Quickfire** (Quick play): short clocks, and the next question arrives by itself.
+- **Last Brain Standing**: three lives each. Players who go out on the same time round settle it in sudden death.
+- **Total Chaos**: every round is a spin of the wheel.
+
+The wheel can land on True or False, Odd One Out, Memory, When Was It?, Number Puzzle, Riddles, Complete the Pattern, Closest Wins, What Comes Next?, Hidden Picture and (in Total Chaos) Category Clash. In Closest Wins everyone guesses in secret and younger players get a wider margin.
+
+## Hall of Fame
+
+Past games, family records, head-to-head rivalries and 14 achievements. Achievements give titles players can wear and unlock four extra pictures. Reset or delete a player from their page; clear the game history from the Hall of Fame.
 
 ## Questions
 
@@ -47,7 +63,9 @@ Packs live in `app/src/main/assets/questions`, one question per line:
 1|Which animal says "moo"?|Cow|Sheep;Dog;Pig|Cows moo to call to each other.|
 ```
 
-`@ animals 0` sets the category and age band (0 = 4–6, 1 = 7–9, 2 = 10–12, 3 = 13–15, 4 = 16–17, 5 = adult). Each line is difficulty (1–3), question, right answer, wrong answers, explanation and an optional picture. Run `python3 tools/check_questions.py` after editing; the build refuses packs with problems.
+`@ animals 0` sets the category and age band (0 = 4–6, 1 = 7–9, 2 = 10–12, 3 = 13–15, 4 = 16–17, 5 = adult). A third word, as in `@ logic 2 riddle`, keeps the questions for that wheel challenge. Each line is difficulty (1–3), question, right answer, wrong answers, explanation and an optional picture. Run `python3 tools/check_questions.py` after editing; the build refuses packs with problems.
+
+Sums, sequences, patterns, memory sets, hidden pictures and jars to count are made up by rule inside the app (`engine/.../Challenges.kt`) and are not counted as written questions.
 
 The questions, pictures and music were made with Claude (AI). The questions have been written and re-read, but **not checked against outside sources**, so correct any mistake you spot. The game uses no AI service while you play: no internet, no accounts, no API keys, and nothing about your family leaves the TV.
 
@@ -63,14 +81,14 @@ The questions, pictures and music were made with Claude (AI). The questions have
 
 Every build runs:
 
-- **Rules** (14 tests): scoring, difficulty by age, equal question counts, ties and sudden death, saving and restoring, and checks on the real question packs.
-- **Remote control** (9 tests) on a simulated 960×540 TV: whole games with 2, 3, 4 and 8 players (ages 4 to 99), all three lengths, with and without timers and with larger text; adding players, settings and player pages; pause, save and continue; time running out.
+- **Rules** (26 tests): scoring, difficulty by age, equal question counts, ties and sudden death, every game mode and wheel challenge, achievements and history, saving and restoring, and checks on the real question packs.
+- **Remote control** (15 tests) on a simulated 960×540 TV: whole games in all four modes and three lengths with 2 to 8 players (ages 4 to 99); every wheel challenge; the Hall of Fame, titles and locked pictures; adding players, settings and player pages; pause, save and continue; time running out.
 
 **Not tested:** anything on a real TV. The presenter's voice, how the sound and music actually come across, speed on the Thomson box and the minified release APK still need trying on the television.
 
-## Not built yet
+## Still to do
 
-Quickfire, Last Brain Standing and Total Chaos modes, the mystery wheel, a statistics screen, achievements, rivalries and a Hall of Fame.
+Tuning from real play on the TV, and more question packs.
 
 ## Licences
 

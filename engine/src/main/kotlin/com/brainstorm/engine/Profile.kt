@@ -11,7 +11,12 @@ data class Profile(
     val offset: Double = 0.0,
     val categoryOffsets: Map<String, Double> = emptyMap(),
     val stats: ProfileStats = ProfileStats(),
-)
+    /** Achievement ids, and the one chosen to show under their name. */
+    val achievements: Set<String> = emptySet(),
+    val title: String? = null,
+) {
+    val worn: Achievement? get() = title?.takeIf { it in achievements }?.let { Achievement.byId(it) }
+}
 
 data class ProfileStats(
     val gamesPlayed: Int = 0,
@@ -22,6 +27,8 @@ data class ProfileStats(
     val longestStreak: Int = 0,
     val categoryCorrect: Map<String, Int> = emptyMap(),
     val categoryAnswered: Map<String, Int> = emptyMap(),
+    val perfectRounds: Int = 0,
+    val fastestMs: Long? = null,
 ) {
     val accuracy: Int get() = if (answered == 0) 0 else correct * 100 / answered
     val winRate: Int get() = if (gamesPlayed == 0) 0 else gamesWon * 100 / gamesPlayed
@@ -58,5 +65,7 @@ fun Profile.record(c: Contestant, finished: Boolean, won: Boolean): Profile = co
         longestStreak = maxOf(stats.longestStreak, c.longestStreak),
         categoryCorrect = add(stats.categoryCorrect, c.categoryCorrect),
         categoryAnswered = add(stats.categoryAnswered, c.categoryAnswered),
+        perfectRounds = stats.perfectRounds + c.perfectRounds,
+        fastestMs = listOfNotNull(stats.fastestMs, c.fastestMs).minOrNull(),
     ),
 )

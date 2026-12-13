@@ -15,12 +15,18 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.brainstorm.engine.Achievement
 import com.brainstorm.engine.GameLength
 import com.brainstorm.engine.GameMode
 import com.brainstorm.engine.Plan
@@ -42,6 +48,7 @@ fun HomeScreen(model: AppModel) {
                     Spacer(Modifier.height(16.dp))
                     Txt("👑 Reigning champion: $it", 16.sp, Soft)
                 }
+                latestHonour(model)?.let { Txt(it, 14.sp, Soft) }
             }
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 val wide = Modifier.width(320.dp)
@@ -49,11 +56,21 @@ fun HomeScreen(model: AppModel) {
                 BigButton("Play Brainstorm", { model.play(GameMode.CLASSIC) }, wide, focus = if (canContinue) null else first, size = 24.sp)
                 BigButton("Quick play", { model.play(GameMode.QUICKFIRE) }, wide)
                 BigButton("Game modes", model::openModes, wide)
+                BigButton("Hall of Fame", model::openHall, wide)
                 BigButton("Players", model::openPlayers, wide)
                 BigButton("Settings", model::openOptions, wide)
             }
         }
     }
+}
+
+/** The most recently earned achievement, for the home screen. */
+private fun latestHonour(model: AppModel): String? {
+    val record = model.records.firstOrNull { it.earned.isNotEmpty() } ?: return null
+    val (id, what) = record.earned.last()
+    val name = model.profile(id)?.name ?: return null
+    val achievement = Achievement.byId(what) ?: return null
+    return "${achievement.emoji} $name earned ${achievement.title}"
 }
 
 internal val FontWeightBold = androidx.compose.ui.text.font.FontWeight.Bold
@@ -129,7 +146,7 @@ fun SeatsScreen(model: AppModel, seats: Screen.Seats) {
                         val focus = if (rowIndex == 0 && index == 0) first else null
                         val profile = id?.let { model.profile(it) }
                         TvButton(
-                            { if (profile != null) model.seat(profile.id) else model.newPlayer(true, Avatars.size, PlayerColours.size) },
+                            { if (profile != null) model.seat(profile.id) else model.newPlayer(true, FREE_AVATARS, PlayerColours.size) },
                             Modifier.size(150.dp, 132.dp),
                             focus = focus,
                         ) { focused ->
@@ -251,19 +268,29 @@ private fun PictureStep(model: AppModel, draft: Draft) {
     val first = rememberFirstFocus("editor-picture")
     Title("Pick a picture and a colour", 34.sp)
     Spacer(Modifier.height(14.dp))
-    Avatars.indices.chunked(7).forEach { row ->
-        Row(Modifier.padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+    val earned = draft.id?.let { model.profile(it) }?.achievements.orEmpty()
+    var hint by remember { mutableStateOf("") }
+    Avatars.indices.chunked(9).forEach { row ->
+        Row(Modifier.padding(vertical = 3.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             for (index in row) {
+                val open = avatarUnlocked(index, earned)
                 TvButton(
-                    { model.change(model.draft.copy(avatar = index)) },
-                    Modifier.size(82.dp),
+                    {
+                        if (open) model.change(model.draft.copy(avatar = index))
+                        hint = if (open) "" else avatarHint(index)
+                    },
+                    Modifier.size(74.dp),
                     focus = if (index == draft.avatar) first else null,
-                    radius = 41.dp,
+                    radius = 37.dp,
                     fill = if (index == draft.avatar) Gold else MenuLook.panel,
-                ) { Avatar(index, draft.colour, 70.dp) }
+                ) {
+                    Avatar(index, draft.colour, 62.dp, if (open) Modifier else Modifier.alpha(0.3f))
+                    if (!open) Txt("🔒", 22.sp)
+                }
             }
         }
     }
+    Txt(hint.ifEmpty { "Locked pictures are earned by playing." }, 14.sp, if (hint.isEmpty()) Soft else Gold)
     Spacer(Modifier.height(12.dp))
     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         PlayerColours.forEachIndexed { index, colour ->

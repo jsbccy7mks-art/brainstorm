@@ -1,3 +1,13 @@
+## 0.2.0
+
+- Three new ways to play: Quickfire, Last Brain Standing and Total Chaos.
+- The mystery wheel, with eleven challenges including memory, hidden pictures and Closest Wins.
+- Hall of Fame: past games, family records, rivalries and 14 achievements.
+- Titles to wear and four pictures to unlock.
+- Fuller player pages, with subjects and recent results.
+- 360 new written questions, plus puzzles the game makes up.
+- Saved players and games carry over from 0.1.0.
+
 ## 0.1.0 (first version)
 
 - Five-round Classic game for 2 to 8 players sharing one remote: Brain Power, Lightning Round, Picture This, Your Choice and The Final Storm.

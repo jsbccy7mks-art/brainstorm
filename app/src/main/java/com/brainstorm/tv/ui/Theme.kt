@@ -42,6 +42,8 @@ val PlayerColours = listOf(
 
 val Avatars = listOf(
     "fox", "cat", "panda", "lion", "owl", "penguin", "frog", "octopus", "robot", "alien", "astronaut", "unicorn", "dragon",
+    // Earned by playing; see Unlocks.kt.
+    "tiger", "wizard", "ghost", "knight",
 )
 
 /** Accessibility and motion choices, available to every screen. */

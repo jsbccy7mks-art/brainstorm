@@ -18,6 +18,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.brainstorm.engine.Achievement
 import com.brainstorm.engine.AgeBand
 import com.brainstorm.engine.Category
 import com.brainstorm.engine.TimerMode
@@ -44,7 +45,7 @@ fun PlayersScreen(model: AppModel) {
                     row.forEachIndexed { index, id ->
                         val profile = id?.let { model.profile(it) }
                         TvButton(
-                            { if (profile != null) model.openPlayer(profile.id) else model.newPlayer(false, Avatars.size, PlayerColours.size) },
+                            { if (profile != null) model.openPlayer(profile.id) else model.newPlayer(false, FREE_AVATARS, PlayerColours.size) },
                             Modifier.size(150.dp, 132.dp),
                             focus = if (rowIndex == 0 && index == 0) first else null,
                         ) { focused ->
@@ -67,9 +68,9 @@ fun PlayersScreen(model: AppModel) {
 
 @Composable
 private fun Figure(label: String, value: String) {
-    Row(Modifier.width(420.dp).padding(vertical = 3.dp)) {
-        Txt(label, 17.sp, Soft, Modifier.weight(1f))
-        Txt(value, 17.sp, White, weight = FontWeightBold)
+    Row(Modifier.width(360.dp).padding(vertical = 2.dp)) {
+        Txt(label, 15.sp, Soft, Modifier.weight(1f))
+        Txt(value, 15.sp, White, weight = FontWeightBold, lines = 1)
     }
 }
 
@@ -78,28 +79,49 @@ fun PlayerDetailScreen(model: AppModel, id: String) {
     val first = rememberFirstFocus("player-$id")
     val profile = model.profile(id) ?: return
     val s = profile.stats
+    val recent = model.records.mapNotNull { r -> r.results.firstOrNull { it.profileId == id } }.take(6)
+    val subjects = s.categoryAnswered.entries.sortedByDescending { it.value }.take(6)
+        .mapNotNull { (key, asked) -> Category.byId(key)?.let { Triple(it, s.categoryCorrect[key] ?: 0, asked) } }
     Page {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-            Avatar(profile.avatar, profile.colour, 80.dp)
+            Avatar(profile.avatar, profile.colour, 72.dp)
             Column {
-                Title(profile.name, 40.sp)
-                Txt("Age ${profile.age}", 16.sp, Soft)
+                Title(profile.name, 34.sp)
+                val worn = profile.worn?.let { "  ·  ${it.emoji} ${it.title}" }.orEmpty()
+                Txt("Age ${profile.age}$worn", 15.sp, Soft)
+                Txt("${profile.achievements.size} of ${Achievement.entries.size} achievements", 13.sp, Gold)
+            }
+        }
+        Spacer(Modifier.height(12.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(48.dp)) {
+            Column {
+                Figure("Games played", "${s.gamesPlayed}")
+                Figure("Games won", "${s.gamesWon} (${s.winRate}%)")
+                Figure("Highest score", s.highScore.points())
+                Figure("Questions answered", "${s.answered}")
+                Figure("Answered correctly", "${s.accuracy}%")
+                Figure("Longest streak", "${s.longestStreak}")
+                Figure("Strongest subject", s.strongest?.title ?: "Not known yet")
+                Figure("Most played subject", s.favourite?.title ?: "Not known yet")
+            }
+            Column(Modifier.width(360.dp)) {
+                Txt("By subject", 15.sp, White, weight = FontWeightBold)
+                if (subjects.isEmpty()) Txt("Play a game to see this.", 14.sp, Soft)
+                for ((category, right, asked) in subjects) Figure("${category.emoji} ${category.title}", "$right of $asked")
+                Spacer(Modifier.height(8.dp))
+                Txt("Last games", 15.sp, White, weight = FontWeightBold)
+                Txt(
+                    if (recent.isEmpty()) "None yet." else recent.joinToString("   ") { ordinal(it.rank) },
+                    15.sp, Gold, lines = 1,
+                )
             }
         }
         Spacer(Modifier.height(16.dp))
-        Figure("Games played", "${s.gamesPlayed}")
-        Figure("Games won", "${s.gamesWon} (${s.winRate}%)")
-        Figure("Highest score", s.highScore.points())
-        Figure("Questions answered", "${s.answered}")
-        Figure("Answered correctly", "${s.accuracy}%")
-        Figure("Longest streak", "${s.longestStreak}")
-        Figure("Strongest subject", s.strongest?.title ?: "Not known yet")
-        Figure("Most played subject", s.favourite?.title ?: "Not known yet")
-        Spacer(Modifier.height(20.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             BigButton("Change", { model.editPlayer(id) }, focus = first)
+            if (profile.achievements.isNotEmpty()) BigButton("Change title", { model.nextTitle(id) })
             BigButton("Reset scores", {
-                model.confirm("Reset ${profile.name}'s scores?", "Their games, figures and question history will be cleared.", "Reset") {
+                model.confirm("Reset ${profile.name}'s scores?", "Their games, figures, achievements and question history will be cleared.", "Reset") {
                     model.resetPlayer(id)
                 }
             })

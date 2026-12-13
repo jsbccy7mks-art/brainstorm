@@ -3,6 +3,7 @@ package com.brainstorm.tv.data
 import android.content.Context
 import android.util.Log
 import com.brainstorm.engine.Challenges
+import com.brainstorm.engine.GameRecord
 import com.brainstorm.engine.GameState
 import com.brainstorm.engine.Json
 import com.brainstorm.engine.Persist
@@ -62,6 +63,16 @@ class Store(context: Context) {
     }
 
     fun saveProfiles(profiles: List<Profile>) = write("profiles.json", Persist.profiles(profiles))
+
+    fun records(): List<GameRecord> {
+        val text = read("records.json") ?: return emptyList()
+        return runCatching { Persist.readRecords(text) }.getOrElse {
+            write("records.bad", text)
+            emptyList()
+        }
+    }
+
+    fun saveRecords(records: List<GameRecord>) = write("records.json", Persist.records(records))
 
     fun game(): GameState? = read("game.json")?.let { Persist.readGame(it) }
 

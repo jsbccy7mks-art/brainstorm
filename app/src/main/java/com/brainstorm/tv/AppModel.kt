@@ -8,6 +8,7 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
+import com.brainstorm.engine.Achievement
 import com.brainstorm.engine.Category
 import com.brainstorm.engine.Challenge
 import com.brainstorm.engine.GameMode
@@ -27,6 +28,9 @@ import com.brainstorm.engine.Scoring
 import com.brainstorm.engine.record
 import com.brainstorm.engine.rankOf
 import com.brainstorm.engine.standings
+import com.brainstorm.engine.deserved
+import com.brainstorm.engine.toRecord
+import com.brainstorm.engine.without
 import com.brainstorm.tv.audio.Audio
 import com.brainstorm.tv.audio.Lines
 import com.brainstorm.tv.audio.Music
@@ -36,6 +40,7 @@ import com.brainstorm.tv.data.Narration
 import com.brainstorm.tv.data.Settings
 import com.brainstorm.tv.data.SettingsStore
 import com.brainstorm.tv.data.Store
+import com.brainstorm.tv.ui.avatarUnlocked
 import java.util.Calendar
 import java.util.UUID
 
@@ -49,6 +54,7 @@ sealed interface Screen {
     data object Players : Screen
     data class PlayerDetail(val id: String) : Screen
     data object Options : Screen
+    data object Hall : Screen
     data object About : Screen
     class Confirm(val title: String, val message: String, val yes: String, val action: () -> Unit) : Screen
     data object Game : Screen
@@ -85,6 +91,12 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     var settings by mutableStateOf(settingsStore.load())
         private set
     var profiles by mutableStateOf(store.profiles())
+        private set
+    /** Finished games, newest first. */
+    var records by mutableStateOf(store.records())
+        private set
+    /** What was earned in the game that has just finished: who, and what. */
+    var newHonours by mutableStateOf(emptyList<Pair<String, List<Achievement>>>())
         private set
     var lastChampion by mutableStateOf(settingsStore.lastChampion)
         private set
@@ -188,6 +200,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     fun openPlayer(id: String) = go(Screen.PlayerDetail(id))
     fun openOptions() = go(Screen.Options)
     fun openModes() = go(Screen.Modes)
+    fun openHall() = go(Screen.Hall)
     fun openAbout() = go(Screen.About)
 
     /** Asks before doing something that cannot be undone. */
@@ -563,10 +576,30 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         if (recorded) return
         recorded = true
         remember(g, finished = true)
+        honour(g)
         lastChampion = winners(g).joinToString(" & ")
         settingsStore.lastChampion = lastChampion
         store.clearGame()
         savedGame = null
+    }
+
+    /** Hands out achievements and adds the game to the history. */
+    private fun honour(g: GameState) {
+        val earned = ArrayList<Pair<String, List<Achievement>>>()
+        val pairs = ArrayList<Pair<String, String>>()
+        profiles = profiles.map { profile ->
+            val index = g.players.indexOfFirst { it.profileId == profile.id }
+            if (index < 0) return@map profile
+            val fresh = g.deserved(index, profile.stats).filter { it.id !in profile.achievements }
+            if (fresh.isEmpty()) return@map profile
+            earned.add(profile.name to fresh)
+            fresh.forEach { pairs.add(profile.id to it.id) }
+            profile.copy(achievements = profile.achievements + fresh.map { it.id })
+        }
+        store.saveProfiles(profiles)
+        newHonours = earned
+        records = (listOf(g.toRecord(System.currentTimeMillis(), pairs)) + records).take(MAX_RECORDS)
+        store.saveRecords(records)
     }
 
     private fun musicFor(g: GameState): Music = when (g.phase) {
@@ -718,14 +751,43 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         store.saveProfiles(profiles)
         history.remove(id)
         store.saveHistory(history)
+        forgetRecords(id)
         // Leave the player's page, which no longer has anyone to show.
         if ((screen as? Screen.PlayerDetail)?.id == id) pop()
     }
 
     fun resetPlayer(id: String) {
         profiles = profiles.map {
-            if (it.id == id) it.copy(stats = ProfileStats(), offset = 0.0, categoryOffsets = emptyMap()) else it
+            if (it.id != id) it else it.copy(
+                stats = ProfileStats(), offset = 0.0, categoryOffsets = emptyMap(), achievements = emptySet(),
+                title = null,
+                // A picture that had to be earned goes back with the achievements.
+                avatar = if (avatarUnlocked(it.avatar, emptySet())) it.avatar else 0,
+            )
         }
+        store.saveProfiles(profiles)
+        history.remove(id)
+        store.saveHistory(history)
+        forgetRecords(id)
+    }
+
+    private fun forgetRecords(id: String) {
+        records = records.without(id)
+        store.saveRecords(records)
+    }
+
+    /** Wipes the Hall of Fame. Players keep their own figures and achievements. */
+    fun clearGames() {
+        records = emptyList()
+        store.saveRecords(records)
+    }
+
+    /** Moves on to the next title the player has earned, or to none. */
+    fun nextTitle(id: String) {
+        val p = profile(id) ?: return
+        val choices: List<String?> = listOf<String?>(null) + Achievement.entries.map { it.id }.filter { it in p.achievements }
+        val next = choices[(choices.indexOf(p.title).coerceAtLeast(0) + 1) % choices.size]
+        profiles = profiles.map { if (it.id == id) it.copy(title = next) else it }
         store.saveProfiles(profiles)
     }
 
@@ -777,5 +839,6 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         const val MIN_AGE = 4
         const val MAX_AGE = 99
         const val MAX_GUESS = 199
+        const val MAX_RECORDS = 200
     }
 }

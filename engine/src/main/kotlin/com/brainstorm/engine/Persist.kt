@@ -21,10 +21,12 @@ object Persist {
             mapOf(
                 "id" to p.id, "name" to p.name, "age" to p.age, "avatar" to p.avatar, "colour" to p.colour,
                 "offset" to p.offset, "categoryOffsets" to p.categoryOffsets,
+                "achievements" to p.achievements.toList(), "title" to p.title,
                 "stats" to mapOf(
                     "gamesPlayed" to s.gamesPlayed, "gamesWon" to s.gamesWon, "highScore" to s.highScore,
                     "correct" to s.correct, "answered" to s.answered, "longestStreak" to s.longestStreak,
                     "categoryCorrect" to s.categoryCorrect, "categoryAnswered" to s.categoryAnswered,
+                    "perfectRounds" to s.perfectRounds, "fastestMs" to s.fastestMs,
                 ),
             )
         }
@@ -39,9 +41,45 @@ object Persist {
             stats = ProfileStats(
                 s.int("gamesPlayed"), s.int("gamesWon"), s.int("highScore"), s.int("correct"), s.int("answered"),
                 s.int("longestStreak"), s.intMap("categoryCorrect"), s.intMap("categoryAnswered"),
+                s.int("perfectRounds"), (s["fastestMs"] as? Number)?.toLong(),
             ),
+            achievements = m.texts("achievements").toSet(), title = m["title"] as? String,
         )
     }.filter { it.id.isNotEmpty() }
+
+    fun records(records: List<GameRecord>): String = Json.write(
+        records.map { r ->
+            mapOf(
+                "time" to r.time, "mode" to r.mode.name, "length" to r.length.name,
+                "results" to r.results.map {
+                    mapOf(
+                        "id" to it.profileId, "name" to it.name, "score" to it.score, "rank" to it.rank,
+                        "correct" to it.correct, "answered" to it.answered,
+                    )
+                },
+                "earned" to r.earned.map { listOf(it.first, it.second) },
+            )
+        }
+    )
+
+    fun readRecords(text: String): List<GameRecord> = Json.read(text).list().mapNotNull { item ->
+        val m = item.map()
+        val mode = GameMode.entries.firstOrNull { it.name == m.text("mode") } ?: return@mapNotNull null
+        val length = GameLength.entries.firstOrNull { it.name == m.text("length") } ?: return@mapNotNull null
+        GameRecord(
+            m.long("time"), mode, length,
+            m["results"].list().map { result ->
+                val r = result.map()
+                Result(r.text("id"), r.text("name"), r.int("score"), r.int("rank", 1), r.int("correct"), r.int("answered"))
+            },
+            m["earned"].list().mapNotNull { pair ->
+                val two = pair.list()
+                val id = two.getOrNull(0) as? String
+                val what = two.getOrNull(1) as? String
+                if (id == null || what == null) null else id to what
+            },
+        )
+    }
 
     fun game(s: GameState): String = Json.write(
         mapOf(

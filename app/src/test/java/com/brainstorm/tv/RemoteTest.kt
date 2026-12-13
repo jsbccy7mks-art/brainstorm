@@ -9,6 +9,7 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isFocused
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.lifecycle.Lifecycle
+import com.brainstorm.engine.Achievement
 import com.brainstorm.engine.Challenge
 import com.brainstorm.engine.GameMode
 import com.brainstorm.engine.GameLength
@@ -147,6 +148,8 @@ class RemoteTest {
             pass(500)
             assertTrue("The wheel never stopped", ++waits < 20)
         }
+        // Like every new screen, the stopped wheel ignores OK for a moment.
+        if (waits > 0) pass(700)
         val g = model.game!!
         val before = where()
         assertSelected(before)
@@ -195,6 +198,9 @@ class RemoteTest {
         assertEquals(players, model.profiles.count { it.stats.gamesPlayed == 1 })
         assertTrue(model.profiles.any { it.stats.gamesWon == 1 })
         assertNull("A finished game must not offer to continue", model.savedGame)
+        assertEquals("the game is in the history", players, model.records.first().results.size)
+        assertTrue("everyone has finished a game", model.profiles.all { Achievement.CONTESTANT.id in it.achievements })
+        assertEquals(players, model.newHonours.size)
     }
 
     @Test
@@ -516,6 +522,79 @@ class RemoteTest {
             assertEquals(challenge, model.game!!.round.challenge)
         }
         assertEquals(Challenge.entries.toSet(), played)
+    }
+
+    @Test
+    fun hallOfFameTitlesAndHistory() {
+        begin()
+        val ids = addPlayers(30, 35)
+        rule.runOnUiThread { model.startGame(ids, GameLength.QUICK) }
+        pass(800)
+        playToTheEnd("hall")
+        pass(4500)
+        ok()
+        assertEquals(Finale.FIGURES, model.finale)
+        picture("hall-results")
+        moveTo("Hall of Fame", ::right, 5)
+        ok()
+        assertEquals(Screen.Hall, model.screen)
+        picture("hall-past")
+        assertOn("Past games")
+        for ((tab, shot) in listOf("Family records" to "records", "Rivalries" to "rivalries", "Achievements" to "achievements")) {
+            moveTo(tab, ::right, 2)
+            ok()
+            assertSelected(tab)
+            picture("hall-$shot")
+        }
+        back()
+        assertEquals(Screen.Game, model.screen)
+        assertSelected("the results again")
+        moveTo("Home", ::right, 6)
+        ok()
+        picture("hall-home")
+
+        moveTo("Players", ::down, 6)
+        ok()
+        ok()
+        assertOn("Change")
+        moveTo("Change title", ::right, 2)
+        ok()
+        assertNotNull(model.profiles.first().worn)
+        picture("hall-player")
+
+        back(); back()
+        moveTo("Hall of Fame", ::up, 6)
+        ok()
+        down()
+        moveTo("Clear game history", ::right, 3)
+        ok()
+        assertOn("No, go back")
+        right()
+        ok()
+        assertEquals(Screen.Hall, model.screen)
+        assertTrue(model.records.isEmpty())
+        assertSelected("the empty hall")
+        picture("hall-empty")
+
+        rule.runOnUiThread { model.startGame(ids, GameLength.QUICK) }
+        pass(800)
+        picture("hall-contestants-with-title")
+    }
+
+    @Test
+    fun lockedPicturesCannotBePicked() {
+        begin()
+        addPlayers(30, 35)
+        rule.runOnUiThread { model.editPlayer(model.profiles.first().id) }
+        pass(700)
+        rule.runOnUiThread { model.change(model.draft.copy(step = 2)) }
+        pass(700)
+        val before = model.draft.avatar
+        down()
+        moveTo("🔒", ::right, 9)
+        ok()
+        assertEquals("a locked picture was picked", before, model.draft.avatar)
+        picture("menu-picture-locked")
     }
 
     @Test

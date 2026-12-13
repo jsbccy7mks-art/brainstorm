@@ -56,6 +56,7 @@ fun ContestantsScreen(model: AppModel) {
                     ) {
                         Avatar(p.avatar, p.colour, 84.dp)
                         Txt(p.name, 22.sp, White, weight = FontWeightBold, lines = 1)
+                        model.profile(p.profileId)?.worn?.let { Txt("${it.emoji} ${it.title}", 13.sp, Gold, lines = 1) }
                     }
                 }
             }
@@ -113,6 +114,7 @@ fun HandoverScreen(model: AppModel) {
         Spacer(Modifier.height(10.dp))
         Title("It's ${p.name}'s turn!", 56.sp, White, Modifier.testTag("handover"))
         val secret = if (g.challenge == Challenge.CLOSEST) " Everyone else, no peeking!" else ""
+        model.profile(p.profileId)?.worn?.let { Txt("${it.emoji} ${it.title}", 16.sp, Gold, weight = FontWeightBold) }
         Txt("Pass the remote to ${p.name}.$secret", 22.sp, Soft, weight = FontWeightBold)
         Spacer(Modifier.height(16.dp))
         val rank = g.rankOf(g.currentIndex)

@@ -143,7 +143,7 @@ private fun Winner(model: AppModel) {
                             verticalArrangement = Arrangement.Center,
                         ) {
                             Title(ordinal(standing.rank), 26.sp, Ink)
-                            Title(if (g.survival) hearts(p.lives) else p.score.points(), 20.sp, Ink)
+                            Title(if (g.survival && p.lives > 0) hearts(p.lives) else p.score.points(), 20.sp, Ink)
                         }
                     }
                 }
@@ -200,11 +200,21 @@ private fun Figures(model: AppModel) {
                 }
             }
         }
-        Spacer(Modifier.height(16.dp))
+        if (model.newHonours.isNotEmpty()) {
+            Spacer(Modifier.height(8.dp))
+            val line = model.newHonours.joinToString("   ·   ") { (name, earned) ->
+                "$name: " + earned.joinToString(", ") { "${it.emoji} ${it.title}" }
+            }
+            Txt(
+                "New achievements!  $line", 14.sp, Gold, Modifier.width(860.dp).testTag("honours"),
+                weight = FontWeightBold, align = TextAlign.Center, lines = 2,
+            )
+        }
+        Spacer(Modifier.height(12.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             BigButton("Play again", model::playAgain, focus = first, accent = Gold, size = 18.sp)
-            val label = if (model.hasLengths(g.setup.mode)) "Change game length" else "Change game"
-            BigButton(label, model::changeGame, size = 18.sp)
+            BigButton("Change game", model::changeGame, size = 18.sp)
+            BigButton("Hall of Fame", model::openHall, size = 18.sp)
             BigButton("Back to winner", model::backToWinner, size = 18.sp)
             BigButton("Home", model::home, size = 18.sp)
         }
