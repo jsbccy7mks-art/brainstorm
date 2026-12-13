@@ -24,9 +24,13 @@ class Store(context: Context) {
     }.getOrNull()
 
     /** Written beside the real file and then swapped in, so a power cut never leaves half a file. */
-    private fun write(name: String, text: String?) {
+    private fun write(name: String, text: String?) = writeLater(name) { text }
+
+    /** [content] is put together away from the screen, for the files that grow large. */
+    private fun writeLater(name: String, content: () -> String?) {
         writer.execute {
             runCatching {
+                val text = content()
                 val target = File(dir, name)
                 if (text == null) {
                     target.delete()
@@ -96,6 +100,6 @@ class Store(context: Context) {
 
     fun saveHistory(history: Map<String, Map<String, Long>>) {
         val copy = history.mapValues { HashMap(it.value) }
-        write("history.json", Json.write(copy))
+        writeLater("history.json") { Json.write(copy) }
     }
 }

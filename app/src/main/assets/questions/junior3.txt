@@ -1,0 +1,106 @@
+!pack junior-c
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ history 1
+1|Who lived in castles and wore armour?|Knights|Astronauts;Pirates;Cowboys|They served kings and lords.
+1|Which creatures lived millions of years ago and are now gone?|Dinosaurs|Dragons;Unicorns;Griffins|We learn about them from fossils.
+1|What did Vikings travel in?|Longships|Submarines;Canoes only;Hot-air balloons|They had sails and oars.
+1|Who wore a crown and ruled a country?|A king or queen|A baker;A sailor;A farmer|The crown shows their rank.
+2|Which dinosaur had three horns on its head?|Triceratops|Stegosaurus;T. rex;Diplodocus|Tri means three.
+2|Which dinosaur had plates along its back?|Stegosaurus|Triceratops;Velociraptor;T. rex|It also had a spiky tail.
+2|What are the preserved remains of ancient life called?|Fossils|Statues;Crystals;Pebbles|Often found in rock.
+2|What did pirates often search for?|Treasure|Homework;Snow;Trains|At least in stories.
+2|Which people built the pyramids?|Egyptians|Vikings;Tudors;Victorians|Thousands of years ago.
+2|Which people had gladiators?|Romans|Vikings;Aztecs;Victorians|They fought in arenas.
+3|Where did the Vikings mainly come from?|Scandinavia|Africa;Australia;South America|Norway, Denmark and Sweden.
+3|What were ancient Egyptian rulers called?|Pharaohs|Emperors;Sultans;Tsars|Tutankhamun was one.
+@ tech 1
+1|What do you use to talk to someone far away?|Telephone|Toaster;Kettle;Hammer|Phones carry voices.
+1|What do you use to move the pointer on a computer?|Mouse|Cat;Spoon;Remote plug|Or a trackpad.
+1|What shows the picture on a computer?|Screen|Speaker;Keyboard;Cable|Also called a monitor.
+1|What makes the sound come out of a TV?|Speaker|Screen;Button;Stand|Speakers make the air vibrate.
+2|What do you press to change the TV channel?|Remote control|Doorbell;Light switch;Zip|Batteries go inside.
+2|What should you do if something online upsets you?|Tell a grown-up|Keep it secret;Reply angrily;Share it|A trusted adult can help.
+2|Which of these should you keep private online?|Your address|Your favourite colour;A joke;A drawing of a cat|Only share it with people you trust.
+3|What do we call a machine that can follow instructions?|Robot|Puppet;Statue;Kite|Some help build cars.
+@ science 1
+1|What do we call water that falls as white flakes?|Snow|Hail;Fog;Dew|Each flake has six sides.
+1|What do we call water falling in small balls of ice?|Hail|Snow;Mist;Frost|It can sting.
+1|What do you see in a flash during a storm?|Lightning|A rainbow;A comet;Dew|Thunder follows.
+1|Which of these will float in water?|A cork|A coin;A stone;A key|Cork is very light for its size.
+1|Which of these will sink in water?|A stone|A feather;A leaf;A rubber duck|Stones are dense.
+1|What does a plant grow from?|Seed|Pebble;Button;Shell|Give it water and warmth.
+1|Which part of a tree is covered in bark?|Trunk|Leaf;Flower;Fruit|Bark protects the tree.
+1|What do we breathe in?|Air|Water;Sand;Smoke|It has oxygen in it.
+2|What do we call rain, snow and hail together?|Precipitation|Evaporation;Condensation;Pollution|All water falling from clouds.
+2|What do we see when light bounces off a mirror?|A reflection|A shadow;A rainbow;An echo|Mirrors reflect light.
+2|What is made when something blocks light?|A shadow|A reflection;An echo;A spark|It is longer in the evening.
+2|What do we call a sound bouncing back to you?|An echo|A shadow;A reflection;A hum|Try shouting in a tunnel.
+2|Which material can you see through clearly?|Glass|Wood;Metal;Brick|It is transparent.
+2|Which of these is made from trees?|Paper|Glass;Steel;Plastic|Wood is turned into pulp.
+3|What are baby teeth replaced by?|Adult teeth|No teeth;Gums only;Horns|Adults usually have 32.
+3|Which food group helps build muscles?|Protein|Sugar;Water;Salt|Beans, eggs, fish and meat have it.
+3|What do we call animals with backbones?|Vertebrates|Invertebrates;Insects;Molluscs|Fish, birds and mammals.
+@ geography 1
+1|What do we call a picture of the world from above?|A map|A menu;A poem;A list|Maps help us find the way.
+1|What is a round model of the Earth called?|Globe|Balloon;Marble;Dome|Spin it to see the countries.
+1|What do we call a very tall hill?|Mountain|Valley;Plain;Pond|Some have snow on top.
+1|What do we call water flowing to the sea?|River|Lake;Pond;Puddle|It starts at a source.
+1|What do we call the land next to the sea?|Coast|Desert;Valley;Forest|Beaches are on the coast.
+1|Which way is opposite to north?|South|East;West;Up|North and south are opposites.
+1|Which way does the sun rise?|East|West;North;South|It sets in the west.
+2|What do people in France mostly speak?|French|Spanish;German;Italian|Bonjour!
+2|What do people in Spain mostly speak?|Spanish|French;Portuguese;Greek|Hola!
+2|Which country's flag is white with a red circle?|Japan|China;Canada;Turkey|It stands for the Sun.
+2|In which country is the city of Sydney?|Australia|England;Canada;USA|It has a famous opera house.
+2|In which city does the King have Buckingham Palace?|London|Edinburgh;Cardiff;Windsor|The flag flies when he is home.
+3|Which country is famous for windmills and tulips?|Netherlands|Spain;Egypt;Peru|Much of it is very flat.
+3|Which is the longest river in South America?|Amazon|Nile;Thames;Ganges|It carries more water than any other.
+@ general 1
+1|What do you call the place where you see lions and giraffes?|Zoo|Library;Bank;Cinema|Some are safari parks.
+1|Where do you go to watch a film on a big screen?|Cinema|Museum;Bakery;Chemist|Bring popcorn.
+1|Where can you see very old objects on show?|Museum|Garage;Butcher;Launderette|Some have dinosaur bones.
+1|Where do you go to post a parcel?|Post office|Fire station;School;Library|Stamps are sold there.
+1|Where do you go to buy medicine?|Chemist|Florist;Baker;Butcher|A pharmacist can give advice.
+1|Who do you visit to have your eyes tested?|Optician|Dentist;Vet;Plumber|You may get glasses.
+1|What do we call a house made of ice and snow?|Igloo|Tipi;Hut;Barn|Built by Arctic peoples.
+2|What do we call a person who designs buildings?|Architect|Author;Chef;Vet|Builders follow their plans.
+2|What do we call a person who studies the stars?|Astronomer|Astronaut;Chef;Archaeologist|Astronauts travel; astronomers look.
+2|Who digs up things from the past?|Archaeologist|Astronomer;Florist;Pilot|They use trowels and brushes.
+2|What is a group of musicians playing together called?|Orchestra|Team;Herd;Fleet|A conductor leads it.
+2|What is a group of ships called?|Fleet|Flock;Pack;Swarm|The navy has one.
+3|What do the letters RSPCA help to protect?|Animals|Trees;Buildings;Rivers|It is an animal welfare charity.
+@ maths 1
+1|What is 9 add 9?|18|16;17;19|Double nine.
+1|What is 50 take away 20?|30|20;40;70|Five tens take two tens.
+2|What is 3 times 8?|24|21;27;32|Three eights.
+2|What is 4 times 9?|36|32;40;45|Four nines.
+2|What is 63 divided by 7?|9|7;8;11|Seven nines are 63.
+2|How many corners does a cube have?|8|4;6;12|Four on top, four below.
+2|How many faces does a cube have?|6|4;8;12|Like a die.
+3|How many grams are in a kilogram?|1000|100;10;500|Kilo means a thousand.
+3|How many centimetres are in a metre?|100|10;1000;50|Centi means a hundredth.
+3|How many millilitres are in a litre?|1000|100;10;500|Milli means a thousandth.
+@ animals 1
+1|Which animal can turn its head nearly all the way round?|Owl|Dog;Horse;Frog|It has extra neck bones.
+2|What is a male deer with antlers called?|Stag|Ram;Bull;Boar|A female is a hind or doe.
+2|What is a male pig called?|Boar|Sow;Ram;Stag|A female is a sow.
+2|Which animal is known for its very good memory?|Elephant|Goldfish;Snail;Worm|They remember water holes for years.
+2|Which animal squirts ink to escape?|Octopus|Crab;Seal;Shark|The cloud hides it.
+2|What is a whale's nostril on top of its head called?|Blowhole|Gill;Snout;Trunk|Whales breathe air.
+2|What do fish use to breathe?|Gills|Lungs only;Noses;Fins|Gills take oxygen from water.
+3|Which animal is the slowest mammal, living in trees?|Sloth|Squirrel;Monkey;Lemur|It moves very little to save energy.
+3|What colour is a polar bear's skin under its fur?|Black|White;Pink;Grey|The dark skin soaks up warmth.
+@ food 1
+1|Which fruit has its seeds on the outside?|Strawberry|Apple;Orange;Grape|Each little dot holds a seed.
+1|Which vegetable can make you cry when you chop it?|Onion|Carrot;Potato;Pea|It releases a stinging gas.
+2|What is a dried grape called?|Raisin|Prune;Date;Fig|Sultanas are similar.
+2|Which drink is made by steeping leaves?|Tea|Milk;Squash;Lemonade|Leaves soak in hot water.
+3|Which fruit has a big stone in the middle?|Peach|Banana;Apple;Pear|Plums have stones too.
+@ sports 1
+1|What do you hit in a game of golf?|A small ball|A puck;A shuttlecock;A frisbee|It goes into a hole.
+1|What do you wear to skate on ice?|Ice skates|Flippers;Wellies;Slippers|They have metal blades.
+2|What is the sport of shooting arrows called?|Archery|Fencing;Angling;Rowing|Aim for the gold in the middle.
+2|What is the sport of catching fish called?|Angling|Archery;Sailing;Surfing|Using a rod and line.
+2|In which sport do two people fight with thin swords?|Fencing|Boxing;Judo;Archery|They wear masks.
+3|What do they hit in ice hockey?|A puck|A ball;A shuttlecock;A quoit|It is a flat rubber disc.

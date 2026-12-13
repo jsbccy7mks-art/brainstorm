@@ -202,6 +202,7 @@ fun OptionsScreen(model: AppModel) {
                     }
                 }, size = 16.sp)
                 BigButton("About and questions", model::openAbout, size = 16.sp)
+                BigButton("Check for updates", model::openUpdate, size = 16.sp)
             }
         }
     }
@@ -212,11 +213,11 @@ fun AboutScreen(model: AppModel) {
     val first = rememberFirstFocus("about")
     val context = LocalContext.current
     val version = runCatching { context.packageManager.getPackageInfo(context.packageName, 0).versionName }.getOrNull().orEmpty()
-    // Written questions only; the sums, patterns and other puzzles made up by rule are not counted.
+    // Written and collected questions only; the sums, patterns and other puzzles made up by rule are not counted.
     val all = model.bank.all.filter { it.pack != "made" }
     Page {
         Title("About Brainstorm", 34.sp)
-        Txt("Version $version  ·  ${all.size.points()} written questions, plus made-up puzzles  ·  nothing leaves this device", 16.sp, Gold)
+        Txt("Version $version  ·  ${all.size.points()} questions, plus made-up puzzles  ·  your players stay on this TV", 16.sp, Gold)
         Spacer(Modifier.height(12.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(40.dp)) {
             Column {
@@ -236,8 +237,9 @@ fun AboutScreen(model: AppModel) {
         }
         Spacer(Modifier.height(14.dp))
         Txt(
-            "Questions, artwork and music were made for Brainstorm with Claude (AI). Questions are written and reviewed, " +
-                "but not checked against outside sources. Fonts: Anton and Poppins (SIL Open Font Licence).",
+            "Artwork, music and most questions were made for Brainstorm with Claude (AI). Some questions come from the " +
+                "Open Trivia Database (opentdb.com, CC BY-SA 4.0), chosen and edited. Not every answer has been checked. " +
+                "Fonts: Anton and Poppins (SIL Open Font Licence).",
             13.sp, Soft, Modifier.width(720.dp), align = TextAlign.Center,
         )
         Spacer(Modifier.height(14.dp))

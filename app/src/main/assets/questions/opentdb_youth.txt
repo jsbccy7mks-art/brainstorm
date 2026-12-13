@@ -1,0 +1,100 @@
+!pack opentdb-youth
+!version 1
+!source Open Trivia Database (opentdb.com), CC BY-SA 4.0. Chosen and edited for Brainstorm.
+# Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+# no explanations
+@ animals 4
+2|By definition, where does an abyssopelagic animal live?|At the bottom of the ocean|In the desert;On top of a mountain;Inside a tree|
+2|How many teeth does an adult rabbit have?|28|30;26;24|
+2|What colour is the female blackbird?|Brown|Black;White;Yellow|
+2|What is the scientific name for modern day humans?|Homo Sapiens|Homo Ergaster;Homo Erectus;Homo Neanderthalensis|
+2|Which is the national animal of India?|Tiger|Lion;Horse;Camel|
+@ gaming 4
+2|How do you tame a horse in Minecraft?|By continually mounting it|By feeding it Wheat;By feeding it Sugar;By petting it|
+2|How many obsidian blocks are required to build a nether portal in Minecraft?|10|14;13;16|
+2|In Super Mario Bros., who informs Mario that the princess is in another castle?|Toad|Luigi;Yoshi;Bowser|
+2|Lanky, Funky, and Chunky are all characters featured in which series owned by Nintendo?|Donkey Kong|Mario;Kirby;Zelda|
+2|What company developed the Xbox line of video game consoles?|Microsoft|Sony;Toshiba;IBM|
+2|What type of Pokémon is Charizard?|Fire/Flying|Fire;Dragon;Fire/Dragon|
+2|What's the name of the main protagonist in the "Legend of Zelda" franchise?|Link|Mario;Zelda;Pit|
+2|Which company developed the free battle royale game Fortnite?|Epic Games|Valve;Ubisoft;Square Enix|
+2|Which of the following is NOT a Nintendo game console?|Dreamcast|SNES;Wii;Switch|
+2|Which water-type Pokémon starter was introduced in the 4th generation of the series?|Piplup|Totodile;Oshawott;Mudkip|
+@ geography 4
+2|About how many countries are there in the world?|200|100;300;500|
+2|Harvard University is located in which city?|Cambridge|Providence;New York;Washington D.C.|
+2|How many federal states does Germany have?|16|13;32;25|
+2|In which Indian city can the Taj Mahal be found?|Agra|Mumbai;Faridabad;Thane|
+2|On which continent does the Andes mountain range lie?|South America|Europe;Asia;Africa|
+2|The body of the Egyptian Sphinx was based on which animal?|Lion|Bull;Horse;Dog|
+2|Vatican City, the smallest country in the world, is fully enclosed by which country?|Italy|France;Spain;Germany|
+2|What country is the second largest in the world by area?|Canada|Russia;China;United States of America|
+2|What is the Polish city known to Germans as Danzig?|Gdańsk|Warsaw;Zakopane;Poznań|
+2|What is the largest country in the world?|Russia|Canada;China;United States|
+2|What is the name of the ocean that Hawaii is located in?|Pacific|Atlantic;Indian;Arctic|
+2|What is the official language of Costa Rica?|Spanish|English;Portuguese;Creole|
+2|Which European city is known as the "City of Light"?|Paris|Rome;London;Madrid|
+2|Which area of Eastern Europe is famous for its association with vampires?|Transylvania|Silesia;Macedonia;Slovakia|
+2|Which continent is considered the largest and most populous continent in the world?|Asia|Africa;Europe;North America|
+2|Which nation claims ownership of Antarctica?|No one, but there are claims.|United States of America;United Nations;Australia|
+2|Which of the following European languages is classified as a "language isolate?"|Basque|Galician;Maltese;Hungarian|
+2|Which of the following former Yugoslavian states is landlocked?|Serbia|Bosnia and Herzegovina;Montenegro;Croatia|
+2|Which of these African countries list "Spanish" as an official language?|Equatorial Guinea|Guinea;Cameroon;Angola|
+@ history 4
+2|According to legend, the ancient Greeks constructed a huge wooden model of which animal to gain entrance to Troy?|Horse|Goat;Elephant;Wolf|
+2|How many manned moon landings have there been?|6|1;3;7|
+2|In what year did the Great Northern War, between Russia and Sweden, end?|1721|1726;1727;1724|
+2|In which country was the Statue of Liberty built and exported to the United States of America?|France|Germany;Spain;England|
+2|King Henry VIII was the second monarch of which European royal house?|Tudor|York;Stuart;Lancaster|
+2|The RMS Titanic sunk during her maiden voyage from Southampton, England to which American city?|New York City|Boston;Philadelphia;Washington|
+2|These two countries held a commonwealth from the 16th to 18th century.|Poland and Lithuania|Hutu and Rwanda;North Korea and South Korea;Bangladesh and Bhutan|
+2|What is the historical name of Sri Lanka?|Ceylon|Myanmar;Colombo;Badulla|
+2|What was William Frederick Cody better known as?|Buffalo Bill|Billy the Kid;Wild Bill Hickok;Pawnee Bill|
+2|What was the official German currency until 2002?|Mark|Frank;Pound sterling;Reichtoken|
+2|When did the Battle of the Somme begin?|July 1st, 1916|August 1st, 1916;July 2nd, 1916;June 30th, 1916|
+2|When was Google founded?|September 4, 1998|October 9, 1997;December 12, 1989;Feburary 7th, 2000|
+2|Which of the following African countries was most successful in resisting colonization?|Ethiopia|Côte d'Ivoire;Congo;Namibia|
+2|Which of these landmarks is not included in the original 'Seven Wonders of the Ancient World'?|Great Wall of China|Great Pyramid of Giza;Colossus of Rhodes;Hanging Gardens of Babylon|
+2|Who led the Communist Revolution of Russia?|Vladimir Lenin|Joseph Stalin;Vladimir Putin;Mikhail Gorbachev|
+2|Who was the first prime minister of Canada?|John Macdonald|John Abbott;Alexander Mackenzie;Robert Borden|
+2|The Nike apparel and footwear brand takes its name from the Greek goddess of what?|Victory|Courage;Strength;Honor|
+2|Which of these mythological creatures is said to be half-man and half-horse?|Centaur|Minotaur;Pegasus;Gorgon|
+@ maths 4
+2|How many degrees make a full circle?|360|180;90;720|
+2|In Roman Numerals, what does XL equate to?|40|60;15;90|
+2|What is the name of a nine sided polygon?|Nonagon|Hexagon;Octagon;Heptagon|
+2|What's the square root of 49?|7|4;12;9|
+@ science 4
+2|About what percentage of the Earth's surface is water?|70%|30%;50%;90%|
+2|How many laws of thermodynamics are there?|Four|Three;Two;Five|
+2|How many planets are in our Solar System?|Eight|Nine;Seven;Ten|
+2|Stars consist mainly of hydrogen and which other gas?|Helium|Oxygen;Argon;Nitrogen|
+2|The medical term for the belly button is which of the following?|Umbilicus|Nevus;Nares;Paxillus|
+2|What did Gregory Mendel use to test genetic crossovers?|Peas|Cats;Flowers;Parrots|
+2|What is an example of a bacterial pathogen?|Cholera|Measles;AIDS;Ringworm|
+2|What is the chemical makeup of water?|H2O|C12H6O2;CO2;H|
+2|What is the largest planet in the Solar System?|Jupiter|Saturn;Earth;Mars|
+2|What is the standard SI unit for distance?|Metre|Angstrom;Foot;Fathom|
+2|What is the standard SI unit for time?|Second|Minute;Hour;Day|
+2|What name is given to all baby marsupials?|Joey|Calf;Pup;Cub|
+2|Which element has the chemical symbol 'Fe'?|Iron|Gold;Silver;Tin|
+2|Which noble gas has the lowest atomic number?|Helium|Neon;Argon;Krypton|
+2|Which of these Elements is a metalloid?|Antimony|Tin;Bromine;Rubidium|
+2|Who discovered the Law of Gravity?|Sir Isaac Newton|Galileo Galilei;Charles Darwin;Albert Einstein|
+@ screen 4
+2|In My Little Pony, what is the name of Applejack's younger sister?|Apple Bloom|Red Delicious;Apple Sweets;Apple Fritter|
+2|The song 'Little April Shower' features in which Disney cartoon film?|Bambi|Cinderella;Pinocchio;The Jungle Book|
+2|What was the first Disney movie to use CGI?|The Black Cauldron|Tron;Toy Story;Fantasia|
+2|Which of these cartoons had a character named Heinz Doofenshmirtz?|Phineas & Ferb|Ren & Stimpy;Ben 10;Batman: The Animated Series|
+2|Which of these is NOT a Disney cartoon character?|Daffy Duck|Donald Duck;Daisy Duck;Scrooge McDuck|
+2|Who voiced the Genie in Disney's "Aladdin"?|Robin Williams|Billy Crystal;Adam Sandler;Jim Carrey|
+@ tech 4
+2|HTML is what type of language?|Markup Language|Macro Language;Programming Language;Scripting Language|
+2|If you were to code software in this language you'd only be able to type 0's and 1's.|Binary|JavaScript;C++;Python|
+2|In computing, what does LAN stand for?|Local Area Network|Long Antenna Node;Light Access Node;Land Address Navigation|
+2|The C programming language was created by this American computer scientist.|Dennis Ritchie|Tim Berners Lee;al-Khwārizmī;Willis Ware|
+2|The programming language 'Swift' was created to replace what other programming language?|Objective-C|C#;Ruby;C++|
+2|What does the "MP" stand for in MP3?|Moving Picture|Music Player;Multi Pass;Micro Point|
+2|What is the commonly used keyboard shortcut for the 'Copy' function on Windows OS?|Ctrl + C|Ctrl + X;Alt + C;Alt + X|
+2|Which SQL keyword is used to fetch data from a database?|SELECT|INDEX;VALUES;EXEC|
+2|Which computer language would you associate Django framework with?|Python|C#;C++;Java|

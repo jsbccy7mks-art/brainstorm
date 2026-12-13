@@ -1,0 +1,66 @@
+!pack little-c
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ everyday 0
+1|What do you say when someone gives you a present?|Thank you|Goodbye;Ouch;Night night|Good manners.
+1|What do you say when you meet someone in the morning?|Good morning|Good night;Sorry;Well done|A friendly start to the day.
+1|What do you put on before you go out in snow?|A warm coat|A swimming costume;Sandals;Pyjamas|Wrap up warm.
+1|What do you wear to bed?|Pyjamas|Wellies;A helmet;A raincoat|Sleep tight.
+1|What do you wear in puddles?|Wellies|Slippers;Sandals;Ballet shoes|Splash!
+1|What do you wear to go swimming?|Swimsuit|Scarf;Jumper;Boots|And maybe armbands.
+1|Where does milk go to stay cold?|In the fridge|In the oven;Under the bed;In a shoe|Cold keeps it fresh.
+1|What do you use to draw a picture?|Crayons|Socks;Forks;Keys|Lots of colours.
+1|What do you sit on?|Chair|Cloud;Spoon;Lamp|Sit down comfortably.
+1|What do you drink from?|Cup|Shoe;Book;Hat|Sip, sip.
+1|What do you read a story from?|Book|Bucket;Plate;Brush|Turn the pages.
+2|What do you use to brush your hair?|Hairbrush|Toothbrush;Paintbrush;Broom|Brush out the tangles.
+2|What rings to wake you up?|Alarm clock|Pillow;Kettle;Toothbrush|Time to get up.
+2|What goes round on a car?|Wheels|Windows;Seats;Mirrors|They roll along.
+2|What do you open to let fresh air in?|Window|Carpet;Sofa;Wall|Feel the breeze.
+@ animals 0
+1|Which pet likes to chase a ball and wag its tail?|Dog|Goldfish;Tortoise;Snail|Woof woof.
+1|Which pet lives in a tank of water?|Goldfish|Rabbit;Hamster;Parrot|Blub blub.
+1|Which tiny animal likes cheese in cartoons?|Mouse|Horse;Cow;Bear|Squeak!
+1|Which animal wears a woolly coat?|Sheep|Snake;Frog;Fish|Baa!
+1|Which animal has a mane and you can ride it?|Horse|Pig;Duck;Hen|Clip clop.
+1|Which animal swims in ponds and says quack?|Duck|Cat;Goat;Cow|Ducks have webbed feet.
+2|Which animal has a very hard shell and moves slowly?|Tortoise|Cheetah;Monkey;Rabbit|Slow and steady.
+2|Which animal hangs from trees by its tail?|Monkey|Cow;Pig;Duck|Some monkeys do that.
+2|Which animal lives where it is icy and snowy?|Polar bear|Camel;Parrot;Monkey|It is white like the snow.
+2|Which animal lives in the hot desert?|Camel|Penguin;Seal;Walrus|Camels cope without water for days.
+2|Which animal has tusks and a trunk?|Elephant|Crocodile;Hippo;Rhino|Tusks are very long teeth.
+2|Which animal has a big horn on its nose?|Rhino|Zebra;Camel;Koala|Some have two.
+3|Which animal can put its head down inside its shell?|Snail|Ant;Worm;Bee|It hides to stay safe.
+@ food 0
+1|Which of these do you eat with a spoon?|Soup|Apple;Biscuit;Sandwich|Slurp carefully.
+1|Which food goes in a sandwich?|Cheese|Soap;Paper;Sand|Yum.
+1|What do we get from a hen to fry?|Egg|Jam;Honey;Milk|Sunny side up.
+1|Which is a sweet treat on birthdays?|Cake|Onion;Carrot;Rice|With candles on top.
+2|Which fruit is small, red and grows with a stalk?|Cherry|Melon;Banana;Coconut|Often in pairs.
+2|Which fruit is very big with a hard brown shell?|Coconut|Grape;Cherry;Plum|It has milk inside.
+2|Which vegetable looks like a little tree?|Broccoli|Potato;Pea;Carrot|Eat up your trees.
+@ logic 0
+1|Which one is soft?|Pillow|Rock;Brick;Spoon|Rest your head on it.
+1|Which one is round?|Ball|Box;Book;Door|It rolls.
+1|Which one can you wear?|Hat|Table;Tree;Cup|On your head.
+1|Which one lives in water?|Fish|Cat;Hen;Horse|Fish breathe underwater.
+1|Which one has leaves?|Tree|Car;Shoe;Chair|Green in summer.
+2|Which one do you find at the beach?|Sand|Snowman;Tractor;Piano|Build a sandcastle.
+2|Which one do you see at night?|Stars|Rainbow;School bus;Sunshine|Twinkle twinkle.
+2|Which one is longer?|A bus|A pencil;A spoon;A sock|A bus is very long.
+2|Which one is the lightest?|A feather|A sofa;A car;A fridge|It floats down slowly.
+3|Big, small, big, small, big... what comes next?|Small|Big;Red;Round|The sizes take turns.
+3|Moon, star, moon, star, moon... what comes next?|Star|Moon;Sun;Cloud|They take turns.
+@ maths 0
+1|How many ears do you have?|2|1;3;4|One each side.
+1|How many toes are on one foot?|5|3;4;6|Wiggle them.
+2|How many legs does a chair usually have?|4|2;3;6|One at each corner.
+3|What is 5 take away 2?|3|2;4;7|Take two from five.
+@ colours 0
+1|What colour is a ripe tomato?|Red|Blue;Purple;Pink|Round and juicy.
+1|What colour are most leaves in summer?|Green|Blue;Pink;White|Leaves use it to catch sunlight.
+2|What colour do you get mixing red and white?|Pink|Green;Orange;Brown|Like a piglet.
+2|What colour is the middle of a fried egg?|Yellow|Blue;Green;Black|The yolk.
+@ christmas 0
+1|What do we decorate at Christmas?|A tree|A car;A bath;A ladder|With lights and baubles.
+2|What do you make with snow and give a carrot nose?|Snowman|Sandcastle;Scarecrow;Robot|Do not let him melt.

@@ -115,6 +115,13 @@ data class Question(
     val maxAge: Int get() = if (band == AgeBand.ADULT) 120 else band.max + 3
 
     val answer: String get() = options[0]
+
+    /** Null for answers that are too common to mean two questions are the same (numbers, true or false). */
+    val answerKey: String? by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        if (format == Format.TRUE_FALSE) return@lazy null
+        val plain = Packs.normalise(answer.substringAfter('='))
+        if (plain.length < 3 || plain.any { it.isDigit() }) null else plain
+    }
 }
 
 enum class RoundType(val title: String, val points: Int, val tagline: String) {

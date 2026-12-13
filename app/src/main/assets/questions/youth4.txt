@@ -1,0 +1,40 @@
+!pack youth-d
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ general 4
+2|What is the legal age to buy a National Lottery ticket in the UK?|18|16;17;21|It rose from 16 in 2021.
+2|What is a person's written account of their own life?|Autobiography|Biography;Anthology;Almanac|Auto means self.
+3|What is rule by religious leaders called?|Theocracy|Democracy;Monarchy;Meritocracy|Theos means god.
+3|What is rule by the wealthy called?|Plutocracy|Theocracy;Meritocracy;Anarchy|Ploutos means wealth.
+3|What is a statement that contradicts itself but may be true?|Paradox|Cliché;Idiom;Analogy|Less is more.
+3|What is a phrase whose meaning is not literal?|Idiom|Acronym;Palindrome;Prefix|Raining cats and dogs.
+@ science 4
+2|What does an enzyme do in the body?|Speeds up reactions|Carries oxygen;Fights germs;Stores fat|Each has a particular job.
+2|Which molecules are the building blocks of proteins?|Amino acids|Fatty acids;Sugars;Nucleotides|There are about twenty common ones.
+3|Which scientist is credited with the periodic table?|Mendeleev|Lavoisier;Dalton;Avogadro|He left gaps for unknown elements.
+3|Which particle carries light?|Photon|Proton;Muon;Gluon|It has no mass.
+3|What is the term for a species' role in its habitat?|Niche|Biome;Range;Genus|No two share it exactly.
+@ geography 4
+2|What is the name for molten rock at the surface?|Lava|Magma;Basalt;Ash|Under ground it is magma.
+3|Which ocean current keeps Britain milder?|Gulf Stream|Humboldt;Benguela;Kuroshio|It brings warmth from the tropics.
+3|What is the study of weather called?|Meteorology|Metrology;Geology;Astrology|Metrology is about measuring.
+3|What is the study of maps and map making?|Cartography|Calligraphy;Topology;Demography|Carta means chart.
+@ history 4
+2|Which decade is known as the 'Swinging' decade in Britain?|1960s|1940s;1950s;1980s|London set the style.
+3|Which war saw the Charge of the Light Brigade?|Crimean War|Boer War;Waterloo campaign;First World War|It was in 1854.
+3|Which Scottish queen was executed in 1587?|Mary, Queen of Scots|Anne;Margaret Tudor;Jane Grey|Elizabeth I signed the warrant.
+@ books 4
+2|Which author wrote 'Animal Farm'?|George Orwell|William Golding;Aldous Huxley;H. G. Wells|Pigs take over the farm.
+3|Who wrote 'Beloved'?|Toni Morrison|Alice Walker;Maya Angelou;Zora Neale Hurston|She won the Nobel Prize.
+3|Who wrote 'The Color Purple'?|Alice Walker|Toni Morrison;Maya Angelou;Harper Lee|It won a Pulitzer Prize.
+@ maths 4
+2|What is the chance of rolling a six on a fair die?|1 in 6|1 in 2;1 in 3;1 in 12|Six equal faces.
+3|What is the chance of two heads from two coin tosses?|1 in 4|1 in 2;1 in 3;1 in 8|Four equal outcomes.
+@ music 4
+2|What is a group of five musicians called?|Quintet|Quartet;Sextet;Octet|Quint means five.
+2|What is music sung without instruments called?|A cappella|Allegro;Legato;Staccato|It means in the chapel style.
+3|What does 'staccato' tell a player?|Short, detached notes|Very smooth;Very loud;Getting faster|Legato is the smooth one.
+@ tech 4
+3|What is software whose code anyone may view and change?|Open source|Freeware only;Shareware;Firmware|Linux is a famous example.
+@ sports 4
+2|In golf, what is the number of shots expected for a hole?|Par|Bogey;Handicap;Stroke index|A birdie is one under.

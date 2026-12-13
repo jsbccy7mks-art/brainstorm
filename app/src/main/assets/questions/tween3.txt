@@ -1,0 +1,86 @@
+!pack tween-c
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ maths 2
+1|What is half of 250?|125|120;150;105|Two lots of 125.
+1|What is 25 per cent as a fraction?|One quarter|One half;One fifth;One third|25 out of 100.
+2|What is 0.5 as a percentage?|50%|5%;0.5%;500%|Half.
+2|What is the area of a rectangle 5 cm by 8 cm?|40 sq cm|26 sq cm;13 sq cm;45 sq cm|Length times width.
+2|What is an angle of less than 90 degrees called?|Acute|Obtuse;Reflex;Right|Acute angles are sharp.
+2|What is an angle between 90 and 180 degrees called?|Obtuse|Acute;Reflex;Straight|Obtuse means blunt.
+2|What is the average (mean) of 4, 6 and 8?|6|5;7;18|18 divided by 3.
+3|What is 3 cubed?|27|9;18;81|3 x 3 x 3.
+3|What is the square root of 81?|9|8;7;11|Nine nines are 81.
+3|What is the Roman numeral XIV?|14|16;9;40|Ten plus four.
+@ science 2
+1|Which star gives us daylight?|The Sun|The Moon;Venus;Polaris|It is a star.
+2|What do bees carry from flower to flower?|Pollen|Sap;Seeds;Soil|This helps plants make seeds.
+2|What is the process of a seed starting to grow?|Germination|Pollination;Condensation;Hibernation|It needs water and warmth.
+2|Which part of your body is the largest organ?|Skin|Liver;Brain;Lungs|It covers you all over.
+2|Where are red blood cells made?|Bone marrow|Heart;Stomach;Skin|Inside some of your bones.
+2|What do we call animals that hunt other animals?|Predators|Prey;Producers;Scavengers|What they hunt is prey.
+2|What do we call a chain showing who eats what?|Food chain|Water cycle;Life jacket;Energy bill|It usually starts with a plant.
+3|What are organisms that make their own food called?|Producers|Consumers;Decomposers;Predators|Plants are producers.
+3|What breaks down dead plants and animals?|Decomposers|Predators;Producers;Herbivores|Fungi and worms help.
+3|What is the gas in fizzy drinks?|Carbon dioxide|Oxygen;Helium;Nitrogen|It makes the bubbles.
+3|Which gas makes balloons float and voices squeaky?|Helium|Oxygen;Argon;Carbon dioxide|It is lighter than air.
+@ geography 2
+1|What is the capital of the Republic of Ireland?|Dublin|Belfast;Cork;Galway|The River Liffey runs through it.
+1|Which country has Athens as its capital?|Greece|Italy;Turkey;Cyprus|The Parthenon overlooks it.
+2|Which country is famous for the fjords?|Norway|Spain;Egypt;Hungary|Glaciers carved them.
+2|Which continent has no permanent residents?|Antarctica|Africa;Australia;Asia|Only visiting scientists.
+2|Which is the second largest ocean?|Atlantic|Pacific;Indian;Arctic|It separates Europe from America.
+2|Which is the smallest ocean?|Arctic|Indian;Atlantic;Southern|Much of it freezes.
+2|Which city in the USA is famous for Hollywood?|Los Angeles|New York;Chicago;Miami|The sign is on a hill.
+2|Which Italian city has gondolas?|Venice|Rome;Milan;Naples|They glide along canals.
+3|What is the capital of China?|Beijing|Shanghai;Hong Kong;Xi'an|It has the Forbidden City.
+3|What is the capital of India?|New Delhi|Mumbai;Kolkata;Chennai|Mumbai is the biggest city.
+3|Which river is sacred to Hindus in India?|Ganges|Indus;Nile;Yangtze|It flows into the Bay of Bengal.
+3|Which volcano near Naples buried Pompeii?|Vesuvius|Etna;Stromboli;Krakatoa|It erupted in AD 79.
+@ history 2
+1|Which family included Henry VIII and Elizabeth I?|Tudors|Stuarts;Windsors;Plantagenets|Their emblem was a rose.
+1|What were Roman soldiers organised into?|Legions|Clans;Tribes;Crews|A legion had thousands of men.
+2|Which leader of the Iceni fought the Romans?|Boudica|Cleopatra;Victoria;Matilda|She burned London.
+2|Which king is linked with burning some cakes?|Alfred|Canute;Arthur;Edward|He was thinking about the Vikings.
+2|Which king tried, in legend, to stop the tide?|Canute|Alfred;Harold;John|He showed that kings have limits.
+2|Who was the legendary king with a Round Table?|Arthur|Alfred;Richard;George|His sword was Excalibur.
+2|What were children sent away from cities in the war called?|Evacuees|Refugees only;Cadets;Pilgrims|They carried labels and gas masks.
+2|What was food shared out fairly in wartime called?|Rationing|Recycling;Fasting;Farming|You needed coupons.
+3|Which queen ruled Egypt and knew Julius Caesar?|Cleopatra|Nefertiti;Boudica;Helen|She was the last of her line to rule.
+3|Which pharaoh's tomb was found in 1922?|Tutankhamun|Ramesses II;Khufu;Akhenaten|Howard Carter found it.
+@ animals 2
+2|What do we call an animal active at dawn and dusk?|Crepuscular|Nocturnal;Diurnal;Aquatic|Rabbits are often like this.
+2|Which bird is famous for copying human speech?|Parrot|Sparrow;Swan;Pigeon|Mynah birds do it too.
+2|Which bird lays its eggs in other birds' nests?|Cuckoo|Robin;Swallow;Blackbird|The foster parents do the work.
+2|What is the largest penguin?|Emperor|King;Adélie;Little blue|It can stand over a metre tall.
+3|What is the study of birds called?|Ornithology|Entomology;Zoology;Geology|Ornis is Greek for bird.
+3|Which fish can puff itself up into a ball?|Pufferfish|Swordfish;Eel;Ray|A clever way to look too big to eat.
+@ general 2
+2|What do we call a story with a moral, often with animals?|Fable|Biography;Recipe;Diary|Aesop told many.
+2|What is a group of three novels called?|Trilogy|Duet;Quartet;Anthology|Tri means three.
+2|What does a red flag on a beach usually mean?|No swimming|Ice cream for sale;Safe to surf;Lost child found|Always obey it.
+3|What is the word for a period of 14 days?|Fortnight|Month;Sennight;Quarter|From fourteen nights.
+3|What is the word for 1,000 years?|Millennium|Century;Decade;Era|A century is 100.
+@ tech 2
+2|What do we call unwanted emails?|Spam|Cookies;Bytes;Clouds|Named after a tinned meat.
+3|What is a harmful program that spreads between computers?|Virus|Browser;Driver;Pixel|Security software looks for them.
+3|What is one tiny dot on a screen called?|Pixel|Byte;Megahertz;Cursor|Short for picture element.
+@ books 2
+2|Which character has a lightning-shaped scar?|Harry Potter|Percy Jackson;Artemis Fowl;Frodo|Voldemort gave it to him.
+2|Who wrote 'The BFG'?|Roald Dahl|David Walliams;Dick King-Smith;Enid Blyton|Quentin Blake drew the pictures.
+2|Who wrote the 'Famous Five' books?|Enid Blyton|Roald Dahl;Arthur Ransome;Judy Blume|Julian, Dick, Anne, George and Timmy.
+3|Who wrote 'The Hobbit'?|Tolkien|C. S. Lewis;T. H. White;Alan Garner|Bilbo goes there and back again.
+3|Who drew the pictures for many Roald Dahl books?|Quentin Blake|Raymond Briggs;Axel Scheffler;E. H. Shepard|Scheffler drew The Gruffalo.
+@ music 2
+2|Which Scottish instrument uses a bag of air?|Bagpipes|Fiddle;Accordion;Harp|Pipers play while marching.
+3|How many strings does a standard cello have?|4|5;6;8|Like a violin, but bigger.
+@ sports 2
+2|In which sport do you 'serve' over a high net with hands?|Volleyball|Tennis;Badminton;Table tennis|Six players a side indoors.
+2|In which sport do you use oars?|Rowing|Sailing;Surfing;Water polo|Crews pull together.
+3|How many players are in a cricket team?|11|9;10;13|Same as football.
+3|How many players are in a volleyball team on court?|6|5;7;9|They rotate positions.
+@ space 2
+2|What do we call a lump of ice and dust with a long tail?|Comet|Meteorite;Asteroid;Moon|The tail points away from the Sun.
+2|What is it called when the Moon hides the Sun?|Solar eclipse|Lunar eclipse;Full moon;Equinox|Never look straight at it.
+3|What is a rock from space that reaches the ground?|Meteorite|Meteor;Comet;Asteroid belt|A meteor burns up in the sky.
+3|What is the group of stars with the 'Plough' in it?|Ursa Major|Orion;Cassiopeia;Leo|It is the Great Bear.

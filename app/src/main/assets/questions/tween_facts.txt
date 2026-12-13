@@ -1,0 +1,91 @@
+!pack tween-facts
+!version 1
+!source Built from fact lists by Claude (AI) for Brainstorm. Not checked against outside sources.
+@ animals 2
+2|What do we call a group of lions?|Pride|Parliament;Flamboyance;Pod|A Pride of lions.
+2|What do we call a group of wolves?|Pack|Flock;Swarm;Flamboyance|A Pack of wolves.
+2|What do we call a group of sheep?|Flock|Flamboyance;Troop;Parliament|A Flock of sheep.
+2|What do we call a group of cows?|Herd|Pride;Flamboyance;Troop|A Herd of cows.
+2|What do we call a group of fish?|Shoal|Army;Pod;Troop|A Shoal of fish.
+2|What do we call a group of bees?|Swarm|Army;Flock;Tower|A Swarm of bees.
+2|What do we call a group of owls?|Parliament|Herd;Army;Pod|A Parliament of owls.
+2|What do we call a group of whales?|Pod|Army;Colony;Flamboyance|A Pod of whales.
+2|What do we call a group of geese?|Gaggle|Parliament;Flock;Colony|A Gaggle of geese.
+2|What do we call a group of puppies?|Litter|Swarm;Colony;Pride|A Litter of puppies.
+2|What do we call a group of ants?|Colony|Flamboyance;Parliament;Flock|A Colony of ants.
+2|What do we call a group of flamingos?|Flamboyance|Pride;Herd;Pack|A Flamboyance of flamingos.
+2|What do we call a group of monkeys?|Troop|Litter;Gaggle;Flamboyance|A Troop of monkeys.
+2|What do we call a group of rhinos?|Crash|Herd;Troop;Pack|A Crash of rhinos.
+2|What do we call a group of giraffes?|Tower|Pride;Crash;Colony|A Tower of giraffes.
+2|What do we call a group of frogs?|Army|Swarm;Crash;Pack|A Army of frogs.
+@ books 2
+1|Who wrote 'The Gruffalo'?|Julia Donaldson|J. M. Barrie;Maurice Sendak;Jacqueline Wilson|Julia Donaldson wrote it.
+1|Who wrote 'The Tiger Who Came to Tea'?|Judith Kerr|J. M. Barrie;David Walliams;Eric Carle|Judith Kerr wrote it.
+1|Who wrote 'A Bear Called Paddington'?|Michael Bond|Jeff Kinney;Jacqueline Wilson;Robert Louis Stevenson|Michael Bond wrote it.
+1|Who wrote 'Winnie-the-Pooh'?|A. A. Milne|David Walliams;Jeff Kinney;Lewis Carroll|A. A. Milne wrote it.
+1|Who wrote 'The Very Hungry Caterpillar'?|Eric Carle|Lewis Carroll;Michael Bond;Jacqueline Wilson|Eric Carle wrote it.
+1|Who wrote 'Gangsta Granny'?|David Walliams|Lewis Carroll;Jeff Kinney;Francesca Simon|David Walliams wrote it.
+1|Who wrote 'Diary of a Wimpy Kid'?|Jeff Kinney|Julia Donaldson;Michael Bond;Eric Carle|Jeff Kinney wrote it.
+1|Who wrote 'Charlotte's Web'?|E. B. White|C. S. Lewis;Judith Kerr;Roald Dahl|E. B. White wrote it.
+1|Who wrote 'The Lion, the Witch and the Wardrobe'?|C. S. Lewis|A. A. Milne;Judith Kerr;Julia Donaldson|C. S. Lewis wrote it.
+1|Who wrote 'Where the Wild Things Are'?|Maurice Sendak|Philip Pullman;Judith Kerr;E. Nesbit|Maurice Sendak wrote it.
+1|Who wrote 'Treasure Island'?|Robert Louis Stevenson|Michael Morpurgo;Jeff Kinney;Judith Kerr|Robert Louis Stevenson wrote it.
+1|Who wrote 'The Wind in the Willows'?|Kenneth Grahame|Michael Morpurgo;David Walliams;Philip Pullman|Kenneth Grahame wrote it.
+1|Who wrote 'Peter Pan'?|J. M. Barrie|Philip Pullman;E. B. White;Roald Dahl|J. M. Barrie wrote it.
+1|Who wrote 'Northern Lights'?|Philip Pullman|A. A. Milne;Eric Carle;Maurice Sendak|Philip Pullman wrote it.
+1|Who wrote 'Horrid Henry'?|Francesca Simon|Beatrix Potter;Michael Morpurgo;E. B. White|Francesca Simon wrote it.
+1|Who wrote 'The Story of Tracy Beaker'?|Jacqueline Wilson|Philip Pullman;J. M. Barrie;A. A. Milne|Jacqueline Wilson wrote it.
+1|Who wrote 'War Horse'?|Michael Morpurgo|Robert Louis Stevenson;Julia Donaldson;C. S. Lewis|Michael Morpurgo wrote it.
+1|Who wrote 'The Railway Children'?|E. Nesbit|Philip Pullman;Michael Morpurgo;Jacqueline Wilson|E. Nesbit wrote it.
+1|Who wrote 'Stig of the Dump'?|Clive King|Michael Morpurgo;C. S. Lewis;Jeff Kinney|Clive King wrote it.
+@ general 2
+2|Which word is closest in meaning to 'brave'?|Courageous|Swift;Timid;Ravenous|Courageous is a synonym for brave.
+2|Which word is closest in meaning to 'difficult'?|Tricky|Swift;Scarce;Timid|Tricky is a synonym for difficult.
+2|Which word is closest in meaning to 'strange'?|Peculiar|Courageous;Impolite;Gigantic|Peculiar is a synonym for strange.
+2|Which word is closest in meaning to 'rude'?|Impolite|Scarce;Disappear;Gigantic|Impolite is a synonym for rude.
+2|Which word is closest in meaning to 'calm'?|Peaceful|Swift;Collect;Exhausted|Peaceful is a synonym for calm.
+2|Which word is closest in meaning to 'shy'?|Timid|Collect;Ravenous;Peculiar|Timid is a synonym for shy.
+2|Which word is closest in meaning to 'generous'?|Charitable|Gigantic;Exhausted;Peculiar|Charitable is a synonym for generous.
+2|Which word is closest in meaning to 'hungry'?|Ravenous|Swift;Scarce;Collect|Ravenous is a synonym for hungry.
+2|Which word is closest in meaning to 'rare'?|Scarce|Gigantic;Ravenous;Exhausted|Scarce is a synonym for rare.
+2|Which word is closest in meaning to 'mend'?|Repair|Peculiar;Charitable;Impolite|Repair is a synonym for mend.
+2|Which word is closest in meaning to 'vanish'?|Disappear|Tricky;Gigantic;Charitable|Disappear is a synonym for vanish.
+2|Which word is closest in meaning to 'gather'?|Collect|Peculiar;Charitable;Impolite|Collect is a synonym for gather.
+2|Which word is closest in meaning to 'enormous'?|Gigantic|Ravenous;Tricky;Peaceful|Gigantic is a synonym for enormous.
+2|Which word is closest in meaning to 'weary'?|Exhausted|Timid;Repair;Peaceful|Exhausted is a synonym for weary.
+2|Which word is closest in meaning to 'rapid'?|Swift|Disappear;Timid;Scarce|Swift is a synonym for rapid.
+2|Which word is closest in meaning to 'ancient'?|Antique|Charitable;Collect;Exhausted|Antique is a synonym for ancient.
+1|What is the French for 'dog'?|Chien|Au revoir;Livre;Rouge|In French, dog is 'Chien'.
+1|What is the French for 'cat'?|Chat|Lundi;Au revoir;Arbre|In French, cat is 'Chat'.
+1|What is the French for 'house'?|Maison|Rouge;Chat;Au revoir|In French, house is 'Maison'.
+1|What is the French for 'apple'?|Pomme|Rouge;Lundi;Chien|In French, apple is 'Pomme'.
+1|What is the French for 'red'?|Rouge|Chien;Maison;Merci|In French, red is 'Rouge'.
+1|What is the French for 'thank you'?|Merci|Livre;Maison;Lundi|In French, thank you is 'Merci'.
+1|What is the French for 'goodbye'?|Au revoir|Lundi;Rouge;Pomme|In French, goodbye is 'Au revoir'.
+1|What is the French for 'bread'?|Pain|Rouge;Chat;Maison|In French, bread is 'Pain'.
+1|What is the French for 'water'?|Eau|Merci;Pain;Au revoir|In French, water is 'Eau'.
+1|What is the French for 'book'?|Livre|Pomme;Arbre;Maison|In French, book is 'Livre'.
+1|What is the French for 'tree'?|Arbre|Rouge;Lundi;Au revoir|In French, tree is 'Arbre'.
+1|What is the French for 'Monday'?|Lundi|Maison;Au revoir;Merci|In French, Monday is 'Lundi'.
+@ geography 2
+1|Which city is the capital of Portugal?|Lisbon|Toronto;Oslo;Geneva|The capital of Portugal is Lisbon.
+1|Which city is the capital of Austria?|Vienna|Toronto;Canberra;Ankara|The capital of Austria is Vienna.
+1|Which city is the capital of Belgium?|Brussels|Ottawa;Brasília;Warsaw|The capital of Belgium is Brussels.
+1|Which city is the capital of the Netherlands?|Amsterdam|Toronto;Nairobi;Budapest|The capital of the Netherlands is Amsterdam.
+1|Which city is the capital of Sweden?|Stockholm|Canberra;Prague;Sydney|The capital of Sweden is Stockholm.
+1|Which city is the capital of Norway?|Oslo|Brasília;Ankara;Reykjavík|The capital of Norway is Oslo.
+1|Which city is the capital of Poland?|Warsaw|Lisbon;Mexico City;Brasília|The capital of Poland is Warsaw.
+1|Which city is the capital of Canada?|Ottawa|Buenos Aires;Ankara;Kingston|The capital of Canada is Ottawa.
+1|Which city is the capital of Australia?|Canberra|Ottawa;Brussels;Brasília|The capital of Australia is Canberra.
+1|Which city is the capital of Brazil?|Brasília|Lima;Nairobi;Budapest|The capital of Brazil is Brasília.
+1|Which city is the capital of Argentina?|Buenos Aires|Stockholm;Mexico City;Nairobi|The capital of Argentina is Buenos Aires.
+1|Which city is the capital of Mexico?|Mexico City|Reykjavík;Geneva;Rio de Janeiro|The capital of Mexico is Mexico City.
+1|Which city is the capital of Kenya?|Nairobi|Prague;Stockholm;Lisbon|The capital of Kenya is Nairobi.
+1|Which city is the capital of Thailand?|Bangkok|Lima;Vienna;Toronto|The capital of Thailand is Bangkok.
+1|Which city is the capital of Cuba?|Havana|Ottawa;Brussels;Istanbul|The capital of Cuba is Havana.
+1|Which city is the capital of Peru?|Lima|Toronto;Brussels;Canberra|The capital of Peru is Lima.
+1|Which city is the capital of Iceland?|Reykjavík|Nairobi;Brasília;Oslo|The capital of Iceland is Reykjavík.
+1|Which city is the capital of the Czech Republic?|Prague|Havana;Warsaw;Oslo|The capital of the Czech Republic is Prague.
+1|Which city is the capital of Hungary?|Budapest|Reykjavík;Lima;Havana|The capital of Hungary is Budapest.
+1|Which city is the capital of Turkey?|Ankara|Havana;Reykjavík;Stockholm|The capital of Turkey is Ankara.
+1|Which city is the capital of Jamaica?|Kingston|Toronto;Prague;Sydney|The capital of Jamaica is Kingston.

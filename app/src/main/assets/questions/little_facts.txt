@@ -1,0 +1,130 @@
+!pack little-facts
+!version 1
+!source Built from fact lists by Claude (AI) for Brainstorm. Not checked against outside sources.
+@ animals 0
+1|What is a baby pig called?|Piglet|Foal;Cub;Calf|A baby pig is a Piglet.
+1|What is a baby hen called?|Chick|Duckling;Calf;Piglet|A baby hen is a Chick.
+1|What is a baby lion called?|Cub|Calf;Foal;Chick|A baby lion is a Cub.
+1|Which animal says 'Neigh'?|Horse|Frog;Lion;Bee|'Neigh' is the noise of a Horse.
+1|Which animal says 'Roar'?|Lion|Cockerel;Cow;Duck|'Roar' is the noise of a Lion.
+1|Which animal says 'Hiss'?|Snake|Cow;Horse;Duck|'Hiss' is the noise of a Snake.
+1|Which animal says 'Ribbit'?|Frog|Cockerel;Bee;Sheep|'Ribbit' is the noise of a Frog.
+1|Which animal says 'Cluck'?|Hen|Bee;Duck;Cow|'Cluck' is the noise of a Hen.
+1|Which animal says 'Squeak'?|Mouse|Cat;Turkey;Duck|'Squeak' is the noise of a Mouse.
+1|Which animal says 'Buzz'?|Bee|Pig;Sheep;Cockerel|'Buzz' is the noise of a Bee.
+1|Which animal says 'Hee-haw'?|Donkey|Frog;Horse;Duck|'Hee-haw' is the noise of a Donkey.
+1|Which animal says 'Gobble'?|Turkey|Cockerel;Horse;Donkey|'Gobble' is the noise of a Turkey.
+1|Which animal says 'Twit-twoo'?|Owl|Bee;Sheep;Pig|'Twit-twoo' is the noise of a Owl.
+1|Which animal says 'Howl'?|Wolf|Cow;Dog;Turkey|'Howl' is the noise of a Wolf.
+1|Which animal says 'Cock-a-doodle-doo'?|Cockerel|Dog;Bee;Turkey|'Cock-a-doodle-doo' is the noise of a Cockerel.
+2|Where does a bird live?|Nest|Sty;Web;Coop|A bird lives in a Nest.
+2|Where does a bee live?|Hive|Web;Kennel;Sty|A bee lives in a Hive.
+2|Where does a rabbit live?|Burrow|Web;Kennel;Shell|A rabbit lives in a Burrow.
+2|Where does a horse live?|Stable|Den;Shell;Nest|A horse lives in a Stable.
+2|Where does a dog live?|Kennel|Stable;Coop;Hive|A dog lives in a Kennel.
+2|Where does a spider live?|Web|Shell;Hive;Burrow|A spider lives in a Web.
+2|Where does a bear live?|Den|Nest;Web;Burrow|A bear lives in a Den.
+2|Where does a hen live?|Coop|Kennel;Hive;Web|A hen lives in a Coop.
+2|Where does a pig live?|Sty|Coop;Burrow;Web|A pig lives in a Sty.
+2|Where does a snail live?|Shell|Hive;Sty;Den|A snail lives in a Shell.
+@ books 0
+1|Which word rhymes with 'cat'?|Hat|Shoe;Leaf;Hand|Cat and hat rhyme.
+1|Which word rhymes with 'dog'?|Log|Shoe;Fork;Tent|Dog and log rhyme.
+1|Which word rhymes with 'sun'?|Bun|Sand;Sky;Grass|Sun and bun rhyme.
+1|Which word rhymes with 'bed'?|Red|Shoe;Apple;Cup|Bed and red rhyme.
+1|Which word rhymes with 'tree'?|Bee|Cup;Tent;Hand|Tree and bee rhyme.
+1|Which word rhymes with 'car'?|Star|Apple;Cup;Fork|Car and star rhyme.
+1|Which word rhymes with 'moon'?|Spoon|Door;Tent;Leaf|Moon and spoon rhyme.
+1|Which word rhymes with 'cake'?|Snake|Apple;Hand;Door|Cake and snake rhyme.
+1|Which word rhymes with 'book'?|Hook|Door;Leaf;Tent|Book and hook rhyme.
+1|Which word rhymes with 'fish'?|Dish|Grass;Sky;Cup|Fish and dish rhyme.
+1|Which word rhymes with 'king'?|Ring|Shoe;Bread;Hand|King and ring rhyme.
+1|Which word rhymes with 'bear'?|Chair|Grass;Leaf;Sand|Bear and chair rhyme.
+1|Which word rhymes with 'mouse'?|House|Sky;Fork;Leaf|Mouse and house rhyme.
+1|Which word rhymes with 'ball'?|Wall|Glove;Bread;Cup|Ball and wall rhyme.
+1|Which word rhymes with 'boat'?|Coat|Sky;Apple;Cup|Boat and coat rhyme.
+1|Which word rhymes with 'train'?|Rain|Bread;Drum;Apple|Train and rain rhyme.
+1|Which word rhymes with 'pig'?|Wig|Cup;Apple;Leaf|Pig and wig rhyme.
+1|Which word rhymes with 'box'?|Fox|Door;Leaf;Sand|Box and fox rhyme.
+1|Which word rhymes with 'bell'?|Shell|Milk;Shoe;Drum|Bell and shell rhyme.
+1|Which word rhymes with 'sock'?|Clock|Sand;Drum;Grass|Sock and clock rhyme.
+1|Which word rhymes with 'rose'?|Nose|Fork;Tent;Sky|Rose and nose rhyme.
+1|Which word rhymes with 'duck'?|Truck|Door;Lamp;Bread|Duck and truck rhyme.
+1|Which word rhymes with 'man'?|Van|Cup;Shoe;Apple|Man and van rhyme.
+1|Which word rhymes with 'hill'?|Mill|Door;Tent;Cup|Hill and mill rhyme.
+1|Which word rhymes with 'nail'?|Snail|Tent;Grass;Leaf|Nail and snail rhyme.
+1|Which word rhymes with 'feet'?|Sweet|Sky;Bread;Apple|Feet and sweet rhyme.
+1|Which word rhymes with 'ten'?|Pen|Sky;Shoe;Cup|Ten and pen rhyme.
+1|Which word rhymes with 'hop'?|Mop|Grass;Shoe;Door|Hop and mop rhyme.
+1|Which word rhymes with 'cup'?|Pup|Grass;Sand;Shoe|Cup and pup rhyme.
+1|Which word rhymes with 'light'?|Kite|Hand;Bread;Sky|Light and kite rhyme.
+1|Which word rhymes with 'bat'?|Mat|Fork;Tent;Milk|Bat and mat rhyme.
+1|Which word rhymes with 'wing'?|Swing|Sand;Drum;Sky|Wing and swing rhyme.
+@ colours 0
+1|What colour is the sky on a sunny day?|Blue|Green;Yellow;Red|It is Blue.
+1|What colour is coal?|Black|Orange;Green;Brown|It is Black.
+1|What colour is a flamingo?|Pink|White;Red;Orange|It is Pink.
+1|What colour is an aubergine?|Purple|Yellow;Red;Orange|It is Purple.
+1|What colour is an elephant?|Grey|Blue;Black;Orange|It is Grey.
+1|What colour is a fire engine?|Red|Yellow;Black;Grey|It is Red.
+1|What colour is a lemon?|Yellow|White;Orange;Grey|It is Yellow.
+1|What colour is a cucumber?|Green|Yellow;Black;Brown|It is Green.
+1|What colour is milk?|White|Pink;Purple;Green|It is White.
+1|What colour is a ripe plum?|Purple|Black;Grey;Green|It is Purple.
+1|What colour is a British post box?|Red|Brown;Black;Blue|It is Red.
+1|What colour is a frog in a storybook?|Green|Red;Blue;Pink|It is Green.
+1|What colour is a sunflower's petals?|Yellow|Blue;Green;Red|It is Yellow.
+1|What colour is the night sky?|Black|Red;Orange;Green|It is Black.
+@ everyday 0
+1|What is the opposite of 'open'?|Shut|Dirty;Right;Out|The opposite of open is Shut.
+1|What is the opposite of 'wet'?|Dry|Sad;Dirty;Night|The opposite of wet is Dry.
+1|What is the opposite of 'full'?|Empty|Down;Shut;Dirty|The opposite of full is Empty.
+1|What is the opposite of 'loud'?|Quiet|Last;Empty;Short|The opposite of loud is Quiet.
+1|What is the opposite of 'hard'?|Soft|Empty;Small;Dry|The opposite of hard is Soft.
+1|What is the opposite of 'tall'?|Short|Down;Soft;Shut|The opposite of tall is Short.
+1|What is the opposite of 'clean'?|Dirty|Right;Empty;Slow|The opposite of clean is Dirty.
+1|What is the opposite of 'heavy'?|Light|Night;Pull;Short|The opposite of heavy is Light.
+1|What is the opposite of 'push'?|Pull|Bad;Night;Back|The opposite of push is Pull.
+1|What is the opposite of 'first'?|Last|Cold;Back;Quiet|The opposite of first is Last.
+1|What is the opposite of 'near'?|Far|Last;Empty;Soft|The opposite of near is Far.
+1|What is the opposite of 'asleep'?|Awake|Small;Night;Last|The opposite of asleep is Awake.
+1|What is the opposite of 'over'?|Under|Night;Sad;Out|The opposite of over is Under.
+1|What is the opposite of 'front'?|Back|Late;Quiet;Dry|The opposite of front is Back.
+1|What is the opposite of 'old'?|New|Soft;Bad;Dirty|The opposite of old is New.
+1|What is the opposite of 'left'?|Right|Shut;Short;Bad|The opposite of left is Right.
+1|What is the opposite of 'in'?|Out|Far;Dry;Soft|The opposite of in is Out.
+1|What is the opposite of 'on'?|Off|Awake;Bad;Far|The opposite of on is Off.
+1|What is the opposite of 'thick'?|Thin|Night;Off;Empty|The opposite of thick is Thin.
+1|What is the opposite of 'good'?|Bad|Back;Dry;Late|The opposite of good is Bad.
+1|What is the opposite of 'early'?|Late|New;Quiet;Sad|The opposite of early is Late.
+1|What do you use to brush your teeth?|Toothbrush|Broom;Towel;Camera|You use a Toothbrush.
+1|What do you use to eat your soup?|Spoon|Key;Oven;Paintbrush|You use a Spoon.
+1|What do you use to cut paper?|Scissors|Spoon;Umbrella;Key|You use a Scissors.
+1|What do you use to keep dry in the rain?|Umbrella|Spoon;Oven;Clock|You use a Umbrella.
+1|What do you use to sweep the floor?|Broom|Toothbrush;Tissue;Key|You use a Broom.
+1|What do you use to see in the dark?|Torch|Toothbrush;Watering can;Ladder|You use a Torch.
+1|What do you use to unlock a door?|Key|Broom;Tissue;Spade|You use a Key.
+1|What do you use to tidy your hair?|Comb|Torch;Spade;Oven|You use a Comb.
+1|What do you use to dry yourself after a bath?|Towel|Comb;Watering can;Ladder|You use a Towel.
+1|What do you use to climb up high?|Ladder|Paintbrush;Tissue;Clock|You use a Ladder.
+1|What do you use to dig in the sand?|Spade|Scissors;Soap;Paintbrush|You use a Spade.
+1|What do you use to take a photo?|Camera|Broom;Spoon;Comb|You use a Camera.
+1|What do you use to keep food cold?|Fridge|Camera;Torch;Spade|You use a Fridge.
+1|What do you use to bake a cake?|Oven|Watering can;Toothbrush;Scissors|You use a Oven.
+1|What do you use to wash your hands with?|Soap|Towel;Broom;Ladder|You use a Soap.
+1|What do you use to tell the time?|Clock|Comb;Toothbrush;Camera|You use a Clock.
+1|What do you use to paint a picture?|Paintbrush|Key;Spade;Fridge|You use a Paintbrush.
+1|What do you use to blow your nose?|Tissue|Towel;Fridge;Torch|You use a Tissue.
+1|What do you use to water the flowers?|Watering can|Torch;Clock;Oven|You use a Watering can.
+2|Who puts out fires?|Firefighter|Pilot;Plumber;Teacher|That is the job of a Firefighter.
+2|Who helps you when you are ill?|Doctor|Farmer;Plumber;Chef|That is the job of a Doctor.
+2|Who teaches you at school?|Teacher|Pilot;Vet;Postie|That is the job of a Teacher.
+2|Who bakes bread?|Baker|Postie;Doctor;Farmer|That is the job of a Baker.
+2|Who works on a farm?|Farmer|Chef;Plumber;Teacher|That is the job of a Farmer.
+2|Who brings the letters?|Postie|Doctor;Plumber;Hairdresser|That is the job of a Postie.
+2|Who checks your teeth?|Dentist|Doctor;Hairdresser;Plumber|That is the job of a Dentist.
+2|Who looks after poorly pets?|Vet|Builder;Pilot;Baker|That is the job of a Vet.
+2|Who cuts your hair?|Hairdresser|Postie;Firefighter;Baker|That is the job of a Hairdresser.
+2|Who cooks in a restaurant?|Chef|Plumber;Baker;Vet|That is the job of a Chef.
+2|Who builds houses?|Builder|Hairdresser;Plumber;Postie|That is the job of a Builder.
+2|Who fixes leaky pipes?|Plumber|Builder;Hairdresser;Vet|That is the job of a Plumber.

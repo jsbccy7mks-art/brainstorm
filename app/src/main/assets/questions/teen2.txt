@@ -1,0 +1,163 @@
+!pack teen-b
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ science 3
+1|What is the smallest unit of an element?|Atom|Molecule;Cell;Proton|Molecules are atoms joined together.
+1|Which particle in an atom has no charge?|Neutron|Proton;Electron;Ion|The name hints at neutral.
+1|What do we call a change that makes new substances?|Chemical reaction|Physical change;Melting;Dissolving|Burning and rusting are examples.
+1|What is the pH of pure water?|7|0;1;14|Seven is neutral.
+1|What colour does litmus paper turn in acid?|Red|Blue;Green;White|Alkalis turn it blue.
+1|Which organelle releases energy in a cell?|Mitochondrion|Ribosome;Vacuole;Cell wall|It is where respiration happens.
+1|What molecule carries genetic information?|DNA|ATP;Glucose;Haemoglobin|It is shaped like a double helix.
+1|What is the unit of electrical current?|Ampere|Volt;Ohm;Watt|Usually shortened to amp.
+2|How many chromosomes do most human cells have?|46|23;44;48|They come in 23 pairs.
+2|Which gas is released when metals react with acid?|Hydrogen|Oxygen;Nitrogen;Chlorine|It burns with a squeaky pop.
+2|What is the chemical formula for carbon dioxide?|CO2|CO;C2O;CH4|One carbon and two oxygens.
+2|What is the unit of frequency?|Hertz|Decibel;Lumen;Pascal|One hertz is one cycle a second.
+2|What is the unit of pressure?|Pascal|Joule;Tesla;Ohm|It is a newton per square metre.
+2|Which gland in the neck controls your metabolism?|Thyroid|Pituitary;Adrenal;Pancreas|It needs iodine.
+2|Which organ produces insulin?|Pancreas|Liver;Kidney;Spleen|Insulin controls blood sugar.
+2|What type of bond shares electrons between atoms?|Covalent|Ionic;Metallic;Magnetic|Ionic bonds transfer them.
+2|What is a substance that speeds up a reaction called?|Catalyst|Solvent;Reagent;Product|It is not used up.
+2|Which layer of the atmosphere do we live in?|Troposphere|Stratosphere;Mesosphere;Thermosphere|Weather happens here.
+2|What is the splitting of a heavy nucleus called?|Fission|Fusion;Decay chain;Ionisation|Fusion joins light ones.
+2|What powers the Sun?|Nuclear fusion|Burning gas;Nuclear fission;Friction|Hydrogen fuses into helium.
+3|What is the most abundant element in the universe?|Hydrogen|Helium;Oxygen;Carbon|It was made just after the Big Bang.
+3|Which is the most abundant metal in Earth's crust?|Aluminium|Iron;Copper;Calcium|Only oxygen and silicon are more common.
+3|What is the approximate speed of sound in air?|340 m/s|34 m/s;3,400 m/s;300,000 m/s|It varies with temperature.
+3|What is absolute zero in degrees Celsius?|-273|-100;-373;-459|Minus 273.15, to be exact.
+3|Which scientist is known as the father of genetics?|Gregor Mendel|Charles Darwin;Louis Pasteur;James Watson|He experimented with pea plants.
+3|Whose X-ray images helped reveal DNA's shape?|Rosalind Franklin|Marie Curie;Dorothy Hodgkin;Ada Lovelace|Watson and Crick used her data.
+@ maths 3
+1|What is 15 per cent of 200?|30|15;25;35|Ten per cent is 20, plus 10.
+1|What do the angles of a triangle add up to?|180 degrees|90 degrees;270 degrees;360 degrees|Any triangle, any shape.
+1|What do the angles of a quadrilateral add up to?|360 degrees|180 degrees;270 degrees;540 degrees|It splits into two triangles.
+1|What is a triangle with all sides equal called?|Equilateral|Isosceles;Scalene;Right-angled|Each angle is 60 degrees.
+2|What is the longest side of a right-angled triangle?|Hypotenuse|Adjacent;Opposite;Diameter|It is opposite the right angle.
+2|What is the distance across a circle through its centre?|Diameter|Radius;Circumference;Chord|It is twice the radius.
+2|What is the middle value of an ordered list called?|Median|Mean;Mode;Range|The mode is the most common.
+2|What is the most frequent value in a list called?|Mode|Mean;Median;Range|Mode and most both start with mo.
+2|What is 2 to the power of 5?|32|10;25;64|2, 4, 8, 16, 32.
+2|What is a number divisible only by 1 and itself?|Prime|Square;Even;Composite|2 is the only even one.
+2|Which of these is a prime number?|29|21;27;33|The others have other factors.
+3|What is 17 squared?|289|279;299;324|17 times 17.
+3|What is the sum of the first ten whole numbers?|55|45;50;65|1 to 10 make five pairs of 11.
+3|How many faces does a dodecahedron have?|12|8;10;20|Each face is a pentagon.
+@ history 3
+1|Which civilisation built Machu Picchu?|Inca|Aztec;Maya;Olmec|It is high in the Andes.
+1|Who was the first Roman emperor?|Augustus|Julius Caesar;Nero;Claudius|Caesar was never emperor.
+1|Which revolution began in France in 1789?|French Revolution|July Revolution;Glorious Revolution;Paris Commune|The Bastille was stormed.
+1|What was the Cold War mainly between?|USA and USSR|UK and France;China and Japan;Germany and Italy|It lasted around 45 years.
+2|In which year did women over 21 get equal voting in Britain?|1928|1918;1945;1969|In 1918 only some women over 30 could vote.
+2|Who led the suffragettes' WSPU?|Emmeline Pankhurst|Millicent Fawcett;Emily Davison;Nancy Astor|Its motto was Deeds, not Words.
+2|Who became the first female British Prime Minister?|Margaret Thatcher|Theresa May;Barbara Castle;Nancy Astor|She took office in 1979.
+2|In which year was the NHS founded?|1948|1918;1939;1966|Nye Bevan led its creation.
+2|Which disease was the Black Death?|Plague|Cholera;Smallpox;Typhus|It reached England in 1348.
+2|Which empire was ruled by Genghis Khan?|Mongol|Ottoman;Persian;Ming|It became vast after his death.
+2|Who was Henry VIII's first wife?|Catherine of Aragon|Anne Boleyn;Jane Seymour;Catherine Parr|The marriage lasted over 20 years.
+2|Which monarch followed Elizabeth I?|James I|Charles I;Mary I;William III|He was also James VI of Scotland.
+2|Which leader was imprisoned for 27 years, then led South Africa?|Nelson Mandela|Desmond Tutu;F. W. de Klerk;Steve Biko|He became president in 1994.
+2|Who gave the 'I Have a Dream' speech?|Martin Luther King|Malcolm X;John F. Kennedy;Barack Obama|It was in Washington in 1963.
+3|In which year did the Roman invasion under Claudius begin?|AD 43|55 BC;AD 410;AD 1066|Julius Caesar visited earlier.
+3|What was the Domesday Book?|A survey of England|A book of laws;A prayer book;A list of kings|William I ordered it in 1086.
+3|Which battle in 1815 ended Napoleon's rule?|Waterloo|Trafalgar;Austerlitz;Leipzig|Wellington led the allied army.
+3|Which admiral died at the Battle of Trafalgar?|Nelson|Drake;Collingwood;Raleigh|His flagship was HMS Victory.
+@ geography 3
+2|Which river flows through the most European capitals?|Danube|Rhine;Seine;Volga|Vienna and Budapest sit on it.
+2|Which 'sea' is really the world's largest lake?|Caspian Sea|Black Sea;Dead Sea;Aral Sea|It has no outlet to the ocean.
+2|Which African mountain is the continent's highest?|Kilimanjaro|Mount Kenya;Atlas;Elgon|It is in Tanzania.
+2|Which mountain range runs down South America?|Andes|Rockies;Alps;Atlas|It is the longest on land.
+2|Which canal links the Mediterranean and Red Seas?|Suez|Panama;Kiel;Corinth|It opened in 1869.
+2|Which canal links the Atlantic and Pacific?|Panama|Suez;Erie;Manchester|It cuts across Central America.
+2|What line of longitude runs through Greenwich?|Prime Meridian|Equator;Date Line;Tropic of Cancer|It is zero degrees.
+3|Which country has the most people in Africa?|Nigeria|Egypt;Ethiopia;South Africa|It has over 200 million.
+3|What is the smallest country in mainland Africa?|Gambia|Rwanda;Lesotho;Burundi|It follows a river.
+3|Which South American country has no coast and two capitals?|Bolivia|Paraguay;Ecuador;Peru|Sucre and La Paz share the role.
+3|Which is the longest mountain range, including under the sea?|Mid-Ocean Ridge|Andes;Himalayas;Rockies|It winds round the whole planet.
+@ books 3
+1|Who wrote 'Romeo and Juliet'?|Shakespeare|Marlowe;Dickens;Chaucer|The lovers are from Verona.
+1|Who wrote 'The Hunger Games'?|Suzanne Collins|J. K. Rowling;Veronica Roth;Stephenie Meyer|Katniss is its heroine.
+1|Who wrote 'Of Mice and Men'?|John Steinbeck|Ernest Hemingway;Mark Twain;Harper Lee|George and Lennie dream of a farm.
+2|Who wrote 'Lord of the Flies'?|William Golding|George Orwell;Aldous Huxley;Graham Greene|Schoolboys are stranded on an island.
+2|Which play features the witches' prophecy to a Scottish lord?|Macbeth|Hamlet;King Lear;Othello|Actors call it the Scottish play.
+2|In 'An Inspector Calls', what is the inspector's name?|Goole|Birling;Croft;Lestrade|Priestley wrote the play.
+2|Which series features a boy called Percy, son of Poseidon?|Percy Jackson|Artemis Fowl;Alex Rider;Septimus Heap|Rick Riordan wrote it.
+3|Which poet wrote about 'Daffodils'?|Wordsworth|Keats;Byron;Tennyson|He lived in the Lake District.
+3|What is a fourteen-line poem called?|Sonnet|Haiku;Limerick;Ode|Shakespeare wrote 154.
+@ general 3
+1|Which language has the most native speakers?|Mandarin Chinese|English;Spanish;Hindi|English leads if you count second speakers.
+1|What does the Latin phrase 'et cetera' mean?|And the rest|For example;That is;Against|We shorten it to etc.
+2|What is a word that imitates a sound called?|Onomatopoeia|Alliteration;Metaphor;Simile|Bang and hiss are examples.
+2|What is comparing things using 'like' or 'as' called?|Simile|Metaphor;Irony;Hyperbole|As brave as a lion.
+2|What is deliberate exaggeration called?|Hyperbole|Simile;Euphemism;Irony|I've told you a million times.
+2|Which scale measures earthquakes?|Richter|Beaufort;Celsius;Decibel|Beaufort measures wind.
+2|Which scale measures wind strength?|Beaufort|Richter;Mohs;Kelvin|Force 8 is a gale.
+3|Which scale measures the hardness of minerals?|Mohs|Richter;Beaufort;Scoville|Diamond is a 10.
+3|Which scale measures the heat of chillies?|Scoville|Mohs;Kelvin;Brix|Bell peppers score zero.
+3|What is the Greek letter used for the sum of numbers?|Sigma|Pi;Delta;Omega|Spreadsheets use it too.
+@ animals 3
+2|Which animal has the longest pregnancy?|African elephant|Blue whale;Giraffe;Rhino|About 22 months.
+2|What is a group of lions called?|Pride|Pack;Herd;Clan|Hyenas live in clans.
+2|Which mammal has the longest tongue for its size?|Tube-lipped bat|Giraffe;Anteater;Cow|Its tongue is longer than its body.
+3|What is the largest fish in the world?|Whale shark|Great white;Manta ray;Sunfish|It eats mostly plankton.
+3|What is the largest living reptile?|Saltwater crocodile|Komodo dragon;Anaconda;Leatherback|Big males can pass five metres.
+3|Which animal can regrow lost limbs?|Axolotl|Hedgehog;Rabbit;Tortoise|It is a salamander from Mexico.
+@ space 3
+1|What is the nearest large galaxy to the Milky Way?|Andromeda|Triangulum;Sombrero;Whirlpool|You can just see it on dark nights.
+2|What is left after a very massive star collapses?|Black hole|Red giant;Comet;Nebula only|Not even light escapes.
+2|Between which two planets is the asteroid belt?|Mars and Jupiter|Earth and Mars;Jupiter and Saturn;Venus and Earth|It holds rocky leftovers.
+2|Which space telescope launched in 1990?|Hubble|Webb;Kepler;Spitzer|Webb followed in 2021.
+3|What was the first artificial satellite?|Sputnik 1|Explorer 1;Apollo 1;Vostok 1|The USSR launched it in 1957.
+3|Which was the first woman in space?|Tereshkova|Sally Ride;Helen Sharman;Mae Jemison|She flew in 1963.
+3|What is the name of the closest star after the Sun?|Proxima Centauri|Sirius;Polaris;Betelgeuse|It is just over four light years away.
+@ sports 3
+1|How many points is a try worth in rugby union?|5|4;6;7|The conversion adds two.
+1|In tennis, what comes after 30?|40|35;45;Game|Then deuce or game.
+2|What are tennis's four biggest tournaments together called?|Grand Slam|Triple Crown;Masters;Davis Cup|Australia, France, Wimbledon and the US.
+2|How many points is a bullseye worth in darts?|50|25;60;100|The outer ring of it is 25.
+2|In which sport do teams sweep ice in front of a stone?|Curling|Bobsleigh;Ice hockey;Luge|Scotland helped invent it.
+@ football 3
+1|What is the top men's league in England called?|Premier League|Championship;League One;National League|It began in 1992.
+2|Which club has won the most European Cups?|Real Madrid|AC Milan;Liverpool;Bayern Munich|The Spanish giants lead by some way.
+2|Which Scottish clubs play the Old Firm derby?|Celtic and Rangers|Hearts and Hibs;Dundee clubs;Aberdeen and Celtic|It is played in Glasgow.
+3|Who is England men's record goalscorer?|Harry Kane|Wayne Rooney;Bobby Charlton;Gary Lineker|He passed Rooney in 2023.
+3|Which team went unbeaten in the 2003-04 Premier League?|Arsenal|Manchester United;Chelsea;Liverpool|They were called the Invincibles.
+@ tech 3
+1|What does USB stand for?|Universal Serial Bus|United System Board;Universal Storage Box;Unit Speed Bridge|It connects all sorts of gadgets.
+2|What does HTML describe?|Web pages|Printer ink;Battery life;Radio signals|It is the web's markup language.
+2|What is a trick email that steals details called?|Phishing|Spamming;Trolling;Caching|Check the sender before clicking.
+2|Who is often called the first computer programmer?|Ada Lovelace|Alan Turing;Grace Hopper;Charles Babbage|She wrote notes in 1843.
+3|Which Briton helped crack the Enigma code?|Alan Turing|Tim Berners-Lee;Clive Sinclair;James Dyson|He worked at Bletchley Park.
+3|What is one thousand gigabytes called?|Terabyte|Megabyte;Petabyte;Kilobyte|A petabyte is a thousand of those.
+@ music 3
+2|What does 'crescendo' mean?|Getting louder|Getting slower;Getting softer;Very fast|Diminuendo is the opposite.
+2|Which note lasts four beats in common time?|Semibreve|Minim;Crotchet;Quaver|A minim is half as long.
+2|Who wrote 'The Four Seasons'?|Vivaldi|Mozart;Handel;Haydn|Four violin concertos.
+@ screen 3
+1|Which wizard school house has a lion?|Gryffindor|Slytherin;Ravenclaw;Hufflepuff|Its colours are red and gold.
+2|Which film series features Katniss Everdeen?|The Hunger Games|Divergent;The Maze Runner;Twilight|Jennifer Lawrence starred.
+2|Which superhero is Peter Parker?|Spider-Man|Iron Man;Batman;The Flash|He was bitten by a spider.
+2|What is the home planet of Superman?|Krypton|Asgard;Tatooine;Vulcan|It was destroyed.
+3|Who directed 'Jaws' and 'E.T.'?|Steven Spielberg|George Lucas;James Cameron;Tim Burton|He also made Jurassic Park.
+@ gaming 3
+2|What is the best-selling video game of all time?|Minecraft|Pong;Fortnite;Wii Sports|It has sold over 300 million copies.
+2|In which series do you play as Link?|The Legend of Zelda|Metroid;Final Fantasy;Kirby|Zelda is the princess, not the hero.
+2|Which battle royale game has a 'Battle Bus'?|Fortnite|Apex Legends;PUBG;Warzone|Players jump out above the island.
+3|Which company created Sonic the Hedgehog?|Sega|Nintendo;Capcom;Atari|He was Sega's mascot in 1991.
+@ food 3
+2|Which vitamin are citrus fruits best known for?|Vitamin C|Vitamin A;Vitamin D;Vitamin B12|It helps prevent scurvy.
+2|What gives chillies their heat?|Capsaicin|Caffeine;Lactose;Gluten|Milk helps calm it.
+2|Which protein gives dough its stretch?|Gluten|Casein;Albumen;Keratin|It comes from wheat.
+3|Which country does feta cheese come from?|Greece|Italy;France;Turkey|It is made from sheep's milk.
+@ landmarks 3
+2|In which country is the Leaning Tower of Pisa?|Italy|Spain;Greece;France|The ground beneath is soft.
+2|Which city has the Brandenburg Gate?|Berlin|Vienna;Munich;Prague|It became a symbol of reunification.
+2|Which mountain has four presidents carved into it?|Mount Rushmore|Stone Mountain;Denali;Half Dome|It is in South Dakota.
+3|In which city is the Acropolis?|Athens|Rome;Sparta;Istanbul|The Parthenon sits on top.
+3|Where are the giant Moai statues?|Easter Island|Hawaii;Fiji;Galápagos|It belongs to Chile.
+@ christmas 3
+2|In which country did the Christmas tree custom start?|Germany|England;Norway;Italy|Prince Albert made it popular here.
+3|Which author's ghost story features Jacob Marley?|Charles Dickens|M. R. James;Wilkie Collins;Oscar Wilde|Marley warns Scrooge.
+@ halloween 3
+2|Which festival gave rise to Halloween?|Samhain|Beltane;Lammas;Imbolc|It marked the end of harvest.
+3|Which novel introduced Count Dracula?|Dracula|Carmilla;Frankenstein;The Vampyre|Bram Stoker published it in 1897.

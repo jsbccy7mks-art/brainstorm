@@ -1,0 +1,96 @@
+!pack opentdb-teen
+!version 1
+!source Open Trivia Database (opentdb.com), CC BY-SA 4.0. Chosen and edited for Brainstorm.
+# Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+# no explanations
+@ animals 3
+2|How many legs do butterflies have?|6|2;4;0|
+2|The Kākāpō is a large, flightless, nocturnal parrot native to which country?|New Zealand|South Africa;Australia;Madagascar|
+2|What is the name of a rabbit's abode?|Burrow|Nest;Den;Dray|
+2|Which class of animals are newts members of?|Amphibian|Fish;Reptiles;Mammals|
+2|Wombats are native to which Country?|Australia|New Zealand;Papua New Guinea;Palau|
+@ gaming 3
+2|How many differently shaped Tetris pieces are there?|7|5;6;8|
+2|In Pokemon, the ability Wonder Guard is exclusive to which Pokemon?|Shedinja|Sableye;Spiritomb;Silvally|
+2|In which year did the original Sims game release?|2000|2001;1999;1998|
+2|The "fairy" type made its debut in which generation of the Pokemon core series games?|6th|2nd;7th;4th|
+2|What ingredient is NOT used to craft a cake in Minecraft?|Bread|Wheat;Milk;Egg|
+2|What year was Super Mario Bros. released?|1985|1983;1987;1986|
+2|Which Mario spin-off game did Waluigi make his debut?|Mario Tennis|Mario Party 3;Mario Kart: Double Dash!!;Mario Golf: Toadstool Tour|
+2|Which of the following Zelda games did not feature Ganon as a final boss?|Majora's Mask|Ocarina of Time;Skyward Sword;Breath of the Wild|
+2|Which of these is a type of monster found in Minecraft?|Skeleton|Werewolf;Vampire;Minotaur|
+2|Who is Sonic's sidekick?|Tails|Shadow;Amy;Knuckles|
+@ geography 3
+2|Guyana is in which continent?|South America|Africa;North America;Asia|
+2|How many countries does the United States share a land border with?|2|1;3;4|
+2|How many time zones does China have?|1|3;4;2|
+2|In which ocean is the Réunion island?|Indian Ocean|Atlantic Ocean;South Pacific Ocean;North Pacific Ocean|
+2|The Space Needle is located in which city?|Seattle|Los Angles;Toronto;Vancouver|
+2|The longest shared border in the world can be found between which two nations?|Canada and the United States|Chile and Argentina;Russia and China;India and Pakistan|
+2|What country has a horizontal bicolor red and white flag?|Monaco|Bahrain;Malta;Liechenstein|
+2|What is Russia's second-largest city?|Saint Petersburg|Minsk;Nizhny Novgorod;Vladivostok|
+2|What is the capital of Denmark?|Copenhagen|Aarhus;Odense;Aalborg|
+2|What is the name of New Zealand's indigenous people?|Maori|Vikings;Polynesians;Samoans|
+2|What is the official language in Liechtenstein?|German|French;English;Italian|
+2|Where would you find the "Spanish Steps"?|Rome, Italy|Barcelona, Spain;Berlin, Germany;London, England|
+2|Which UK country features a dragon on their flag?|Wales|England;North Ireland;Scotland|
+2|Which city is the capital of the United States of America?|Washington D.C|Seattle;Albany;Los Angeles|
+2|Which country was NOT part of the Soviet Union?|Romania|Turkmenistan;Belarus;Tajikistan|
+2|Which of the following Arab countries does NOT have a flag containing only Pan-Arab colours?|Qatar|Kuwait;United Arab Emirates;Jordan|
+2|Which of the following countries has a flag featuring a yellow lion wielding a sword on a dark red background?|Sri Lanka|Kiribati;Scotland;Bhutan|
+2|Which of the following languages does NOT use the Latin alphabet?|Georgian|Turkish;Swahili;Vietnamese|
+2|Which small country is located between the borders of France and Spain?|Andorra|San Marino;Vatican City;Lichtenstein|
+@ history 3
+2|How many Sister Ships were related to the TItanic?|2|4;3;1|
+2|In 1939, Britain and France declared war on Germany after it invaded which country?|Poland|Czechoslovakia;Austria;Hungary|
+2|In what year did the nuclear power plant in Chernobyl melt down?|1986|1991;1975;1998|
+2|In which year was Nelson Mandela released from prison|1990|1994;1992;1980|
+2|The Ottoman Empire was dissolved after their loss in which war?|World War I|Crimean War;Serbian Revolution;Second Balkan War|
+2|The idea of Socialism was articulated and advanced by whom?|Karl Marx|Vladimir Lenin;Joseph Stalin;Vladimir Putin|
+2|What country joined the EU in 2013?|Croatia|Bulgaria;Slovenia;Turkey|
+2|What was Manfred von Richthofen's nickname?|The Red Baron|The High Flying Ace;The Blue Serpent;The Germany Gunner|
+2|What was the name commonly given to the ancient trade routes that connected the East and West of Eurasia?|Silk Road|Spice Road;Clay Road;Salt Road|
+2|What year did World War II end?|1945|1943;1947;1950|
+2|When is the Ides of March?|March 15|March 14;March 31;March 1|
+2|Which modern day country is the region that was known as Phrygia in ancient times?|Turkey|Syria;Greece;Egypt|
+2|Which of these countries remained neutral during World War II?|Switzerland|United Kingdom;France;Italy|
+2|Who discovered Penicillin?|Alexander Fleming|Marie Curie;Alfred Nobel;Louis Pasteur|
+2|Who was the first American in space?|Alan Shepard|Neil Armstrong;John Glenn;Jim Lovell|
+2|In most traditions, who was the wife of Zeus?|Hera|Aphrodite;Athena;Hestia|
+2|Which figure from Greek mythology travelled to the underworld to return his wife Eurydice to the land of the living?|Orpheus|Hercules;Perseus;Daedalus|
+2|Who was the King of Gods in Ancient Greek mythology?|Zeus|Apollo;Hermes;Poseidon|
+@ maths 3
+2|What is the mathematician Euler's first name?|Leonhard|Lionel;Andrin;Ajan|
+2|What type of angle is greater than 90°?|Obtuse|Acute;Right;Straight|
+2|Who proved Fermat's Last Theorem?|Andrew Wiles|Leonhard Euler;Carl Friedrich Gauss;Srinivasa Ramanujan|
+@ science 3
+2|How many bones are in the human body?|206|203;209;200|
+2|How many moons does the Earth have?|1|0;2;3|
+2|Rhinoplasty is a surgical procedure on what part of the human body?|Nose|Ears;Chin;Neck|
+2|The human heart has how many chambers?|4|2;6;3|
+2|What animal takes part in Schrödinger's most famous thought experiment?|Cat|Dog;Bat;Butterfly|
+2|What does the letter 'S' stand for in 'NASA'?|Space|Science;Society;Star|
+2|What is the atomic mass of Carbon?|12|14;16;10|
+2|What is the common name of the chemical compound "dihydrogen monoxide"?|Water|Methane;Ammonia;Laughing Gas|
+2|What is the hottest planet in the solar system|Venus|Jupiter;Mercury;Mars|
+2|What is the speed of light in a vacuum?|299,792,458 m/s|50,461 m/s;308,215,043 m/s;751,665,014,151 m/s|
+2|What is the standard SI unit for temperature?|Kelvin|Fahrenheit;Celsius;Rankine|
+2|What lies at the center of our galaxy?|A black hole|A wormhole;A supernova;A quasar|
+2|Which Apollo mission was the first one to land on the Moon?|Apollo 11|Apollo 10;Apollo 9;Apollo 13|
+2|Which of the following is not one of the groups on the periodic table?|Fluorines|Alkali Metals;Halogens;Noble Gases|
+2|Which type of rock is created by intense heat AND pressure?|Metamorphic|Sedimentary;Igneous;Diamond|
+@ screen 3
+2|In the show "Foster's Home For Imaginary Friends", which character had an obsession with basketball?|Wilt|Coco;Mac;Cheese|
+2|What type of animal is Disney's Bambi?|Deer|Elephant;Wolf;Mouse|
+2|Which Teenage Mutant Ninja Turtle traditionally wears an orange bandana?|Michelangelo|Leonardo;Donatello;Raphael|
+2|Which of these characters live in a pineapple under the sea in the cartoon "SpongeBob SquarePants".|SpongeBob SquarePants|Patrick Star;Squidward Tentacles;Mr. Krabs|
+2|Who is Winnie the Pooh's gloomy donkey friend?|Eeyore|Piglet;Tigger;Kanga|
+@ tech 3
+2|How many values can a single byte represent?|256|8;1;1024|
+2|In computing, how many bits are in a nibble?|4|16;32;2|
+2|On Twitter, what was the original character limit for a Tweet?|140|120;160;100|
+2|The Windows OS was developed by which company?|Microsoft|Apple;Nokia;IBM|
+2|What does SSD stand for?|Solid State Drive|Solution Source Disk;Solid State Disk;Source Solution Drive|
+2|What does the term USB stand for?|Universal Serial Bus|Universal Simtex Blot;Unified Signal Bus;Unityped Semtex Backer|
+2|What language does Node.js use?|JavaScript|Java;Java Source;Joomla Source Code|
+2|Which computer hardware device provides an interface for all other connected devices to communicate?|Motherboard|Central Processing Unit;Hard Disk Drive;Random Access Memory|

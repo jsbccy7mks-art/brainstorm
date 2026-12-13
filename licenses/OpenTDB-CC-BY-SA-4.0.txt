@@ -1,0 +1,9 @@
+Questions in app/src/main/assets/questions/opentdb_*.txt
+
+Source: Open Trivia Database, https://opentdb.com
+Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Changes made for Brainstorm: a selection was taken and sorted into age groups and subjects,
+unsuitable and out-of-date questions were removed, spellings were changed to British English
+and typing mistakes were corrected. The adapted questions are offered under the same licence.

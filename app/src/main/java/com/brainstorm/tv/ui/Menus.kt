@@ -50,7 +50,8 @@ fun HomeScreen(model: AppModel) {
                 }
                 latestHonour(model)?.let { Txt(it, 14.sp, Soft) }
             }
-            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            val update = model.updating.waiting
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(if (update) 9.dp else 12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 val wide = Modifier.width(320.dp)
                 if (canContinue) BigButton("Continue game", model::continueGame, wide, focus = first, accent = Gold)
                 BigButton("Play Brainstorm", { model.play(GameMode.CLASSIC) }, wide, focus = if (canContinue) null else first, size = 24.sp)
@@ -59,6 +60,8 @@ fun HomeScreen(model: AppModel) {
                 BigButton("Hall of Fame", model::openHall, wide)
                 BigButton("Players", model::openPlayers, wide)
                 BigButton("Settings", model::openOptions, wide)
+                // Last, so that it never moves the other buttons when it turns up.
+                if (update) BigButton("⬇️ Update available", model::openUpdate, wide, accent = Gold)
             }
         }
     }

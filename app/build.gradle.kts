@@ -15,7 +15,7 @@ android {
         targetSdk = 34
         // Each GitHub build number becomes the version code, so a newer download always installs over an older one.
         versionCode = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
-        versionName = "0.2.0"
+        versionName = "0.3.0"
     }
 
     // One permanent key, so every build can update the previous one without losing players or scores.

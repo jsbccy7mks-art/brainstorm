@@ -512,15 +512,8 @@ class GameEngine(
             timeLimitMs = limit,
             timeLeftMs = left,
             usedIds = s.usedIds + q.id,
-            usedAnswers = answerKey(q)?.let { s.usedAnswers + it } ?: s.usedAnswers,
+            usedAnswers = q.answerKey?.let { s.usedAnswers + it } ?: s.usedAnswers,
         )
-    }
-
-    /** Null for answers that are too common to mean two questions are the same (numbers, true or false). */
-    private fun answerKey(q: Question): String? {
-        if (q.format == Format.TRUE_FALSE) return null
-        val a = Packs.normalise(q.answer.substringAfter('='))
-        return if (a.length < 3 || a.any { it.isDigit() }) null else a
     }
 
     private fun eligible(
@@ -545,7 +538,7 @@ class GameEngine(
             if (type != RoundType.PICTURE && type != RoundType.CHOICE && q.format == Format.PICTURE) return false
         }
         if (level < 3 && q.id in s.usedIds) return false
-        if (level < 1 && answerKey(q)?.let { it in s.usedAnswers } == true) return false
+        if (level < 1 && q.answerKey?.let { it in s.usedAnswers } == true) return false
         if (level < 2 && (q.rating < Ability.lower(age) || age > q.maxAge)) return false
         return true
     }

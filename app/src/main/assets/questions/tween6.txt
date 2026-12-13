@@ -1,0 +1,13 @@
+!pack tween-f
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ logic 2
+1|What comes next: 100, 90, 80, 70?|60|50;65;75|Down in tens.
+2|What comes next: 64, 32, 16, 8?|4|2;6;0|Halving each time.
+2|What comes next: A, C, E, G?|I|H;J;K|Skip one letter.
+@ everyday 2
+2|What does the green man at a crossing mean?|Safe to cross|Stop;Run;Cycle only|Still look both ways.
+2|What is the recycling symbol made of?|Three arrows|A green leaf;A bin;Two circles|They chase each other round.
+2|What is a sign with a red circle telling you?|You must not|You may park;A hospital;Services ahead|Red rings forbid.
+3|What do the letters 'RSVP' ask you to do?|Reply|Bring food;Dress up;Arrive early|From French.
+3|What do the letters 'PS' mean at the end of a letter?|Postscript|Please send;Personal secret;Post service|An afterthought.

@@ -1,0 +1,90 @@
+!pack teen-c
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ science 3
+1|Which planet does geology mainly study?|Earth|Mars;Venus;Saturn|Geo means Earth.
+1|What is the study of living things called?|Biology|Physics;Chemistry;Geology|Bios means life.
+1|What is the study of matter and energy called?|Physics|Biology;History;Botany|It covers forces and light.
+1|What is the study of plants called?|Botany|Zoology;Geology;Anatomy|Zoology is animals.
+1|Which force keeps the Moon orbiting Earth?|Gravity|Friction;Magnetism;Upthrust|It acts across empty space.
+2|What is the energy of movement called?|Kinetic|Potential;Thermal;Chemical|Stored energy of height is potential.
+2|What is the bending of light through glass called?|Refraction|Reflection;Diffraction;Absorption|It makes a straw look bent.
+2|What do we call a material that does not conduct electricity?|Insulator|Conductor;Resistor only;Magnet|Plastic is a good one.
+2|What are the three everyday states of matter?|Solid, liquid, gas|Hot, warm, cold;Rock, water, air;Acid, salt, base|Plasma is often called a fourth.
+2|What is the chemical formula for table salt?|NaCl|KCl;CaCO3;HCl|Sodium and chlorine.
+2|Which organ stores bile?|Gall bladder|Appendix;Spleen;Bladder|The liver makes the bile.
+3|Which part of blood helps it clot?|Platelets|Red cells;White cells;Plasma alone|They gather at a cut.
+3|Which structure connects muscle to bone?|Tendon|Ligament;Cartilage;Nerve|Ligaments join bone to bone.
+3|What is the gap between two nerve cells called?|Synapse|Axon;Dendrite;Neuron|Chemicals carry the signal across.
+@ maths 3
+1|What is 3 squared plus 4 squared?|25|14;24;49|It makes the 3-4-5 triangle.
+1|What is half of a half?|A quarter|A whole;A third;An eighth|Halve it twice.
+2|What is one third of 90?|30|33;45;27|90 divided by 3.
+2|What is 12.5 per cent as a fraction?|One eighth|One sixth;One tenth;One quarter|Half of a quarter.
+2|If 3x = 21, what is x?|7|6;8;63|Divide both sides by 3.
+2|If x + 9 = 15, what is x?|6|5;7;24|Subtract 9.
+2|What is the next square number after 49?|64|56;60;81|8 times 8.
+3|What is the lowest common multiple of 4 and 6?|12|2;10;24|The first number both divide.
+3|What is the highest common factor of 18 and 24?|6|3;9;72|The biggest that divides both.
+3|What is the probability of heads on a fair coin?|A half|A quarter;A third;Certain|Two equal outcomes.
+@ history 3
+2|Who built the aqueducts that carried water to Rome?|Romans|Vikings;Aztecs;Mongols|Many still stand.
+2|Which period came after the Stone Age?|Bronze Age|Iron Age;Middle Ages;Tudor age|The Iron Age followed it.
+2|Which age came after the Bronze Age?|Iron Age|Stone Age;Space Age;Ice Age|Iron made tougher tools.
+2|What did the Industrial Revolution rely on for power?|Steam|Nuclear;Solar;Wind only|Coal heated the water.
+2|Who was the Queen's husband in Victorian times?|Prince Albert|Prince Philip;Prince George;Lord Melbourne|He championed the 1851 exhibition.
+3|Which country gave the USA the Statue of Liberty?|France|Britain;Spain;Italy|It arrived in 1885.
+3|What was the name of the Pilgrims' ship in 1620?|Mayflower|Santa Maria;Endeavour;Golden Hind|It sailed from Plymouth.
+3|Which explorer led the first trip round the world?|Magellan|Columbus;Cook;Drake|He died before it finished.
+3|Which British captain mapped New Zealand in 1769?|James Cook|Francis Drake;Walter Raleigh;Horatio Nelson|His ship was Endeavour.
+@ geography 3
+1|What is a river's end at the sea called?|Mouth|Source;Bank;Bed|It starts at the source.
+1|What do we call where a river begins?|Source|Mouth;Delta;Estuary|Often up in the hills.
+2|What is a fan of land at a river mouth called?|Delta|Meander;Gorge;Spit|The Nile has a famous one.
+2|What is a bend in a river called?|Meander|Delta;Tributary;Waterfall|It winds across flat land.
+2|What is a stream that joins a bigger river called?|Tributary|Delta;Estuary;Canal|The Cherwell joins the Thames.
+2|What is a slow-moving river of ice called?|Glacier|Iceberg;Avalanche;Fjord|It carves valleys.
+3|What is the line where tectonic plates meet?|Plate boundary|Equator;Fault of latitude;Contour|Earthquakes cluster there.
+3|What do contour lines on a map show?|Height|Rainfall;Temperature;Roads|Close lines mean steep ground.
+@ general 3
+1|What is a doctor for children called?|Paediatrician|Podiatrist;Optician;Orthodontist|A podiatrist treats feet.
+2|What is a doctor for the skin called?|Dermatologist|Cardiologist;Neurologist;Dentist|Derma means skin.
+2|What is a doctor for the heart called?|Cardiologist|Dermatologist;Neurologist;Optician|Cardia means heart.
+2|What does the prefix 'sub' usually mean?|Under|Over;Around;Against|As in submarine.
+2|What does the prefix 'tele' usually mean?|Far off|Small;Twice;Before|As in telescope.
+2|What does the prefix 'aqua' refer to?|Water|Air;Fire;Earth|As in aquarium.
+3|What is a word that describes a noun?|Adjective|Verb;Adverb;Pronoun|Red, tall and happy are examples.
+3|What is a word that describes a verb?|Adverb|Adjective;Noun;Conjunction|Quickly is one.
+3|What is a 'doing' word called?|Verb|Noun;Article;Adjective|Run and jump are verbs.
+@ books 3
+2|What is the main character of a story often called?|Protagonist|Antagonist;Narrator;Author|The antagonist opposes them.
+2|What is a story's villain or opponent called?|Antagonist|Protagonist;Editor;Chorus|They stand in the hero's way.
+3|Which Shakespeare play features Puck?|A Midsummer Night's Dream|The Tempest;Macbeth;Hamlet|Puck is a mischievous sprite.
+3|Which Shakespeare play is about a prince of Denmark?|Hamlet|Othello;King Lear;Macbeth|He sees his father's ghost.
+@ animals 3
+2|What do we call animals in danger of dying out?|Endangered|Extinct;Domestic;Invasive|Extinct means already gone.
+2|What is it called when animals travel with the seasons?|Migration|Hibernation;Camouflage;Moulting|Swallows do it.
+2|What is blending into the background called?|Camouflage|Mimicry only;Migration;Moulting|Moths are good at it.
+3|What do we call shedding skin or feathers?|Moulting|Migrating;Nesting;Grazing|Snakes leave whole skins.
+@ space 3
+2|What is a natural body orbiting a planet?|Moon|Star;Comet;Galaxy|Earth has one.
+2|What do we call the path a planet takes?|Orbit|Axis;Rotation;Tail|It is slightly oval.
+3|What is the imaginary line a planet spins around?|Axis|Orbit;Equator;Meridian|Earth's is tilted.
+3|What is a cloud of gas where stars form?|Nebula|Quasar;Asteroid;Comet|Orion has a famous one.
+@ tech 3
+2|What does 'offline' mean?|Not connected|Switched off;Battery low;On silent|Many games still work offline.
+2|What is a copy of files kept for safety called?|Backup|Download;Cache;Screenshot|Make one before disaster.
+3|What is a set of step-by-step instructions called?|Algorithm|Pixel;Browser;Server|Recipes are a bit like them.
+3|What is a mistake in a computer program called?|Bug|Byte;Link;Icon|Testing helps find them.
+@ sports 3
+2|In which sport is there a 'free throw'?|Basketball|Cricket;Golf;Rowing|Worth one point each.
+2|In which sport do you find a 'scrum'?|Rugby|Tennis;Netball;Hockey|Forwards bind and push.
+3|In which sport is an 'LBW' decision given?|Cricket|Football;Baseball;Croquet|Leg before wicket.
+3|In which sport might you do a 'tumble turn'?|Swimming|Gymnastics;Skiing;Diving|It saves time at the wall.
+@ food 3
+2|Which food group are bread and pasta mainly in?|Carbohydrates|Proteins;Fats;Vitamins|They give you energy.
+3|What gives leafy greens their green colour?|Chlorophyll|Carotene;Melanin;Iron|It traps light.
+@ everyday 3
+1|What does a smoke alarm warn you of?|Fire|Burglars;Floods;Frost|Test it often.
+2|What should you do first in a house fire?|Get out, call 999|Hide;Pack a bag;Open windows|Never go back inside.
+2|What does a triangle with an exclamation mark mean?|Warning|Parking;Hospital;Toilets|Take care.

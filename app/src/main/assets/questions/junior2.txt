@@ -1,0 +1,149 @@
+!pack junior-b
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ science 1
+1|Which organ do you think with?|Brain|Heart;Liver;Skin|The brain controls your body.
+1|What does water turn into when it boils?|Steam|Ice;Snow;Mud|Steam is water as a gas.
+1|Which of these will a magnet pull?|Iron nail|Plastic cup;Wooden spoon;Glass marble|Magnets attract iron and steel.
+1|Which force pulls things down to the ground?|Gravity|Magnetism;Electricity;Sound|Gravity pulls you back when you jump.
+1|Which of these is a source of light?|A torch|A mirror;A spoon;A window|A torch makes its own light.
+2|What do we call animals that eat only plants?|Herbivores|Carnivores;Omnivores;Predators|Cows and rabbits are herbivores.
+2|What do we call animals that eat only meat?|Carnivores|Herbivores;Omnivores;Producers|Lions are carnivores.
+2|Which is the hardest part of your body?|Tooth enamel|Hair;Skin;Ear lobe|Enamel covers your teeth.
+2|What is the large bone in your head called?|Skull|Rib;Spine;Hip|It protects your brain.
+2|What protects your heart and lungs?|Ribs|Elbows;Knees;Toes|Your ribcage is like a shield.
+2|At what temperature does water freeze, in Celsius?|0|10;50;100|Zero degrees turns water to ice.
+2|Which of these is a mammal?|Dolphin|Shark;Trout;Octopus|Dolphins breathe air and feed their young milk.
+2|Which of these is a reptile?|Lizard|Frog;Newt;Salmon|Reptiles have dry, scaly skin.
+2|Which of these is an amphibian?|Frog|Snake;Tortoise;Crocodile|Amphibians live in water and on land.
+3|What is it called when a solid turns into a liquid?|Melting|Freezing;Boiling;Condensing|Chocolate melts in your hand.
+3|What is it called when a liquid turns into a gas?|Evaporating|Freezing;Melting;Setting|Puddles evaporate in the sun.
+3|Which part of a flower makes pollen?|Stamen|Stem;Root;Leaf|Bees carry the pollen.
+3|What do we call a scientist who studies rocks?|Geologist|Biologist;Chemist;Vet|Geo means Earth.
+@ space 1
+1|What goes around the Earth and shines at night?|The Moon|The Sun;Mars;A cloud|The Moon reflects sunlight.
+1|What is the Sun?|A star|A planet;A moon;A comet|It is our nearest star.
+2|Which planet is called the Red Planet?|Mars|Venus;Saturn;Neptune|Its dust is rusty red.
+2|Which is the biggest planet?|Jupiter|Saturn;Earth;Neptune|More than 1,000 Earths could fit inside.
+2|How long does the Earth take to spin once?|One day|One year;One month;One hour|That gives us day and night.
+@ geography 1
+1|Which is the largest ocean?|Pacific|Atlantic;Indian;Arctic|It covers about a third of the Earth.
+1|Which continent is the United Kingdom in?|Europe|Asia;Africa;Australia|The UK is off the coast of France.
+1|Which continent is Egypt in?|Africa|Europe;South America;Antarctica|The River Nile flows through it.
+1|Which is the coldest continent?|Antarctica|Africa;Asia;Europe|It is covered in ice.
+1|What do we call land with water all around it?|Island|Valley;Desert;Forest|Great Britain is an island.
+1|What do we call a very dry, sandy place?|Desert|Jungle;Marsh;Glacier|Very little rain falls there.
+1|What do we call a mountain that can erupt?|Volcano|Cliff;Dune;Valley|Hot lava can come out.
+2|Which river runs through London?|Thames|Severn;Mersey;Clyde|It flows under Tower Bridge.
+2|Which sea is between England and Ireland?|Irish Sea|North Sea;Black Sea;Red Sea|Ferries cross it every day.
+2|In which country do kangaroos live in the wild?|Australia|Canada;India;Brazil|They are a symbol of Australia.
+2|Which country is home to the giant panda?|China|Japan;India;Russia|Wild pandas live in Chinese mountains.
+2|Which continent is Brazil in?|South America|North America;Africa;Europe|It is the largest country there.
+2|How many continents are there usually said to be?|7|5;6;8|Including Antarctica.
+3|What is the longest river in Great Britain?|Severn|Thames;Trent;Tay|It rises in Wales.
+3|What is the highest mountain in Wales?|Snowdon|Ben Nevis;Scafell Pike;Pen y Fan|It is also called Yr Wyddfa.
+3|What is the highest mountain in England?|Scafell Pike|Helvellyn;Ben Nevis;Snowdon|It is in the Lake District.
+@ general 1
+1|How many hours are in a day?|24|12;20;30|Day and night together.
+1|What colour do you get on a go signal at traffic lights?|Green|Red;Amber;Blue|Green means go.
+1|Which of these is a vowel?|E|B;T;M|The vowels are A, E, I, O and U.
+1|What shape is a football pitch?|Rectangle|Circle;Triangle;Hexagon|It has two long sides.
+2|How many seconds are in a minute?|60|30;100;24|Sixty seconds make one minute.
+2|What do we call a baby's first set of teeth?|Milk teeth|Sweet teeth;Wisdom teeth;Sharp teeth|They fall out as you grow.
+2|Which tool measures temperature?|Thermometer|Ruler;Compass;Scales|It tells you how hot or cold.
+2|Which tool shows which way is north?|Compass|Thermometer;Calendar;Ruler|Its needle points north.
+2|What do you call someone who writes books?|Author|Chef;Plumber;Pilot|Authors make up stories too.
+@ maths 1
+1|What is 7 add 8?|15|14;16;13|Seven and eight make fifteen.
+1|What is 20 take away 6?|14|12;16;13|Count back six from twenty.
+1|What is double 9?|18|16;19;81|Nine and nine.
+1|What is half of 30?|15|10;20;13|Two fifteens make thirty.
+2|What is 6 times 4?|24|20;28;18|Six fours are twenty-four.
+2|What is 7 times 5?|35|30;40;32|Seven fives are thirty-five.
+2|What is 40 divided by 5?|8|6;9;7|Five eights are forty.
+2|How many sides does an octagon have?|8|6;7;10|An octopus has eight arms too.
+2|What is a quarter of 20?|5|4;10;8|Share twenty into four.
+2|Which of these is an odd number?|17|12;20;8|Odd numbers cannot be halved evenly.
+2|Which of these is an even number?|14|9;15;21|Even numbers split into two equal halves.
+3|What is 8 times 7?|56|54;48;64|Five, six, seven, eight: 56 is 7 times 8.
+3|What is 9 times 6?|54|56;45;63|Nine sixes are fifty-four.
+3|What is 125 plus 75?|200|190;210;175|They make a neat two hundred.
+@ animals 1
+2|What do we call animals that are awake at night?|Nocturnal|Aquatic;Extinct;Tame|Owls and badgers are nocturnal.
+2|How many arms does an octopus have?|8|6;10;4|Octo means eight.
+2|Which animal is the largest on land?|African elephant|Hippo;Giraffe;Rhino|Its ears are huge.
+2|What are baby swans called?|Cygnets|Ducklings;Goslings;Chicks|They are grey and fluffy.
+2|Which animal sleeps hanging upside down?|Bat|Owl;Fox;Badger|Its feet grip the roof.
+2|Which of these animals is extinct?|Dodo|Panda;Tiger;Koala|The dodo died out long ago.
+2|What do frogs lay in ponds?|Frogspawn|Nests;Pollen;Seeds|It looks like jelly with dots.
+3|Which bird can fly backwards?|Hummingbird|Robin;Pigeon;Crow|Its wings beat very fast.
+3|Where do polar bears live?|The Arctic|The Antarctic;The Sahara;The Amazon|Penguins live at the other end.
+@ food 1
+1|Which fruit is dried to make raisins?|Grapes|Plums;Apricots;Figs|Dried in the sun or ovens.
+1|What is flour usually made from?|Wheat|Sugar;Milk;Salt|Wheat grains are ground up.
+2|What is dried to make a prune?|Plum|Grape;Apricot;Date|A prune is a dried plum.
+2|Which country is famous for pizza?|Italy|China;Mexico;Sweden|The Margherita comes from Naples.
+2|Which food is made by churning cream?|Butter|Bread;Jam;Pasta|Shake cream long enough and see.
+2|Which of these grows on a tree?|Apple|Carrot;Potato;Onion|Orchards are full of apple trees.
+3|Which bean is used to make chocolate?|Cocoa|Coffee;Soya;Runner|Cocoa beans grow in pods.
+3|What is sushi usually made with?|Rice|Pasta;Bread;Oats|It comes from Japan.
+@ sports 1
+1|In which sport do you try to score a goal with a stick?|Hockey|Netball;Rugby;Darts|Players hit a small ball.
+1|Which sport takes place in a swimming pool?|Water polo|Rowing;Skiing;Fencing|Players swim and throw.
+2|Which sport uses bats, balls and wickets?|Cricket|Rounders;Baseball;Croquet|Stumps and bails make a wicket.
+2|In tennis, what does the score 'love' mean?|Zero|One;Fifteen;The winner|Love means no points.
+3|In which sport do you throw darts at a board?|Darts|Archery;Bowls;Snooker|Aim for the bullseye.
+@ football 1
+1|How many players from one team start a football match?|11|9;10;12|Including the goalkeeper.
+1|Which player is allowed to use their hands?|Goalkeeper|Striker;Winger;Defender|Only inside the penalty area.
+2|How long is each half of a football match?|45 minutes|30 minutes;60 minutes;20 minutes|Plus any added time.
+2|What do you take when the ball goes over the side line?|Throw-in|Corner;Penalty;Goal kick|Both hands, over your head.
+@ books 1
+1|What is the name of the girl in 'Alice in Wonderland'?|Alice|Wendy;Dorothy;Lucy|She followed a white rabbit.
+1|Where does Peter Pan live?|Neverland|Narnia;Oz;Wonderland|Nobody grows up there.
+2|What is the name of Harry Potter's school?|Hogwarts|Brookfield;Narnia;Crunchem Hall|He arrives there by train.
+2|In 'Charlie and the Chocolate Factory', who owns the factory?|Willy Wonka|Mr Wormwood;Mr Twit;Boggis|He hid golden tickets.
+2|In which book does a spider write words in her web?|Charlotte's Web|The Twits;The BFG;Stig of the Dump|Charlotte saves a pig called Wilbur.
+3|What is the name of the terrible headmistress in 'Matilda'?|Miss Trunchbull|Miss Honey;Mrs Twit;Aunt Sponge|Miss Honey is the kind teacher.
+3|Which creature did the Gruffalo's mouse invent?|The Gruffalo|The Snort;The Zog;The Smed|Then he met it in the wood.
+@ screen 1
+1|Who is Woody's space ranger friend?|Buzz Lightyear|Rex;Hamm;Slinky|To infinity and beyond!
+1|What is the name of the lion cub in 'The Lion King'?|Simba|Nala;Scar;Timon|He grows up to be king.
+2|In 'Frozen', what is Elsa's sister called?|Anna|Ariel;Merida;Belle|Anna goes to find Elsa.
+2|In 'Encanto', what is the family's magical house called?|Casita|Villa;Castillo;Palacio|It can move its tiles and doors.
+2|Which colour is the minion in most films?|Yellow|Blue;Green;Pink|They love bananas.
+2|In 'Shrek', what is Shrek?|An ogre|A troll;A goblin;A dwarf|He lives in a swamp.
+3|In 'Moana', what is the name of the demigod?|Maui|Tamatoa;Heihei;Pua|He has a magic fish hook.
+3|What is the name of the rat who cooks in 'Ratatouille'?|Remy|Emile;Django;Linguini|He dreams of being a chef.
+@ music 1
+2|How many strings does a violin have?|4|3;5;6|Played with a bow.
+2|Which family does the drum belong to?|Percussion|Brass;Strings;Woodwind|You hit or shake percussion.
+3|What do we call a group of singers?|Choir|Band;Orchestra pit;Squad|They sing together.
+3|Who stands at the front and leads an orchestra?|Conductor|Drummer;Singer;Composer|They keep everyone in time.
+@ gaming 1
+1|Which plumber wears a red cap in video games?|Mario|Sonic;Link;Kirby|His brother is Luigi.
+1|What is Mario's brother called?|Luigi|Wario;Toad;Yoshi|He wears green.
+2|In Minecraft, what do you use to make planks?|Wood logs|Sand;Stone;Water|One log makes four planks.
+2|Which green creature in Minecraft hisses and explodes?|Creeper|Zombie;Slime;Enderman|Run when you hear it!
+2|What is the yellow Pokémon with red cheeks called?|Pikachu|Eevee;Meowth;Psyduck|It makes electricity.
+3|What is the name of the princess Mario often rescues?|Princess Peach|Princess Zelda;Princess Elsa;Princess Fiona|She rules the Mushroom Kingdom.
+3|What do you collect for points in many Sonic games?|Rings|Coins;Stars;Shells|Lose them when you are hit.
+@ logic 1
+2|What comes next: 30, 27, 24, 21?|18|19;17;20|Take away three each time.
+2|If today is Friday, what day is it in two days?|Sunday|Saturday;Monday;Thursday|Saturday, then Sunday.
+2|Which one is the odd one out?|Trout|Robin;Sparrow;Blackbird|The others are birds.
+3|Tom is taller than Sam. Sam is taller than Ali. Who is shortest?|Ali|Tom;Sam;They are equal|Ali is shorter than both.
+@ everyday 1
+1|What do you wear to keep safe on a bike?|Helmet|Crown;Scarf;Apron|It protects your head.
+2|Which bin item can usually be recycled?|Glass bottle|Banana skin;Used tissue;Nappy|Glass can be melted and reused.
+2|What do you call money you get back after paying?|Change|Rent;Tax;Deposit|Count your change.
+2|Which of these uses electricity?|Kettle|Spoon;Book;Bucket|A kettle heats water.
+3|What is the list of days and months called?|Calendar|Atlas;Menu;Timetable|It helps you plan.
+3|Which book helps you find what a word means?|Dictionary|Atlas;Cookbook;Diary|Words are in A to Z order.
+@ christmas 1
+2|Which plant do people kiss under?|Mistletoe|Holly;Ivy;Fern|It has white berries.
+3|How many reindeer pull the sleigh in the old poem?|8|6;9;12|Rudolph joined later.
+@ halloween 1
+1|Which date is Halloween?|31 October|1 October;5 November;31 December|The last night of October.
+2|What animal is often linked with witches?|Black cat|Sheep;Duck;Horse|Witches' familiars in old tales.
+3|What is a hollowed-out pumpkin lantern called?|Jack-o'-lantern|Will-o'-the-wisp;Tin lantern;Hallow lamp|Faces are carved into it.

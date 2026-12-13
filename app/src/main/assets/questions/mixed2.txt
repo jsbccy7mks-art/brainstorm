@@ -1,0 +1,65 @@
+!pack mixed-b
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ everyday 0
+1|What do you use to carry your things to school?|Bag|Plate;Shoe;Spoon|Pack it the night before.
+1|What do you build a sandcastle with?|Sand|Milk;Paper;Wool|A bucket and spade help.
+1|What goes on a bed to keep you warm?|Duvet|Ladder;Saucepan;Doormat|Snuggle under it.
+2|What do you blow up for a party?|Balloons|Forks;Socks;Books|Do not let go!
+2|What do you use to cross a river without getting wet?|Bridge|Ladder;Fence;Gate|Trip trap, over the top.
+@ animals 0
+1|Which animal likes to roll in mud on a farm?|Pig|Goldfish;Parrot;Bee|Mud keeps pigs cool.
+2|Which animal has a red breast and visits gardens?|Robin|Crow;Seagull;Penguin|Often on winter cards.
+2|Which animal has a bushy tail and buries nuts?|Squirrel|Frog;Cow;Duck|It saves food for winter.
+@ general 2
+2|What is the name for a young person aged 13 to 19?|Teenager|Toddler;Pensioner;Infant|The ages end in teen.
+2|What do we call a person who cannot see?|Blind|Deaf;Mute;Colour blind|Many read Braille.
+2|What is a place where planes take off and land?|Airport|Harbour;Depot;Station|Runways are its long roads.
+2|What is a place where ships load and unload?|Harbour|Airport;Depot;Siding|Also called a port.
+@ science 2
+2|What do we call water vapour you can see on a cold day?|Condensation|Evaporation;Smoke;Frost|Your breath turns to tiny drops.
+2|Which metal is attracted to a magnet?|Iron|Copper;Gold;Aluminium|Steel contains it.
+2|What do batteries store?|Energy|Water;Air;Light beams|They store it as chemicals.
+@ geography 3
+2|Which country has the city of Dubrovnik?|Croatia|Italy;Greece;Slovenia|It sits on the Adriatic.
+2|Which country has the city of Kraków?|Poland|Czech Republic;Hungary;Austria|Its old square is huge.
+2|Which country has the city of Porto?|Portugal|Spain;Italy;Brazil|Port wine takes its name from it.
+3|Which country has the city of Antwerp?|Belgium|Netherlands;France;Germany|A great port for diamonds.
+3|Which country has the city of Gdańsk?|Poland|Germany;Lithuania;Latvia|A Baltic shipbuilding city.
+@ geography 4
+2|Which country has the city of Cusco?|Peru|Bolivia;Chile;Ecuador|Once the Inca capital.
+2|Which country has the city of Kyoto?|Japan|China;South Korea;Vietnam|It was once the capital.
+3|Which country has the city of Varanasi?|India|Nepal;Pakistan;Bangladesh|It stands on the Ganges.
+3|Which country has the city of Isfahan?|Iran|Iraq;Turkey;Uzbekistan|Famous for blue tiles.
+3|Which country has the city of Samarkand?|Uzbekistan|Iran;Kazakhstan;Turkmenistan|A great Silk Road city.
+@ science 3
+2|Which star-shaped sea creature can regrow an arm?|Starfish|Jellyfish;Sea urchin;Anemone|It is not really a fish.
+2|Which gas do we breathe out more of than we breathe in?|Carbon dioxide|Oxygen;Argon;Nitrogen|Our cells produce it.
+@ history 2
+2|Which people wore togas?|Romans|Vikings;Tudors;Aztecs|A long wrapped cloth.
+2|Which age of history had knights and castles?|Middle Ages|Stone Age;Victorian age;Space Age|Also called medieval times.
+2|Which queen wore black for decades after being widowed?|Victoria|Elizabeth I;Anne;Mary I|She mourned Prince Albert.
+@ books 1
+2|What kind of animal is the Highway Rat?|A rat|A cat;A toad;A crow|Julia Donaldson wrote the story.
+2|In 'The Snowman', what do the boy and snowman do?|Fly|Sail;Drive a bus;Bake|Raymond Briggs drew it.
+@ sports 2
+2|What shape is a rugby ball?|Oval|Round;Square;Flat|It bounces in odd ways.
+2|Which sport is played on ice with brooms and stones?|Curling|Bowls;Skiing;Hockey|Shouting is part of it.
+@ food 2
+2|Which food is made from fermented milk?|Yoghurt|Jam;Honey;Jelly|Friendly bacteria make it.
+2|What are crisps made from?|Potatoes|Rice only;Bread;Apples|Thinly sliced and fried.
+@ maths 4
+2|What is 15 squared?|225|215;250;200|15 times 15.
+2|What is 2 to the power of 10?|1024|100;512;2000|Computers like this number.
+3|What is the cube root of 125?|5|25;15;4|5 x 5 x 5.
+@ general 5
+2|What is the word for a government's yearly spending plan?|Budget|Census;Treaty;Bill of rights|The Chancellor delivers it.
+2|What is an official count of the population called?|Census|Budget;Referendum;Audit|The UK's is every ten years.
+2|What is a public vote on a single question called?|Referendum|Election;Census;By-election|Yes or no, usually.
+2|What is an election for a single vacant seat called?|By-election|Referendum;Primary;Run-off|Held between general elections.
+@ music 5
+2|Which voice is the highest in a typical choir?|Soprano|Alto;Tenor;Bass|Alto comes next.
+2|Which male voice is the lowest?|Bass|Tenor;Baritone;Alto|Baritone sits between.
+@ animals 3
+2|What do we call an animal that eats dead animals it finds?|Scavenger|Predator;Grazer;Parasite|Vultures are famous ones.
+2|What do we call a creature living off another and harming it?|Parasite|Scavenger;Predator;Partner|A tick is one.

@@ -1,0 +1,131 @@
+!pack youth-b
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ science 4
+1|Which blood type is often called the universal donor?|O negative|AB positive;A positive;B negative|AB positive can receive from anyone.
+1|What is the process of cell division for growth?|Mitosis|Meiosis;Osmosis;Diffusion|Meiosis makes sex cells.
+2|Which subatomic particle determines the element?|Proton|Neutron;Electron;Photon|The proton number is the atomic number.
+2|What are atoms of one element with different masses?|Isotopes|Ions;Isomers;Allotropes|They differ in neutrons.
+2|What is an atom that has gained or lost electrons?|Ion|Isotope;Isomer;Molecule|It carries a charge.
+2|Diamond and graphite are two forms of which element?|Carbon|Silicon;Boron;Sulfur|Forms like this are called allotropes.
+2|What is Newton's third law about?|Action and reaction|Inertia;Gravity;Acceleration|Every force has an equal partner.
+2|In E = mc squared, what does c stand for?|Speed of light|Charge;Constant of gravity;Current|Einstein's famous equation.
+2|Which vitamin helps blood to clot?|Vitamin K|Vitamin A;Vitamin C;Vitamin E|Leafy greens are rich in it.
+2|Which part of the brain mainly controls balance?|Cerebellum|Cerebrum;Medulla;Hippocampus|The name means little brain.
+3|What is releasing energy without oxygen called?|Anaerobic respiration|Photosynthesis;Digestion;Osmosis|It builds up lactic acid in muscles.
+3|Which law says voltage equals current times resistance?|Ohm's law|Boyle's law;Hooke's law;Faraday's law|V = IR.
+3|Which law links a spring's stretch to the force on it?|Hooke's law|Ohm's law;Newton's law;Charles's law|It holds up to a limit.
+3|What is the number of particles in one mole, roughly?|6 x 10^23|6 x 10^3;3 x 10^8;9 x 10^31|It is Avogadro's number.
+3|Which scientist proposed the uncertainty principle?|Heisenberg|Bohr;Planck;Schrödinger|You cannot know position and momentum exactly.
+@ maths 4
+1|What is the gradient of the line y = 3x + 2?|3|2;5;1.5|In y = mx + c, m is the gradient.
+1|What is 20 per cent off a price of 45 pounds?|36 pounds|25 pounds;40 pounds;35 pounds|Twenty per cent of 45 is 9.
+2|What is the area of a circle?|Pi r squared|2 pi r;Pi d;4 pi r squared|2 pi r is the circumference.
+2|What is 5 factorial?|120|25;60;720|5 x 4 x 3 x 2 x 1.
+2|What is any non-zero number to the power of zero?|1|0;The number;Undefined|A handy rule of indices.
+3|In which sequence is each term the sum of the two before?|Fibonacci|Arithmetic;Geometric;Harmonic|1, 1, 2, 3, 5, 8.
+3|What is the sine of 30 degrees?|0.5|0.25;0.71;1|Half: a useful one to remember.
+3|How many degrees is one radian, roughly?|57|31;90;180|180 divided by pi.
+3|What is the base 10 logarithm of 1,000?|3|2;4;10|Ten cubed is 1,000.
+@ history 4
+1|In which year did the UK join the EEC?|1973|1957;1975;1992|A referendum followed in 1975.
+1|In which year did the UK leave the European Union?|2020|2016;2018;2022|The vote was in 2016.
+2|Who was US President during the Cuban Missile Crisis?|John F. Kennedy|Eisenhower;Nixon;Lyndon Johnson|It happened in 1962.
+2|What was the Allied landing of 6 June 1944 called?|D-Day|VE Day;Dunkirk;The Blitz|It was in Normandy.
+2|From which beaches were troops evacuated in 1940?|Dunkirk|Calais;Dieppe;Normandy|Little boats helped.
+2|Which treaty formally ended the First World War with Germany?|Versailles|Utrecht;Paris;Vienna|It was signed in 1919.
+2|Who was Prime Minister when the NHS was founded?|Clement Attlee|Churchill;Anthony Eden;Harold Wilson|His government came in 1945.
+2|Which English king signed Magna Carta?|John|Richard I;Henry II;Edward I|Barons forced his hand in 1215.
+2|In which year was slavery abolished in most British colonies?|1833|1707;1867;1928|The slave trade was banned in 1807.
+2|Who led the Parliamentarians to power in the Civil War?|Oliver Cromwell|Prince Rupert;Thomas More;John Churchill|He later became Lord Protector.
+2|What was the 1917 uprising in Russia called?|Russian Revolution|Boxer Rebellion;Easter Rising;Prague Spring|Lenin's Bolsheviks took power.
+3|In which year was the Act of Union joining England and Scotland?|1707|1603;1801;1666|The crowns joined earlier, in 1603.
+3|Which battle in 1314 was a great Scottish victory?|Bannockburn|Stirling Bridge;Culloden;Flodden|Robert the Bruce led it.
+3|Which 1746 battle ended the Jacobite rising?|Culloden|Bannockburn;Prestonpans;Naseby|Bonnie Prince Charlie fled.
+3|Which Roman city was buried by Vesuvius in AD 79?|Pompeii|Ostia;Carthage;Ravenna|Herculaneum was buried too.
+@ geography 4
+2|What is the capital of New York State?|Albany|New York City;Buffalo;Rochester|The big city is not the capital.
+2|What is the capital of California?|Sacramento|Los Angeles;San Francisco;San Diego|It grew with the gold rush.
+2|Which is Europe's longest river?|Volga|Danube;Rhine;Dnieper|It flows into the Caspian.
+2|Which African country was never colonised for long?|Ethiopia|Kenya;Ghana;Senegal|Italy occupied it only from 1936 to 1941.
+2|Which country's capital is Bern?|Switzerland|Austria;Belgium;Luxembourg|Zurich is bigger.
+2|Which European country is divided into cantons?|Switzerland|Austria;Belgium;Netherlands|There are 26 of them.
+2|Which sea does the River Danube flow into?|Black Sea|Adriatic;Caspian;Baltic|Its delta is in Romania and Ukraine.
+3|Which is the highest capital city in the world?|La Paz|Quito;Kathmandu;Bogotá|It is Bolivia's seat of government.
+3|Which country has the longest coastline?|Canada|Russia;Indonesia;Australia|Its many islands help.
+3|What is the deepest lake in the world?|Lake Baikal|Lake Superior;Lake Tanganyika;Loch Morar|It is in Siberia.
+3|Which two countries share the longest land border?|Canada and USA|Russia and China;Chile and Argentina;India and China|It runs for thousands of miles.
+@ books 4
+1|Who wrote 'Nineteen Eighty-Four'?|George Orwell|Aldous Huxley;Ray Bradbury;H. G. Wells|Big Brother is watching.
+2|Who wrote 'The War of the Worlds'?|H. G. Wells|Jules Verne;Arthur C. Clarke;John Wyndham|Martians land in Surrey.
+2|Who wrote 'The Catcher in the Rye'?|J. D. Salinger|Jack Kerouac;John Updike;Kurt Vonnegut|Holden Caulfield narrates.
+2|Which Shakespeare play has Rosencrantz and Guildenstern?|Hamlet|Macbeth;Othello;King Lear|They were the prince's old friends.
+2|In which play does Shylock appear?|The Merchant of Venice|Othello;The Tempest;Twelfth Night|He asks for a pound of flesh.
+2|Which detective was created by Agatha Christie?|Hercule Poirot|Sherlock Holmes;Inspector Morse;Father Brown|He prizes his little grey cells.
+3|Who wrote the dystopian novel 'Never Let Me Go'?|Kazuo Ishiguro|Ian McEwan;Zadie Smith;Margaret Atwood|He later won the Nobel Prize.
+3|Which poet wrote 'The Charge of the Light Brigade'?|Tennyson|Wordsworth;Kipling;Owen|It is about the Crimean War.
+3|Which war poet wrote 'Dulce et Decorum Est'?|Wilfred Owen|Rupert Brooke;Siegfried Sassoon;Edward Thomas|He died a week before the Armistice.
+@ general 4
+1|What does 'GDP' stand for?|Gross Domestic Product|General Debt Payment;Global Data Plan;Gross Duty Price|It measures an economy's output.
+2|What is a general rise in prices called?|Inflation|Deflation;Recession;Devaluation|Deflation is the opposite.
+2|Which body sets the UK's base interest rate?|Bank of England|HM Treasury;Parliament;The stock exchange|A committee meets about every six weeks.
+2|What does 'habeas corpus' protect against?|Unlawful detention|Unfair taxes;Censorship;Trespass|It means you may have the body.
+2|How many MPs sit in the House of Commons?|650|500;600;750|Each represents a constituency.
+2|What is the upper house of the UK Parliament?|House of Lords|House of Commons;Senate;Privy Council|It revises bills.
+2|Which branch of government makes laws?|Legislature|Executive;Judiciary;Civil service|Parliament is ours.
+3|What is the study of the origin of words?|Etymology|Entomology;Ecology;Ethnology|Entomology is about insects.
+3|What is the study of insects called?|Entomology|Etymology;Ornithology;Herpetology|Ornithology is birds.
+3|What is a government by a small group called?|Oligarchy|Monarchy;Democracy;Anarchy|Olig means few.
+3|Which philosopher taught Alexander the Great?|Aristotle|Plato;Socrates;Epicurus|He had studied under Plato.
+3|Who wrote 'The Republic'?|Plato|Aristotle;Socrates;Cicero|Socrates speaks in it.
+@ animals 4
+2|What do we call an animal that keeps warm with its own body?|Endotherm|Ectotherm;Invertebrate;Amphibian|Mammals and birds are examples.
+2|Which group of animals do dolphins and whales belong to?|Cetaceans|Primates;Rodents;Marsupials|They are mammals, not fish.
+3|Which mammal is covered in overlapping scales?|Pangolin|Hedgehog;Sloth;Anteater|Its scales are keratin.
+3|Which animal has the highest blood pressure?|Giraffe|Elephant;Blue whale;Horse|It must pump blood up that neck.
+@ space 4
+2|Which former planet was renamed a dwarf planet in 2006?|Pluto|Mercury;Neptune;Vulcan|It had been the ninth planet.
+2|What is the boundary around a black hole called?|Event horizon|Corona;Photosphere;Roche line|Nothing gets back across it.
+3|What is the Sun's outer atmosphere called?|Corona|Photosphere;Core;Chromosphere only|You see it in a total eclipse.
+3|Which astronomer proposed the Sun-centred system in 1543?|Copernicus|Galileo;Kepler;Ptolemy|Ptolemy put Earth in the middle.
+@ sports 4
+2|Which country hosted the first modern Olympics in 1896?|Greece|France;England;Italy|They were held in Athens.
+2|In which sport might you perform a 'Fosbury flop'?|High jump|Pole vault;Long jump;Diving|Dick Fosbury won gold with it in 1968.
+2|What is the term for no runs off an over in cricket?|Maiden|Duck;Yorker;Googly|A duck is a batter scoring nought.
+3|Who was the first to run a mile in under four minutes?|Roger Bannister|Chris Chataway;Sebastian Coe;Steve Ovett|He did it in Oxford in 1954.
+3|How many players are in a polo team?|4|5;6;8|Each rides a pony.
+@ football 4
+2|Which club did Brian Clough lead to two European Cups?|Nottingham Forest|Derby County;Leeds United;Aston Villa|In 1979 and 1980.
+3|Which club won the 2015-16 Premier League against long odds?|Leicester City|Tottenham;West Ham;Southampton|The odds had been 5,000 to 1.
+3|Who captained England in the 1966 World Cup final?|Bobby Moore|Bobby Charlton;Geoff Hurst;Gordon Banks|Hurst scored the hat-trick.
+@ tech 4
+2|What does a VPN mainly do?|Encrypts your connection|Speeds up your screen;Stores photos;Blocks all adverts|It routes traffic through another server.
+3|Which protocol secures websites, shown as a padlock?|HTTPS|FTP;SMTP;HTTP|The S stands for secure.
+3|Which number system uses 0-9 and A-F?|Hexadecimal|Binary;Octal;Decimal|It is base 16.
+@ music 4
+2|Which composer wrote 'The Magic Flute'?|Mozart|Verdi;Wagner;Puccini|It premiered in 1791.
+3|Which composer wrote the 'Enigma Variations'?|Elgar|Holst;Britten;Delius|He also wrote Pomp and Circumstance.
+3|Which composer wrote 'The Ring' cycle of operas?|Wagner|Verdi;Strauss;Puccini|It runs over four evenings.
+@ screen 4
+2|Which award is a golden statuette given in Hollywood?|Oscar|BAFTA;Emmy;Golden Globe|BAFTA's prize is a mask.
+2|Which series is set in the fictional Westeros?|Game of Thrones|The Witcher;Vikings;Merlin|George R. R. Martin wrote the books.
+3|Who directed the 'Lord of the Rings' film trilogy?|Peter Jackson|Guillermo del Toro;Sam Raimi;Ridley Scott|It was filmed in New Zealand.
+@ gaming 4
+2|Which game asks you to vent and find the impostor?|Among Us|Fall Guys;Valheim;Terraria|Trust no one.
+3|Which game company made 'Half-Life' and runs Steam?|Valve|Blizzard;Ubisoft;Epic|Portal is theirs too.
+@ food 4
+2|Which vitamin deficiency causes scurvy?|Vitamin C|Vitamin A;Vitamin D;Iron|Sailors took citrus to prevent it.
+3|What is the process of heating milk to kill germs?|Pasteurisation|Fermentation;Homogenisation;Curdling|Named after Louis Pasteur.
+@ landmarks 4
+2|Which city is home to the Alhambra?|Granada|Seville;Córdoba;Toledo|It is a Moorish palace and fort.
+3|In which city is the Hagia Sophia?|Istanbul|Athens;Cairo;Jerusalem|It has been church, mosque and museum.
+@ everyday 4
+1|What does an MOT test check?|A car's roadworthiness|A house's wiring;A driver's eyesight;A boiler|Cars need one after three years.
+2|What does 'APR' tell you on a loan?|Yearly cost of borrowing|Amount paid already;Monthly fee only;Payment date|It helps compare deals.
+2|What is VAT?|A tax on sales|A tax on wages;A car tax;A bank fee|The UK standard rate is 20 per cent.
+2|What does a 'PIN' protect?|A bank card|A library book;A bus pass photo;A parcel label|Keep it secret.
+2|What is an overdraft?|Borrowing from your bank|A savings bonus;A tax refund;A standing order|You spend more than you have.
+@ christmas 4
+2|Which Christmas film has George Bailey?|It's a Wonderful Life|Elf;Scrooged;Home Alone|James Stewart plays him.
+@ halloween 4
+3|What is the Mexican festival honouring the dead?|Day of the Dead|Carnival;Holy Week;Cinco de Mayo|It is held in early November.

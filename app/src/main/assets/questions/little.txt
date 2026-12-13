@@ -162,7 +162,6 @@
 3|What is cheese made from?|Milk|Flour;Water;Fruit|Cheese is made by thickening milk.
 @ logic 0
 1|Big, bigger, ... what comes next?|Biggest|Small;Tiny;Blue|Biggest is the largest of all.
-1|Which one is not an animal?|🚗 Car|🐕 Dog;🐈 Cat;🐄 Cow|A car is a machine.
 1|Which one is not a food?|👟 Shoe|🍎 Apple;🍞 Bread;🍌 Banana|You wear shoes, you don't eat them.
 1|Which one is not a fruit?|🥕 Carrot|🍎 Apple;🍌 Banana;🍇 Grapes|A carrot is a vegetable.
 1|Which one is not something you wear?|🍕 Pizza|🧢 Hat;🧦 Socks;🧥 Coat|Pizza is for eating.

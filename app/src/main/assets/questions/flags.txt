@@ -1,0 +1,40 @@
+!pack flags
+!version 1
+!source Questions and artwork made for Brainstorm by Claude (AI). Flags are public national designs.
+@ geography 1
+1|Whose flag is this?|England|Switzerland;Denmark;Georgia|The cross of Saint George.|flag_england
+2|Whose flag is this?|Scotland|Greece;Finland;England|The cross of Saint Andrew.|flag_scotland
+3|Which nation flies this flag?|Russia|France;Netherlands;Slovenia|White, blue and red.|flag_russia
+@ geography 2
+1|Which country's flag is this?|Indonesia|Austria;Japan;Peru|Red above white.|flag_indonesia
+2|Name the country with this flag.|Peru|Austria;Canada;Lebanon|Red, white and red.|flag_peru
+2|Which nation flies this flag?|Bolivia|Ghana;Lithuania;Ethiopia|Red, yellow and green.|flag_bolivia
+3|Which country's flag is this?|Ivory Coast|Ireland;India;Niger|Orange is on the side by the pole.|flag_ivorycoast
+3|Name the country with this flag.|Thailand|Costa Rica;Laos;Cuba|The wide blue band is in the middle.|flag_thailand
+@ geography 3
+1|Which country's flag is this?|Trinidad and Tobago|Jamaica;Guyana;Tanzania|A black band edged with white.|flag_trinidad
+2|Name the country with this flag.|United Arab Emirates|Kuwait;Jordan;Oman|A red band runs down the side.|flag_uae
+2|Which nation flies this flag?|Jordan|Sudan;Kuwait;Iraq|The star has seven points.|flag_jordan
+2|Which country's flag is this?|Nepal|Bhutan;Switzerland;Qatar|The only national flag that is not four-sided.|flag_nepal
+3|Name the country with this flag.|Guinea|Mali;Senegal;Cameroon|Red, yellow and green from the pole.|flag_guinea
+3|Which nation flies this flag?|Yemen|Egypt;Syria;Iraq|Three plain bands.|flag_yemen
+@ geography 4
+1|Whose flag is this?|Greenland|Poland;Japan;Indonesia|The circle stands for the sun over the ice.|flag_greenland
+2|Name the country with this flag.|Kuwait|Jordan;Sudan;United Arab Emirates|Note the black shape by the pole.|flag_kuwait
+2|Which nation flies this flag?|Maldives|Pakistan;Turkey;Morocco|A crescent on a green panel.|flag_maldives
+2|Which country's flag is this?|Madagascar|Benin;Oman;Belarus|White by the pole, then red over green.|flag_madagascar
+3|Name the country with this flag.|Sudan|Jordan;Egypt;Kenya|A green triangle by the pole.|flag_sudan
+3|Which nation flies this flag?|Costa Rica|Thailand;Cuba;Panama|The wide red band is in the middle.|flag_costarica
+3|Which country's flag is this?|Bahrain|Qatar;Oman;Poland|Bahrain has five points; Qatar has nine.|flag_bahrain
+@ geography 5
+1|Which country's flag is this?|Seychelles|Mauritius;Mozambique;Comoros|Five coloured rays.|flag_seychelles
+1|Name the country with this flag.|Tanzania|Kenya;Uganda;Namibia|A black diagonal edged in gold.|flag_tanzania
+2|Which nation flies this flag?|Laos|Japan;Thailand;Bangladesh|The white disc suggests the Moon.|flag_laos
+2|Which country's flag is this?|Palau|Japan;Bangladesh;Kazakhstan|A golden full moon on blue.|flag_palau
+2|Name the country with this flag.|Guyana|Ghana;Jamaica;Suriname|It is called the Golden Arrowhead.|flag_guyana
+2|Which nation flies this flag?|Mauritius|Seychelles;The Gambia;Comoros|Four equal stripes.|flag_mauritius
+2|Which country's flag is this?|Benin|Guinea;Mali;Madagascar|Green by the pole, then yellow over red.|flag_benin
+3|Name the country with this flag.|Micronesia|Somalia;Honduras;Israel|The four stars stand for four island states.|flag_micronesia
+3|Which nation flies this flag?|Djibouti|Eritrea;Somalia;Cuba|Blue, green and a red star.|flag_djibouti
+3|Which country's flag is this?|Suriname|Guyana;Senegal;Ghana|A yellow star on a red band.|flag_suriname
+3|Name the country with this flag.|The Gambia|Sierra Leone;Gabon;Costa Rica|The blue stripe is for the river.|flag_gambia

@@ -1,0 +1,74 @@
+!pack youth-facts
+!version 1
+!source Built from fact lists by Claude (AI) for Brainstorm. Not checked against outside sources.
+@ books 4
+2|Which author wrote 'Pride and Prejudice'?|Jane Austen|Daniel Defoe;George Orwell;Jonathan Swift|'Pride and Prejudice' is by Jane Austen.
+2|Which author wrote 'Jane Eyre'?|Charlotte Brontë|Aldous Huxley;Emily Brontë;F. Scott Fitzgerald|'Jane Eyre' is by Charlotte Brontë.
+2|Which author wrote 'Wuthering Heights'?|Emily Brontë|Joseph Conrad;Joseph Heller;Bram Stoker|'Wuthering Heights' is by Emily Brontë.
+2|Which author wrote 'Dracula'?|Bram Stoker|Daphne du Maurier;Oscar Wilde;Jonathan Swift|'Dracula' is by Bram Stoker.
+2|Which author wrote 'The Great Gatsby'?|F. Scott Fitzgerald|Charlotte Brontë;Jonathan Swift;Daphne du Maurier|'The Great Gatsby' is by F. Scott Fitzgerald.
+2|Which author wrote 'To Kill a Mockingbird'?|Harper Lee|J. R. R. Tolkien;Oscar Wilde;Daniel Defoe|'To Kill a Mockingbird' is by Harper Lee.
+2|Which author wrote 'Brave New World'?|Aldous Huxley|George Orwell;George Eliot;J. R. R. Tolkien|'Brave New World' is by Aldous Huxley.
+2|Which author wrote 'The Handmaid's Tale'?|Margaret Atwood|Bram Stoker;Thomas Hardy;Daniel Defoe|'The Handmaid's Tale' is by Margaret Atwood.
+2|Which author wrote 'Great Expectations'?|Charles Dickens|Jonathan Swift;Margaret Atwood;Daniel Defoe|'Great Expectations' is by Charles Dickens.
+2|Which author wrote 'The Picture of Dorian Gray'?|Oscar Wilde|Joseph Heller;J. R. R. Tolkien;Jonathan Swift|'The Picture of Dorian Gray' is by Oscar Wilde.
+2|Which author wrote 'Catch-22'?|Joseph Heller|Jonathan Swift;George Orwell;Margaret Atwood|'Catch-22' is by Joseph Heller.
+2|Which author wrote 'Rebecca'?|Daphne du Maurier|Joseph Heller;Joseph Conrad;Oscar Wilde|'Rebecca' is by Daphne du Maurier.
+2|Which author wrote 'Middlemarch'?|George Eliot|Charlotte Brontë;Thomas Hardy;J. R. R. Tolkien|'Middlemarch' is by George Eliot.
+2|Which author wrote 'The Hobbit'?|J. R. R. Tolkien|Oscar Wilde;Thomas Hardy;Joseph Conrad|'The Hobbit' is by J. R. R. Tolkien.
+2|Which author wrote 'Gulliver's Travels'?|Jonathan Swift|Bram Stoker;George Orwell;Joseph Conrad|'Gulliver's Travels' is by Jonathan Swift.
+2|Which author wrote 'Robinson Crusoe'?|Daniel Defoe|Jonathan Swift;J. R. R. Tolkien;Harper Lee|'Robinson Crusoe' is by Daniel Defoe.
+2|Which author wrote 'Heart of Darkness'?|Joseph Conrad|Charles Dickens;F. Scott Fitzgerald;Charlotte Brontë|'Heart of Darkness' is by Joseph Conrad.
+2|Which author wrote 'Tess of the d'Urbervilles'?|Thomas Hardy|Joseph Conrad;F. Scott Fitzgerald;Jane Austen|'Tess of the d'Urbervilles' is by Thomas Hardy.
+@ general 4
+2|What is the name for a fear of spiders?|Arachnophobia|Astraphobia;Acrophobia;Aviophobia|Arachnophobia is the fear of spiders.
+2|What is the name for a fear of heights?|Acrophobia|Aquaphobia;Apiphobia;Mysophobia|Acrophobia is the fear of heights.
+2|What is the name for a fear of confined spaces?|Claustrophobia|Mysophobia;Nyctophobia;Aviophobia|Claustrophobia is the fear of confined spaces.
+2|What is the name for a fear of open or crowded places?|Agoraphobia|Aquaphobia;Aviophobia;Arachnophobia|Agoraphobia is the fear of open or crowded places.
+2|What is the name for a fear of water?|Aquaphobia|Acrophobia;Astraphobia;Triskaidekaphobia|Aquaphobia is the fear of water.
+2|What is the name for a fear of the dark?|Nyctophobia|Claustrophobia;Astraphobia;Arachnophobia|Nyctophobia is the fear of the dark.
+2|What is the name for a fear of snakes?|Ophidiophobia|Astraphobia;Claustrophobia;Apiphobia|Ophidiophobia is the fear of snakes.
+2|What is the name for a fear of flying?|Aviophobia|Mysophobia;Aquaphobia;Ophidiophobia|Aviophobia is the fear of flying.
+2|What is the name for a fear of number thirteen?|Triskaidekaphobia|Arachnophobia;Acrophobia;Aquaphobia|Triskaidekaphobia is the fear of number thirteen.
+2|What is the name for a fear of bees?|Apiphobia|Aviophobia;Triskaidekaphobia;Mysophobia|Apiphobia is the fear of bees.
+2|What is the name for a fear of germs?|Mysophobia|Acrophobia;Apiphobia;Nyctophobia|Mysophobia is the fear of germs.
+2|What is the name for a fear of thunder and lightning?|Astraphobia|Aquaphobia;Nyctophobia;Triskaidekaphobia|Astraphobia is the fear of thunder and lightning.
+@ geography 4
+2|Name the capital of Latvia.|Riga|Naypyidaw;Dar es Salaam;Kampala|Riga is the capital of Latvia.
+2|Name the capital of Lithuania.|Vilnius|Podgorica;Muscat;Asunción|Vilnius is the capital of Lithuania.
+2|Name the capital of Estonia.|Tallinn|Phnom Penh;Samarkand;Bratislava|Tallinn is the capital of Estonia.
+2|Name the capital of Slovakia.|Bratislava|Yangon;Naypyidaw;Sarajevo|Bratislava is the capital of Slovakia.
+2|Name the capital of Slovenia.|Ljubljana|Sarajevo;Tirana;Yangon|Ljubljana is the capital of Slovenia.
+2|Name the capital of Mongolia.|Ulaanbaatar|Bratislava;Phnom Penh;Almaty|Ulaanbaatar is the capital of Mongolia.
+2|Name the capital of Kazakhstan.|Astana|Riga;Samarkand;Dar es Salaam|Astana is the capital of Kazakhstan.
+2|Name the capital of Nepal.|Kathmandu|Tallinn;Antananarivo;Asunción|Kathmandu is the capital of Nepal.
+2|Name the capital of Uzbekistan.|Tashkent|Dar es Salaam;Lusaka;Phnom Penh|Tashkent is the capital of Uzbekistan.
+2|Name the capital of Jordan.|Amman|Luanda;Sarajevo;Kampala|Amman is the capital of Jordan.
+2|Name the capital of Lebanon.|Beirut|Kampala;Antananarivo;Yangon|Beirut is the capital of Lebanon.
+2|Name the capital of Oman.|Muscat|Ulaanbaatar;Kampala;Dodoma|Muscat is the capital of Oman.
+2|Name the capital of Qatar.|Doha|Lusaka;Vilnius;Astana|Doha is the capital of Qatar.
+2|Name the capital of Ecuador.|Quito|Luanda;Skopje;Asunción|Quito is the capital of Ecuador.
+2|Name the capital of Paraguay.|Asunción|Dodoma;Vilnius;Podgorica|Asunción is the capital of Paraguay.
+2|Name the capital of Zimbabwe.|Harare|Phnom Penh;Antananarivo;Yangon|Harare is the capital of Zimbabwe.
+2|Name the capital of Zambia.|Lusaka|Dodoma;Beirut;Yangon|Lusaka is the capital of Zambia.
+2|Name the capital of Uganda.|Kampala|Skopje;Vilnius;Tirana|Kampala is the capital of Uganda.
+2|Name the capital of Tanzania.|Dodoma|Kampala;Quito;Asunción|Dodoma is the capital of Tanzania.
+2|Name the capital of Angola.|Luanda|Astana;Yangon;Tirana|Luanda is the capital of Angola.
+2|Name the capital of Albania.|Tirana|Almaty;Doha;Riga|Tirana is the capital of Albania.
+2|Name the capital of Bosnia and Herzegovina.|Sarajevo|Vilnius;Kampala;Dar es Salaam|Sarajevo is the capital of Bosnia and Herzegovina.
+2|Name the capital of North Macedonia.|Skopje|Tallinn;Phnom Penh;Kampala|Skopje is the capital of North Macedonia.
+2|Name the capital of Montenegro.|Podgorica|Tirana;Beirut;Quito|Podgorica is the capital of Montenegro.
+2|Name the capital of Madagascar.|Antananarivo|Phnom Penh;Tashkent;Astana|Antananarivo is the capital of Madagascar.
+2|Name the capital of Cambodia.|Phnom Penh|Luanda;Amman;Kathmandu|Phnom Penh is the capital of Cambodia.
+2|Name the capital of Myanmar.|Naypyidaw|Beirut;Tashkent;Yangon|Naypyidaw is the capital of Myanmar.
+@ science 4
+2|The symbol Sb belongs to which element?|Antimony|Bromine;Titanium;Manganese|Sb is the symbol for Antimony.
+2|The symbol W belongs to which element?|Tungsten|Bromine;Cobalt;Iodine|W is the symbol for Tungsten.
+2|The symbol Pt belongs to which element?|Platinum|Iodine;Manganese;Bromine|Pt is the symbol for Platinum.
+2|The symbol Mn belongs to which element?|Manganese|Bromine;Lithium;Platinum|Mn is the symbol for Manganese.
+2|The symbol Cr belongs to which element?|Chromium|Tungsten;Platinum;Lithium|Cr is the symbol for Chromium.
+2|The symbol Ti belongs to which element?|Titanium|Chromium;Cobalt;Lithium|Ti is the symbol for Titanium.
+2|The symbol Co belongs to which element?|Cobalt|Platinum;Bromine;Antimony|Co is the symbol for Cobalt.
+2|The symbol Br belongs to which element?|Bromine|Chromium;Cobalt;Antimony|Br is the symbol for Bromine.
+2|The symbol I belongs to which element?|Iodine|Tungsten;Titanium;Antimony|I is the symbol for Iodine.
+2|The symbol Li belongs to which element?|Lithium|Iodine;Cobalt;Manganese|Li is the symbol for Lithium.

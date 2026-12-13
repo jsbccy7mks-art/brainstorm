@@ -1,0 +1,37 @@
+!pack teen-d
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ geography 3
+2|Which long, thin country runs down South America's west?|Chile|Peru;Uruguay;Guyana|It runs down the Pacific coast.
+2|What is the capital of Argentina?|Buenos Aires|Córdoba;Santiago;Montevideo|It is on the River Plate.
+2|What is the capital of Cuba?|Havana|Kingston;San Juan;Santiago|Famous for old cars.
+2|What is the capital of Jamaica?|Kingston|Montego Bay;Nassau;Bridgetown|It has a large harbour.
+3|Which African island country has lemurs?|Madagascar|Mauritius;Seychelles;Zanzibar|Lemurs live nowhere else in the wild.
+@ science 3
+2|What is the name of the force opposing motion through air?|Air resistance|Upthrust;Gravity;Tension|Parachutes use it.
+2|What is the upward push of water on an object called?|Upthrust|Friction;Gravity;Torque|It helps things float.
+2|Which kind of energy is stored in food and batteries?|Chemical|Kinetic;Sound;Light|It is released in reactions.
+3|What is the word for the mass per unit volume?|Density|Weight;Pressure;Capacity|Mass divided by volume.
+3|What is speed in a given direction called?|Velocity|Acceleration;Momentum;Force|Direction matters.
+3|What is the rate of change of velocity called?|Acceleration|Speed;Distance;Inertia|Measured in metres per second squared.
+@ maths 3
+2|What is an eight-sided solid with triangle faces called?|Octahedron|Cube;Tetrahedron;Prism|Octa means eight.
+2|What is a solid with four triangular faces called?|Tetrahedron|Octahedron;Cube;Cuboid|Tetra means four.
+2|What is 1,000 multiplied by 1,000?|A million|A thousand;Ten thousand;A billion|Six noughts.
+3|What is the Roman numeral MMXX?|2020|1020;2200;1120|M is 1,000 and X is 10.
+@ general 3
+2|What is the term for a period of ten years?|Decade|Century;Fortnight;Era only|Deca means ten.
+3|What does the word 'biennial' mean?|Every two years|Twice a year;Every ten years;Once ever|Twice a year is biannual.
+3|What is a person who does not eat animal products?|Vegan|Vegetarian;Pescatarian;Carnivore|Vegetarians may eat eggs.
+@ books 3
+2|Which author wrote the 'Alex Rider' books?|Anthony Horowitz|Charlie Higson;Robert Muchamore;Eoin Colfer|Alex is a teenage spy.
+2|Who wrote 'Noughts and Crosses'?|Malorie Blackman|Jacqueline Wilson;Michael Morpurgo;Anne Fine|She later became Children's Laureate.
+3|Who wrote 'His Dark Materials'?|Philip Pullman|Philip Reeve;Garth Nix;Susan Cooper|Lyra has a daemon.
+3|Who wrote 'Artemis Fowl'?|Eoin Colfer|Rick Riordan;Derek Landy;Darren Shan|The hero is a young criminal genius.
+@ tech 3
+2|What does a router do?|Shares the internet|Prints photos;Stores games;Cools the computer|It passes data between devices.
+3|What is the main circuit board of a computer called?|Motherboard|Keyboard;Breadboard;Dashboard|Other parts plug into it.
+@ history 3
+2|What did medieval people build with a moat around it?|Castle|Abbey;Cottage;Barn|The water kept attackers out.
+2|Who were the knights' young helpers in training?|Squires|Serfs;Friars;Heralds|A page came before a squire.
+3|What was the system of lords, knights and peasants called?|Feudal system|Caste system;Guild system;Class war|Land was swapped for service.

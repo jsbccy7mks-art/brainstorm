@@ -1,0 +1,47 @@
+!pack junior-d
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ everyday 1
+1|Which of these is hot and should not be touched?|A lit candle|A pillow;A sock;A crayon|Flames can burn.
+1|What should you wear in a car to stay safe?|Seat belt|Sunglasses;Gloves;A cape|Click it every trip.
+1|What do you do with a toothbrush and toothpaste?|Clean your teeth|Paint a wall;Sweep up;Comb your hair|Twice a day is best.
+1|What should you do before eating?|Wash your hands|Jump in mud;Run a mile;Hide|Soap washes germs away.
+2|What do you call the meal in the middle of the day?|Lunch|Breakfast;Supper;Brunch only|Some people call it dinner.
+2|Where do you put a letter to send it?|Post box|Dustbin;Fridge;Toy box|UK ones are usually red.
+2|What do you use to cut wood?|Saw|Spoon;Comb;Ladle|Grown-ups only.
+2|What do you use to knock in a nail?|Hammer|Saw;Brush;Whisk|Mind your thumb.
+3|What do you turn to make water come out at a sink?|Tap|Plug;Sponge;Kettle|Turn it off after.
+3|What do we call a list of food at a cafe?|Menu|Map;Receipt;Ticket|Choose from it.
+@ science 1
+1|Which part of your body has taste buds?|Tongue|Elbow;Ear;Knee|They help you taste food.
+2|What do we call the outer covering of your body?|Skin|Bone;Muscle;Blood|It keeps germs out.
+2|What holds your body up from inside?|Skeleton|Stomach;Skin;Hair|It is made of bones.
+2|What helps your body move by pulling on bones?|Muscles|Teeth;Nails;Ears|They work in pairs.
+2|What does a plant's stem do?|Holds it up|Makes seeds;Drinks soil;Sees light|It also carries water.
+3|What do we call the season when many plants start to grow?|Spring|Autumn;Winter;Midnight|Buds open.
+@ geography 1
+1|What is a very large area of salt water called?|Ocean|Pond;Puddle;Stream|There are five.
+1|What do we call an area with lots of trees?|Forest|Desert;Beach;Car park|Also called a wood.
+2|What do we call a place smaller than a town?|Village|City;Country;Continent|Often with a village green.
+2|What do we call a very large town?|City|Hamlet;Village;Farm|London is one.
+2|What do we call people from Wales?|Welsh|Walish;Walese;Walers|The Welsh flag has a red dragon.
+2|What animal is on the Welsh flag?|Dragon|Lion;Eagle;Unicorn|A red one.
+3|Which animal is a national symbol of Scotland?|Unicorn|Dragon;Bear;Beaver|A mythical choice.
+3|Which plant is linked with Ireland?|Shamrock|Thistle;Rose;Leek|It has three leaves.
+3|Which flower is the symbol of England?|Rose|Daisy;Tulip;Thistle|The Tudor rose.
+@ general 1
+2|What do we call a baby's bed with high sides?|Cot|Bunk;Sofa;Hammock|Also called a crib.
+2|What do you call your mum's mum?|Grandma|Auntie;Cousin;Sister|Also nan or gran.
+2|What do you call your uncle's child?|Cousin|Nephew;Niece only;Brother|Cousins share grandparents.
+3|What do you call your brother's daughter?|Niece|Nephew;Cousin;Aunt|A brother's son is a nephew.
+3|What do we call two children born at the same time?|Twins|Cousins;Triplets;Pals|Triplets are three.
+@ animals 1
+2|Which animal carries a house on its back and leaves slime?|Snail|Slug;Worm;Ant|Slugs have no shell outside.
+2|Which insect is red with black spots?|Ladybird|Wasp;Moth;Fly|Gardeners like them.
+2|Which insect glows in the dark?|Firefly|Ant;Woodlouse;Earwig|It makes its own light.
+2|Which insect has a painful sting and stripes?|Wasp|Ladybird;Butterfly;Cricket|Stay calm near them.
+3|Which creature has lots and lots of legs?|Centipede|Ant;Spider;Beetle|Its name means a hundred feet.
+@ sports 1
+1|What do you need to play catch?|A ball|A chair;A spoon;A book|Watch it into your hands.
+1|What do you pedal?|Bicycle|Sledge;Boat with oars;Skateboard|Push the pedals round.
+2|What do you bounce and throw through a hoop?|Basketball|Cricket ball;Puck;Shuttlecock|Slam dunk!

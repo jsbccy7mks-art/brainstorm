@@ -36,6 +36,7 @@ private fun screenKey(model: AppModel): String {
         screen is Screen.Seats -> "seats/${screen.chosen.size}"
         screen == Screen.Editor -> "editor/${model.draft.step}"
         screen is Screen.Confirm -> "confirm/${screen.title}"
+        screen == Screen.Update -> "update/${model.updating.state::class.simpleName}"
         else -> screen.toString()
     }
 }
@@ -76,6 +77,7 @@ fun BrainstormApp(model: AppModel) {
                 Screen.Options -> OptionsScreen(model)
                 Screen.Hall -> HallScreen(model)
                 Screen.About -> AboutScreen(model)
+                Screen.Update -> UpdateScreen(model)
                 is Screen.Confirm -> ConfirmScreen(model, screen)
                 Screen.Game -> GameHost(model)
             }

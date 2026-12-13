@@ -1,0 +1,132 @@
+!pack little-b
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ animals 0
+1|Which animal gives us eggs for breakfast?|Hen|Cow;Sheep;Dog|Hens lay eggs.
+1|Which animal gives us wool?|Sheep|Duck;Frog;Cat|Wool keeps sheep warm, and us too.
+1|Which animal can fly?|Parrot|Pig;Horse;Dog|Parrots flap their wings.
+1|Which animal lives in the sea?|Shark|Cow;Rabbit;Hen|Sharks are fish.
+1|Which animal hops and has a pouch?|Kangaroo|Horse;Tiger;Goat|The baby rides in the pouch.
+1|Which animal carries its shell on its back?|Tortoise|Rabbit;Otter;Cat|It can hide inside the shell.
+1|What does a tadpole turn into?|Frog|Fish;Duck;Snake|It grows legs and loses its tail.
+1|Which animal is known as the king of the jungle?|Lion|Mouse;Sheep;Duck|The male lion has a big mane.
+1|Which one is a farm animal?|Cow|Penguin;Tiger;Whale|Farmers look after cows.
+1|Which animal comes out at night and hoots?|Owl|Hen;Duck;Swan|Owls can see well in the dark.
+1|Which animal has a curly tail?|Pig|Horse;Cow;Duck|Pigs often have curly tails.
+2|Which is the biggest animal in the sea?|Blue whale|Goldfish;Crab;Seahorse|A blue whale is longer than a bus.
+2|Which is the tallest animal on land?|Giraffe|Elephant;Camel;Horse|A giraffe is taller than two grown-ups.
+2|Which animal has a hump on its back?|Camel|Zebra;Fox;Deer|Camels store fat in their humps.
+2|Which animal changes colour to hide?|Chameleon|Rabbit;Sheep;Goose|It can turn different colours.
+2|Which insect makes honey?|Bee|Ant;Fly;Moth|Bees make honey from nectar.
+2|Which animal builds dams in rivers?|Beaver|Giraffe;Camel;Lion|Beavers use sticks and mud.
+2|Which animal has spikes all over its back?|Hedgehog|Squirrel;Mole;Mouse|It curls into a ball to stay safe.
+2|Which animal is black and white and eats bamboo?|Panda|Zebra;Skunk;Cow|Pandas eat bamboo for hours.
+2|How many legs does a dog have?|Four|Two;Six;Eight|Most dogs run on four legs.
+2|How many legs does a bird have?|Two|Four;Six;One|Birds have two legs and two wings.
+2|How many legs does a ladybird have?|Six|Four;Eight;Two|All insects have six legs.
+2|Which animal slithers along with no legs?|Snake|Lizard;Frog;Crab|Snakes move by wiggling.
+3|Which animal sleeps all winter?|Hedgehog|Horse;Robin;Cow|This long sleep is called hibernation.
+3|Which animal has pink feathers and stands on one leg?|Flamingo|Swan;Crow;Owl|Their food helps make them pink.
+3|Which animal walks sideways on the beach?|Crab|Fish;Seal;Gull|Crabs scuttle sideways.
+3|Which of these animals lays eggs?|Turtle|Cat;Dog;Cow|Turtles lay eggs in the sand.
+@ food 0
+1|Which of these is a fruit?|Apple|Carrot;Bread;Cheese|Apples grow on trees.
+1|Which of these is a vegetable?|Carrot|Cake;Banana;Biscuit|Carrots grow under the ground.
+1|Which food do bees make?|Honey|Jam;Butter;Cheese|It is sweet and sticky.
+1|Which drink comes from a cow?|Milk|Juice;Squash;Tea|Cows make milk.
+1|Which fruit is long, bent and yellow?|Banana|Apple;Grape;Plum|You peel it before eating.
+1|Which food is made from potatoes?|Chips|Yoghurt;Toast;Jelly|Chips are sliced potatoes.
+1|What do we make toast from?|Bread|Rice;Pasta;Cheese|Toast is heated bread.
+1|Which of these is cold and sweet?|Ice cream|Soup;Toast;Sausage|Eat it before it melts.
+1|Which of these is made from milk?|Cheese|Bread;Jam;Pasta|Cheese and yoghurt come from milk.
+1|Which fruit is small, round and grows in bunches?|Grapes|Melon;Pear;Mango|Grapes grow on vines.
+2|Which fruit is orange and juicy, with a thick peel?|Orange|Strawberry;Cherry;Kiwi|The fruit shares its name with the colour.
+2|What grows on a potato plant under the ground?|Potatoes|Apples;Peas;Berries|We dig them up.
+2|Which meal do we eat first in the day?|Breakfast|Dinner;Tea;Supper|Breakfast starts the day.
+2|Which of these grows in a pod?|Peas|Bananas;Carrots;Lemons|Open the pod to find them.
+@ everyday 0
+1|What do you wear on your head in the sun?|Sunhat|Socks;Mittens;Slippers|It keeps the sun off.
+1|Where do you sleep at night?|In a bed|In the bath;In the oven;In the car park|Beds are cosy.
+1|Which room do you cook in?|Kitchen|Bedroom;Bathroom;Garage|The cooker is in the kitchen.
+1|Which room has a bath in it?|Bathroom|Kitchen;Hallway;Lounge|Splash!
+1|What colour light on a crossing means stop?|Red|Green;Blue;Pink|Wait for the green one.
+1|Which of these has wheels?|Bus|Tree;Chair;Boot|Buses roll along on wheels.
+1|Which of these flies in the sky?|Aeroplane|Train;Boat;Tractor|Planes have wings.
+1|Which of these floats on water?|Boat|Lorry;Bicycle;Tram|Boats sail on water.
+1|Which of these runs on rails?|Train|Car;Boat;Kite|Trains follow the track.
+1|What do you use your ears for?|Hearing|Seeing;Smelling;Walking|Ears pick up sounds.
+1|What do you use your nose for?|Smelling|Hearing;Clapping;Running|Your nose smells things.
+1|What do you use your eyes for?|Seeing|Tasting;Hearing;Kicking|Eyes let us see.
+2|Which season is usually the coldest?|Winter|Summer;Spring;Autumn|Winter can bring snow.
+2|In which season do leaves fall off the trees?|Autumn|Spring;Summer;Winter|Leaves turn orange and fall.
+2|In which season do lots of lambs get born?|Spring|Autumn;Winter;Summer|Spring is full of new life.
+2|Which day comes before Sunday?|Saturday|Monday;Wednesday;Friday|Saturday, then Sunday.
+2|Where would you buy a loaf of bread?|Bakery|Library;Station;Park|Bakers make bread.
+2|What shines in the sky in the daytime?|The Sun|A lamp post;A torch;A candle|The Sun gives light and warmth.
+2|What falls from clouds and makes puddles?|Rain|Sand;Leaves;Stars|Splish, splash.
+3|What can you see in the sky after rain and sunshine?|A rainbow|A volcano;A river;A mountain|Sunlight shines through raindrops.
+@ maths 0
+1|What comes after 6?|7|5;8;9|Six, then seven.
+1|What comes before 5?|4|6;3;2|Four comes just before five.
+1|What comes before 10?|9|8;11;7|Nine, then ten.
+1|How many fingers are on one hand, counting the thumb?|5|4;6;10|Count them and see.
+1|How many wheels does a tricycle have?|3|2;4;5|Tri means three.
+2|What is one more than 8?|9|7;10;6|Count on one.
+2|What is one less than 7?|6|8;5;9|Count back one.
+3|What is half of 4?|2|1;3;4|Share four into two equal parts.
+3|How many legs do two cats have altogether?|8|4;6;10|Four legs each makes eight.
+3|What is double 3?|6|5;9;4|Three and three.
+@ logic 0
+1|Which one is not an animal?|Spoon|Dog;Cat;Horse|A spoon is for eating.
+1|Which one is not a fruit?|Sock|Apple;Pear;Banana|You wear a sock.
+1|Which one is not a colour?|Table|Red;Blue;Green|A table is furniture.
+1|Which one can you not eat?|Brick|Bread;Cheese;Pear|Bricks build houses.
+1|Which is bigger?|Elephant|Mouse;Ant;Ladybird|Elephants are huge.
+1|Which is the smallest?|Ant|Horse;Cow;Bear|Ants are tiny.
+2|Which one does not belong?|Boat|Shirt;Trousers;Jumper|The others are clothes.
+2|Which one does not belong?|Banana|Car;Bus;Lorry|The others are vehicles.
+2|Which one does not belong?|Chair|Drum;Piano;Guitar|The others make music.
+2|Which is the fastest?|Cheetah|Snail;Tortoise;Caterpillar|Cheetahs can sprint very fast.
+2|Which is the slowest?|Snail|Horse;Hare;Dog|Snails creep along.
+2|Which one is heavy?|A car|A feather;A leaf;A tissue|A car is very heavy.
+2|What do you get when ice melts?|Water|Sand;Smoke;Glass|Ice is frozen water.
+3|Red, blue, red, blue, red... what comes next?|Blue|Red;Green;Yellow|The colours take turns.
+@ books 0
+1|Who met a wolf on the way to Grandma's house?|Little Red Riding Hood|Cinderella;Snow White;Goldilocks|The wolf wanted to trick her.
+1|Who ate the three bears' porridge?|Goldilocks|Cinderella;Rapunzel;Belle|She tried all three bowls.
+1|Who lost a glass slipper at the ball?|Cinderella|Snow White;Rapunzel;Alice|The prince looked for its owner.
+1|Who climbed a beanstalk?|Jack|Peter;Tom;Harry|A giant lived at the top.
+1|Who lost her sheep?|Little Bo Peep|Miss Muffet;Mary;Wee Willie Winkie|She did not know where to find them.
+2|Who had very, very long hair in a tower?|Rapunzel|Belle;Snow White;Ariel|She let down her hair.
+2|Who came and sat down beside Little Miss Muffet?|A spider|A frog;A cat;A mouse|It frightened her away.
+2|What ran away saying you can't catch me?|Gingerbread Man|Teapot;Pumpkin;Little Red Hen|Run, run, as fast as you can!
+2|Who did Snow White live with in the woods?|Seven dwarfs|Three bears;Three pigs;Two giants|There were seven of them.
+2|Which animal did the hare race in the story?|Tortoise|Fox;Frog;Duck|Slow and steady won the race.
+3|What did the princess feel under all those mattresses?|A pea|A coin;A shoe;A key|Only a real princess could feel it.
+3|What did Cinderella's coach turn back into?|A pumpkin|A turnip;A melon;A mouse|The magic ended at midnight.
+@ music 0
+1|Which instrument do you blow?|Whistle|Drum;Piano;Triangle|Blow to make a sound.
+2|What do we do with our voices to make music?|Sing|Jump;Draw;Sleep|La la la.
+2|Which instrument do you shake and tap?|Tambourine|Piano;Violin;Tuba|It jingles.
+2|Which instrument do you play with a bow?|Violin|Flute;Drum;Trumpet|The bow slides over the strings.
+3|In the song, what did Old MacDonald have?|A farm|A shop;A boat;A zoo|E-I-E-I-O.
+@ screen 0
+1|What is the name of Peppa Pig's little brother?|George|Charlie;Danny;Freddy|George likes his dinosaur.
+1|What is the name of Bluey's little sister?|Bingo|Muffin;Coco;Honey|Bingo is the orange pup.
+1|What colour is Postman Pat's van?|Red|Green;Blue;Yellow|Pat's van is bright red.
+1|What is the name of Postman Pat's cat?|Jess|Tiddles;Felix;Sooty|Jess is black and white.
+2|What job does Fireman Sam do?|Firefighter|Chef;Pilot;Farmer|Sam puts out fires.
+2|What colour is Thomas the Tank Engine?|Blue|Red;Green;Yellow|Thomas is engine number one.
+2|What kind of animal is Paddington?|Bear|Dog;Mouse;Lion|He loves marmalade.
+2|Who is the boss of the PAW Patrol pups?|Ryder|Sam;Andy;Bob|Ryder leads the team.
+2|What is the name of the snowman in Frozen?|Olaf|Sven;Kristoff;Hans|He likes warm hugs.
+3|Which show has Makka Pakka and Upsy Daisy?|In the Night Garden|Teletubbies;Numberblocks;Waffle the Wonder Dog|Iggle Piggle lives there too.
+@ christmas 0
+1|What colour is Rudolph's nose?|Red|Blue;Green;Black|It lights the way.
+2|What do we often hang up for presents?|Stockings|Shoes laces;Coats;Curtains|Santa fills them.
+2|What goes on top of many Christmas trees?|A star|A shoe;A spoon;A sock|Some people use an angel.
+2|What do you pull with a friend at Christmas dinner?|A cracker|A rope;A carrot;A ribbon|Bang! Out falls a hat.
+@ halloween 0
+1|What do people carve at Halloween?|Pumpkins|Apples;Onions;Melons|A candle goes inside.
+1|What does a witch often ride in stories?|Broomstick|Bicycle;Skateboard;Scooter|Whoosh!
+2|What do children say when they knock at Halloween?|Trick or treat|Happy New Year;Merry Christmas;Good morning|Sometimes they get sweets.

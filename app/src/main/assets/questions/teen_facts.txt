@@ -1,0 +1,90 @@
+!pack teen-facts
+!version 1
+!source Built from fact lists by Claude (AI) for Brainstorm. Not checked against outside sources.
+@ general 3
+2|What is the currency of Japan?|Yen|Dong;Rand;Lira|Japan uses the Yen.
+2|What is the currency of China?|Yuan|Złoty;Forint;Won|China uses the Yuan.
+2|What is the currency of India?|Rupee|Real;Krone;Krona|India uses the Rupee.
+2|What is the currency of Switzerland?|Franc|Won;Dong;Real|Switzerland uses the Franc.
+2|What is the currency of Russia?|Rouble|Real;Peso;Riyal|Russia uses the Rouble.
+2|What is the currency of Mexico?|Peso|Forint;Krone;Dong|Mexico uses the Peso.
+2|What is the currency of South Africa?|Rand|Krona;Dong;Rouble|South Africa uses the Rand.
+2|What is the currency of Brazil?|Real|Won;Rouble;Peso|Brazil uses the Real.
+2|What is the currency of Sweden?|Krona|Franc;Rouble;Rand|Sweden uses the Krona.
+2|What is the currency of Poland?|Złoty|Baht;Won;Lira|Poland uses the Złoty.
+2|What is the currency of Thailand?|Baht|Złoty;Krona;Krone|Thailand uses the Baht.
+2|What is the currency of Turkey?|Lira|Franc;Rand;Won|Turkey uses the Lira.
+2|What is the currency of South Korea?|Won|Baht;Yen;Yuan|South Korea uses the Won.
+2|What is the currency of Denmark?|Krone|Peso;Yuan;Riyal|Denmark uses the Krone.
+2|What is the currency of Saudi Arabia?|Riyal|Krona;Złoty;Rouble|Saudi Arabia uses the Riyal.
+2|What is the currency of Vietnam?|Dong|Won;Yuan;Real|Vietnam uses the Dong.
+2|What is the currency of Hungary?|Forint|Riyal;Lira;Won|Hungary uses the Forint.
+1|What is the Spanish for 'hello'?|Hola|Casa;Gato;Tres|In Spanish, hello is 'Hola'.
+1|What is the Spanish for 'please'?|Por favor|Libro;Pan;Hola|In Spanish, please is 'Por favor'.
+1|What is the Spanish for 'thank you'?|Gracias|Pan;Rojo;Agua|In Spanish, thank you is 'Gracias'.
+1|What is the Spanish for 'cat'?|Gato|Pan;Rojo;Libro|In Spanish, cat is 'Gato'.
+1|What is the Spanish for 'dog'?|Perro|Gato;Rojo;Por favor|In Spanish, dog is 'Perro'.
+1|What is the Spanish for 'house'?|Casa|Agua;Hola;Libro|In Spanish, house is 'Casa'.
+1|What is the Spanish for 'water'?|Agua|Gracias;Libro;Hola|In Spanish, water is 'Agua'.
+1|What is the Spanish for 'red'?|Rojo|Tres;Pan;Amigo|In Spanish, red is 'Rojo'.
+1|What is the Spanish for 'three'?|Tres|Perro;Libro;Gato|In Spanish, three is 'Tres'.
+1|What is the Spanish for 'friend'?|Amigo|Por favor;Libro;Hola|In Spanish, friend is 'Amigo'.
+1|What is the Spanish for 'bread'?|Pan|Amigo;Rojo;Casa|In Spanish, bread is 'Pan'.
+1|What is the Spanish for 'book'?|Libro|Gracias;Por favor;Tres|In Spanish, book is 'Libro'.
+@ geography 3
+1|What is the capital of Finland?|Helsinki|Riyadh;Sofia;Abuja|Helsinki is the capital of Finland.
+1|What is the capital of Croatia?|Zagreb|Montevideo;Islamabad;Tehran|Zagreb is the capital of Croatia.
+1|What is the capital of Romania?|Bucharest|Abuja;Auckland;Lagos|Bucharest is the capital of Romania.
+1|What is the capital of Bulgaria?|Sofia|Karachi;Belgrade;Caracas|Sofia is the capital of Bulgaria.
+1|What is the capital of Serbia?|Belgrade|Wellington;Bucharest;Sofia|Belgrade is the capital of Serbia.
+1|What is the capital of Ethiopia?|Addis Ababa|Islamabad;Caracas;Karachi|Addis Ababa is the capital of Ethiopia.
+1|What is the capital of Nigeria?|Abuja|Lagos;Rabat;Helsinki|Abuja is the capital of Nigeria.
+1|What is the capital of Ghana?|Accra|Hanoi;Addis Ababa;Montevideo|Accra is the capital of Ghana.
+1|What is the capital of Chile?|Santiago|Hanoi;Wellington;Auckland|Santiago is the capital of Chile.
+1|What is the capital of Colombia?|Bogotá|Helsinki;Sofia;Belgrade|Bogotá is the capital of Colombia.
+1|What is the capital of Venezuela?|Caracas|Zagreb;Bogotá;Accra|Caracas is the capital of Venezuela.
+1|What is the capital of the Philippines?|Manila|Helsinki;Auckland;Bucharest|Manila is the capital of the Philippines.
+1|What is the capital of Indonesia?|Jakarta|Bogotá;Islamabad;Bucharest|Jakarta is the capital of Indonesia.
+1|What is the capital of Pakistan?|Islamabad|Valletta;Montevideo;Seoul|Islamabad is the capital of Pakistan.
+1|What is the capital of Iran?|Tehran|Montevideo;Caracas;Lagos|Tehran is the capital of Iran.
+1|What is the capital of Saudi Arabia?|Riyadh|Bogotá;Casablanca;Jakarta|Riyadh is the capital of Saudi Arabia.
+1|What is the capital of Uruguay?|Montevideo|Sofia;Riyadh;Manila|Montevideo is the capital of Uruguay.
+@ science 3
+2|Which element has the chemical symbol H?|Hydrogen|Magnesium;Silicon;Oxygen|H stands for Hydrogen.
+2|Which element has the chemical symbol He?|Helium|Nickel;Sodium;Carbon|He stands for Helium.
+2|Which element has the chemical symbol O?|Oxygen|Silicon;Hydrogen;Nitrogen|O stands for Oxygen.
+2|Which element has the chemical symbol C?|Carbon|Calcium;Hydrogen;Gold|C stands for Carbon.
+2|Which element has the chemical symbol N?|Nitrogen|Oxygen;Silver;Tin|N stands for Nitrogen.
+2|Which element has the chemical symbol Na?|Sodium|Lead;Calcium;Hydrogen|Na stands for Sodium.
+2|Which element has the chemical symbol K?|Potassium|Aluminium;Silicon;Nickel|K stands for Potassium.
+2|Which element has the chemical symbol Ca?|Calcium|Potassium;Lead;Phosphorus|Ca stands for Calcium.
+2|Which element has the chemical symbol Cu?|Copper|Tin;Helium;Phosphorus|Cu stands for Copper.
+2|Which element has the chemical symbol Ag?|Silver|Gold;Neon;Copper|Ag stands for Silver.
+2|Which element has the chemical symbol Au?|Gold|Magnesium;Silver;Copper|Au stands for Gold.
+2|Which element has the chemical symbol Pb?|Lead|Zinc;Tin;Magnesium|Pb stands for Lead.
+2|Which element has the chemical symbol Zn?|Zinc|Copper;Sodium;Gold|Zn stands for Zinc.
+2|Which element has the chemical symbol Mg?|Magnesium|Aluminium;Helium;Copper|Mg stands for Magnesium.
+2|Which element has the chemical symbol Al?|Aluminium|Gold;Chlorine;Nitrogen|Al stands for Aluminium.
+2|Which element has the chemical symbol Si?|Silicon|Lead;Tin;Silver|Si stands for Silicon.
+2|Which element has the chemical symbol P?|Phosphorus|Chlorine;Silicon;Potassium|P stands for Phosphorus.
+2|Which element has the chemical symbol S?|Sulfur|Carbon;Sodium;Silver|S stands for Sulfur.
+2|Which element has the chemical symbol Cl?|Chlorine|Silver;Neon;Aluminium|Cl stands for Chlorine.
+2|Which element has the chemical symbol Ni?|Nickel|Helium;Phosphorus;Zinc|Ni stands for Nickel.
+2|Which element has the chemical symbol Ne?|Neon|Carbon;Potassium;Helium|Ne stands for Neon.
+1|Who invented the telephone?|Alexander Graham Bell|Louis Braille;James Watt;John Boyd Dunlop|That was Alexander Graham Bell.
+1|Who invented the World Wide Web?|Tim Berners-Lee|Charles Babbage;Christopher Cockerell;Charles Darwin|That was Tim Berners-Lee.
+1|Who gave the first public demonstration of television?|John Logie Baird|Frank Whittle;Tim Berners-Lee;John Boyd Dunlop|That was John Logie Baird.
+1|Who invented the phonograph?|Thomas Edison|Charles Darwin;Edward Jenner;Christopher Cockerell|That was Thomas Edison.
+1|Who is famous for making radio communication practical?|Guglielmo Marconi|James Watt;Johannes Gutenberg;Isaac Newton|That was Guglielmo Marconi.
+1|Who pioneered vaccination against smallpox?|Edward Jenner|John Boyd Dunlop;Isaac Newton;Marie Curie|That was Edward Jenner.
+1|Who invented dynamite?|Alfred Nobel|Louis Braille;Charles Babbage;Thomas Edison|That was Alfred Nobel.
+1|Who introduced the printing press to Europe?|Johannes Gutenberg|Christopher Cockerell;James Watt;Alfred Nobel|That was Johannes Gutenberg.
+1|Who patented the turbojet engine in Britain?|Frank Whittle|Christopher Cockerell;John Boyd Dunlop;Thomas Edison|That was Frank Whittle.
+1|Who discovered radium with her husband?|Marie Curie|Edward Jenner;Charles Babbage;Charles Darwin|That was Marie Curie.
+1|Who explained evolution by natural selection in 'On the Origin of Species'?|Charles Darwin|Louis Braille;Alexander Graham Bell;Marie Curie|That was Charles Darwin.
+1|Who set out three laws of motion?|Isaac Newton|Thomas Edison;Johannes Gutenberg;John Logie Baird|That was Isaac Newton.
+1|Who invented the hovercraft?|Christopher Cockerell|Charles Babbage;Alfred Nobel;Charles Darwin|That was Christopher Cockerell.
+1|Who designed the Analytical Engine?|Charles Babbage|Alfred Nobel;Charles Darwin;Tim Berners-Lee|That was Charles Babbage.
+1|Who invented a raised-dot reading system for blind people?|Louis Braille|Marie Curie;Frank Whittle;John Logie Baird|That was Louis Braille.
+1|Who made the pneumatic bicycle tyre a success?|John Boyd Dunlop|Charles Babbage;Edward Jenner;Marie Curie|That was John Boyd Dunlop.
+1|Who improved the steam engine with a separate condenser?|James Watt|Marie Curie;Thomas Edison;Isaac Newton|That was James Watt.

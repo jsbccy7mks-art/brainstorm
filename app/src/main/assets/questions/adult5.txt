@@ -1,0 +1,63 @@
+!pack adult-e
+!version 1
+!source Written for Brainstorm by Claude (AI), with a British slant. Reviewed by its author; not checked against outside sources.
+@ science 5
+2|Which part of the body does a cardiologist treat?|Heart|Kidneys;Lungs;Skin|Cardia is Greek for heart.
+2|What does a barometer measure?|Air pressure|Humidity;Wind speed;Temperature|A falling one suggests rain.
+2|What does an anemometer measure?|Wind speed|Air pressure;Rainfall;Humidity|Anemos is Greek for wind.
+2|What does a hygrometer measure?|Humidity|Pressure;Altitude;Wind|Hygro means wet.
+2|What does a seismograph record?|Earthquakes|Rainfall;Heartbeats;Star light|Seismos means shaking.
+2|What is the common name for sodium bicarbonate?|Baking soda|Washing soda;Chalk;Borax|It makes cakes rise.
+2|What is the common name for calcium carbonate?|Chalk|Table salt;Baking soda;Lime juice|Limestone and marble too.
+3|What is the common name for the scapula?|Shoulder blade|Collar bone;Kneecap;Breastbone|The clavicle is the collar bone.
+3|What is the medical name for the kneecap?|Patella|Scapula;Fibula;Sternum|The sternum is the breastbone.
+3|What is the medical name for the breastbone?|Sternum|Patella;Clavicle;Sacrum|Ribs join it at the front.
+3|What is the medical name for the collar bone?|Clavicle|Scapula;Ulna;Tibia|It is often broken in falls.
+@ general 5
+2|What is a baker's dozen?|13|11;12;14|One extra, to be safe.
+2|How many is a score?|20|12;40;100|Three score and ten is 70.
+2|How many is a gross?|144|100;120;150|A dozen dozens.
+2|How many feet are in a mile?|5,280|1,760;3,000;6,000|That is 1,760 yards.
+2|How many pints are in a gallon?|8|4;6;10|Four quarts of two pints.
+2|How many ounces are in a pound?|16|12;14;20|Sixteen to the pound.
+3|How many yards is a furlong?|220|110;440;880|Eight furlongs make a mile.
+3|How long is a cricket pitch between the wickets?|22 yards|18 yards;20 yards;25 yards|It is also a chain.
+@ geography 5
+2|Which is the longest motorway in Great Britain?|M6|M1;M4;M5|It runs from the Midlands to Scotland.
+2|Which motorway circles London?|M25|M1;M40;M60|The M60 circles Manchester.
+2|Which motorway links London and South Wales?|M4|M3;M40;M11|It crosses the Severn.
+3|Which is the world's longest railway tunnel?|Gotthard Base Tunnel|Channel Tunnel;Seikan Tunnel;Severn Tunnel|It is in Switzerland.
+2|In which city are the Liver Birds?|Liverpool|Manchester;Leeds;Hull|They sit atop a waterfront building.
+2|Which city has the Bullring shopping centre?|Birmingham|Leicester;Coventry;Nottingham|A bronze bull stands outside.
+2|Which city has a statue of Robin Hood by its castle?|Nottingham|Sheffield;Lincoln;Derby|Sherwood Forest is nearby.
+3|Which city was once called Eboracum?|York|Chester;Lincoln;Carlisle|The Vikings called it Jorvik.
+3|Which city did the Romans call Londinium?|London|Lincoln;Colchester;Leicester|It grew around the Thames.
+@ history 5
+2|Which monarch was on the throne for over 70 years?|Elizabeth II|Victoria;George III;Henry III|Her reign ran from 1952 to 2022.
+2|Which king abdicated in 1936?|Edward VIII|George V;George VI;Edward VII|He wished to marry Wallis Simpson.
+2|Which king succeeded after the 1936 abdication?|George VI|George V;Edward VII;William IV|He was Elizabeth II's father.
+3|What was the royal family's name before Windsor?|Saxe-Coburg and Gotha|Hanover;Stuart;Tudor|The name changed in 1917.
+3|Which Prime Minister said 'peace for our time'?|Chamberlain|Churchill;Baldwin;MacDonald|This followed Munich in 1938.
+@ screen 5
+2|Which game show had a 'Dusty Bin' as booby prize?|3-2-1|Bullseye;The Price is Right;Family Fortunes|Ted Rogers hosted.
+2|Which darts-themed game show was hosted by Jim Bowen?|Bullseye|3-2-1;Big Break;Winner Takes All|Look at what you could have won.
+2|Which game show had prizes pass by on a conveyor belt?|The Generation Game|Blankety Blank;Play Your Cards Right;The Price is Right|Cuddly toy!
+2|Who hosted 'Play Your Cards Right'?|Bruce Forsyth|Des O'Connor;Michael Barrymore;Leslie Crowther|Higher or lower?
+2|Which puppet fox says 'Boom Boom'?|Basil Brush|Sooty;Gordon;Roland Rat|A very British laugh.
+2|Which yellow bear is a glove puppet with a wand?|Sooty|Sweep;Paddington;SuperTed|Izzy wizzy, let's get busy.
+2|Which children's show has a badge as its famous reward?|Blue Peter|Magpie;Tiswas;Record Breakers|Here's one I made earlier.
+@ food 5
+2|What is the main ingredient of a traditional black pudding?|Blood|Liver;Plum;Treacle|With oatmeal and fat.
+2|What is in a 'ploughman's lunch' besides bread and pickle?|Cheese|Fish;Curry;Eggs only|A pub classic.
+2|Which sauce goes traditionally with roast lamb?|Mint sauce|Apple sauce;Cranberry;Horseradish|Apple goes with pork.
+2|Which sauce is traditionally served with roast pork?|Apple sauce|Mint sauce;Horseradish;Bread sauce|Horseradish goes with beef.
+3|What is a 'Scotch egg' wrapped in?|Sausage meat|Bacon;Pastry;Potato|Then crumbed and fried.
+@ sports 5
+2|In bowls, what is the small target ball called?|Jack|Cue;Queen;Kitty only|Roll your woods close to it.
+2|In which sport might you hear 'fore!'?|Golf|Cricket;Tennis;Polo|A warning to duck.
+2|What is the Scottish winter sport with stones and brooms?|Curling|Shinty;Bowls;Quoits|The roaring game.
+3|Which Scottish stick sport is played with a caman?|Shinty|Hurling;Lacrosse;Hockey|Hurling is its Irish cousin.
+@ music 5
+2|How many members were in Bananarama at the start?|3|2;4;5|A trio from London.
+2|Which Beatle's surname was Starkey?|Ringo|Paul;John;George|Born Richard Starkey.
+3|Which Scottish duo sang 'Letter from America'?|The Proclaimers|Hue and Cry;Deacon Blue;Runrig|Twins from Leith.

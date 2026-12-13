@@ -1,0 +1,95 @@
+!pack junior-facts
+!version 1
+!source Built from fact lists by Claude (AI) for Brainstorm. Not checked against outside sources.
+@ animals 1
+1|What is a young goat called?|Kid|Joey;Cygnet;Caterpillar|A young goat is called a Kid.
+1|What is a young deer called?|Fawn|Joey;Hoglet;Kid|A young deer is called a Fawn.
+1|What is a young kangaroo called?|Joey|Owlet;Gosling;Fawn|A young kangaroo is called a Joey.
+1|What is a young swan called?|Cygnet|Fawn;Hoglet;Kid|A young swan is called a Cygnet.
+1|What is a young owl called?|Owlet|Cygnet;Fawn;Gosling|A young owl is called a Owlet.
+1|What is a young goose called?|Gosling|Owlet;Hoglet;Joey|A young goose is called a Gosling.
+1|What is a young hedgehog called?|Hoglet|Fawn;Caterpillar;Cygnet|A young hedgehog is called a Hoglet.
+1|What is a young butterfly called?|Caterpillar|Hoglet;Joey;Cygnet|A young butterfly is called a Caterpillar.
+2|What is the home of a beaver usually called?|Lodge|Eyrie;Earth;Drey|The beaver's home is the Lodge.
+2|What is the home of a squirrel usually called?|Drey|Earth;Eyrie;Nest|The squirrel's home is the Drey.
+2|What is the home of a badger usually called?|Sett|Earth;Drey;Eyrie|The badger's home is the Sett.
+2|What is the home of a otter usually called?|Holt|Eyrie;Nest;Sett|The otter's home is the Holt.
+2|What is the home of a eagle usually called?|Eyrie|Earth;Molehill;Lodge|The eagle's home is the Eyrie.
+2|What is the home of a mole usually called?|Molehill|Drey;Holt;Lodge|The mole's home is the Molehill.
+2|What is the home of a fox usually called?|Earth|Drey;Molehill;Nest|The fox's home is the Earth.
+2|What is the home of a wasp usually called?|Nest|Eyrie;Molehill;Earth|The wasp's home is the Nest.
+@ general 1
+1|Which word means nearly the same as 'happy'?|Joyful|Tiny;Smart;Afraid|Joyful and happy mean much the same.
+1|Which word means nearly the same as 'big'?|Huge|Sleepy;Smart;Tiny|Huge and big mean much the same.
+1|Which word means nearly the same as 'small'?|Tiny|Cross;Wealthy;Huge|Tiny and small mean much the same.
+1|Which word means nearly the same as 'fast'?|Quick|Wealthy;Huge;Tiny|Quick and fast mean much the same.
+1|Which word means nearly the same as 'cold'?|Chilly|Joyful;Wealthy;Cross|Chilly and cold mean much the same.
+1|Which word means nearly the same as 'begin'?|Start|Joyful;Silent;Cross|Start and begin mean much the same.
+1|Which word means nearly the same as 'shout'?|Yell|Quick;Wealthy;Huge|Yell and shout mean much the same.
+1|Which word means nearly the same as 'angry'?|Cross|Joyful;Yell;Chuckle|Cross and angry mean much the same.
+1|Which word means nearly the same as 'tired'?|Sleepy|Complete;Joyful;Yell|Sleepy and tired mean much the same.
+1|Which word means nearly the same as 'clever'?|Smart|Chilly;Jump;Simple|Smart and clever mean much the same.
+1|Which word means nearly the same as 'scared'?|Afraid|Complete;Smart;Wealthy|Afraid and scared mean much the same.
+1|Which word means nearly the same as 'quiet'?|Silent|Wealthy;Complete;Huge|Silent and quiet mean much the same.
+1|Which word means nearly the same as 'pretty'?|Lovely|Sleepy;Afraid;Chuckle|Lovely and pretty mean much the same.
+1|Which word means nearly the same as 'rich'?|Wealthy|Huge;Silent;Tiny|Wealthy and rich mean much the same.
+1|Which word means nearly the same as 'easy'?|Simple|Chuckle;Tiny;Quick|Simple and easy mean much the same.
+1|Which word means nearly the same as 'finish'?|Complete|Tiny;Joyful;Chilly|Complete and finish mean much the same.
+1|Which word means nearly the same as 'funny'?|Amusing|Start;Complete;Afraid|Amusing and funny mean much the same.
+1|Which word means nearly the same as 'wet'?|Soggy|Amusing;Wealthy;Tiny|Soggy and wet mean much the same.
+1|Which word means nearly the same as 'giggle'?|Chuckle|Yell;Start;Cross|Chuckle and giggle mean much the same.
+1|Which word means nearly the same as 'leap'?|Jump|Huge;Cross;Chuckle|Jump and leap mean much the same.
+2|Which word is the opposite of 'ancient'?|Modern|Enemy;Defeat;Sunset|The opposite of ancient is Modern.
+2|Which word is the opposite of 'brave'?|Cowardly|Modern;Deep;Blunt|The opposite of brave is Cowardly.
+2|Which word is the opposite of 'generous'?|Selfish|Deep;Refuse;Cowardly|The opposite of generous is Selfish.
+2|Which word is the opposite of 'rough'?|Smooth|Decrease;Modern;Never|The opposite of rough is Smooth.
+2|Which word is the opposite of 'arrive'?|Leave|Selfish;Refuse;Smooth|The opposite of arrive is Leave.
+2|Which word is the opposite of 'shallow'?|Deep|Never;Refuse;Forget|The opposite of shallow is Deep.
+2|Which word is the opposite of 'above'?|Below|Never;Blunt;Cowardly|The opposite of above is Below.
+2|Which word is the opposite of 'expand'?|Shrink|Enemy;Defeat;Outside|The opposite of expand is Shrink.
+2|Which word is the opposite of 'victory'?|Defeat|Selfish;Never;Sunset|The opposite of victory is Defeat.
+2|Which word is the opposite of 'friend'?|Enemy|Outside;Forget;Defeat|The opposite of friend is Enemy.
+2|Which word is the opposite of 'accept'?|Refuse|Decrease;Smooth;Below|The opposite of accept is Refuse.
+2|Which word is the opposite of 'borrow'?|Lend|Narrow;Cowardly;Outside|The opposite of borrow is Lend.
+2|Which word is the opposite of 'strong'?|Weak|Sunset;Enemy;Shrink|The opposite of strong is Weak.
+2|Which word is the opposite of 'sharp'?|Blunt|Weak;Narrow;Lend|The opposite of sharp is Blunt.
+2|Which word is the opposite of 'wide'?|Narrow|Leave;Decrease;Defeat|The opposite of wide is Narrow.
+2|Which word is the opposite of 'remember'?|Forget|Outside;Deep;Narrow|The opposite of remember is Forget.
+2|Which word is the opposite of 'inside'?|Outside|Sunset;Narrow;Refuse|The opposite of inside is Outside.
+2|Which word is the opposite of 'sunrise'?|Sunset|Defeat;Never;Enemy|The opposite of sunrise is Sunset.
+2|Which word is the opposite of 'always'?|Never|Defeat;Cowardly;Modern|The opposite of always is Never.
+2|Which word is the opposite of 'increase'?|Decrease|Modern;Shrink;Deep|The opposite of increase is Decrease.
+2|What is the plural of 'mouse'?|Mice|Mouses;Mousen;Mices|One mouse, two mice.
+2|What is the plural of 'child'?|Children|Childs;Childes;Childrens|One child, two children.
+2|What is the plural of 'foot'?|Feet|Foots;Feets;Footes|One foot, two feet.
+2|What is the plural of 'tooth'?|Teeth|Tooths;Teeths;Toothes|One tooth, two teeth.
+2|What is the plural of 'goose'?|Geese|Gooses;Geeses;Goosen|One goose, two geese.
+2|What is the plural of 'person'?|People|Persones;Peoples;Persen|One person, two people.
+2|What is the plural of 'leaf'?|Leaves|Leafs;Leafes;Leavs|One leaf, two leaves.
+2|What is the plural of 'knife'?|Knives|Knifes;Knifs;Knivs|One knife, two knives.
+2|What is the plural of 'wolf'?|Wolves|Wolfs;Wolfes;Wolvs|One wolf, two wolves.
+2|What is the plural of 'ox'?|Oxen|Oxes;Oxs;Oxies|One ox, two oxen.
+2|What is the plural of 'sheep'?|Sheep|Sheeps;Sheepes;Shoop|One sheep, two sheep.
+2|What is the plural of 'potato'?|Potatoes|Potatos;Potatoe;Potatoies|One potato, two potatoes.
+@ geography 1
+1|What is the capital city of Russia?|Moscow|London;New York;Glasgow|Moscow is the capital.
+2|In which country would you find the Eiffel Tower?|France|Mexico;Brazil;Peru|It is in France.
+2|In which country would you find the Great Pyramid?|Egypt|Italy;Peru;Brazil|It is in Egypt.
+2|In which country would you find the Colosseum?|Italy|Japan;Mexico;Peru|It is in Italy.
+2|In which country would you find the Statue of Liberty?|The USA|Spain;Australia;Greece|It is in The USA.
+2|In which country would you find the Taj Mahal?|India|China;Greece;Italy|It is in India.
+2|In which country would you find the Great Wall?|China|Egypt;Italy;Japan|It is in China.
+2|In which country would you find the Sydney Opera House?|Australia|Mexico;The USA;Brazil|It is in Australia.
+2|In which country would you find Stonehenge?|England|India;Italy;The USA|It is in England.
+2|In which country would you find Mount Fuji?|Japan|England;Italy;Greece|It is in Japan.
+2|In which country would you find the Acropolis?|Greece|Mexico;England;France|It is in Greece.
+2|In which country would you find the Christ the Redeemer statue?|Brazil|Japan;France;Italy|It is in Brazil.
+2|In which country would you find Machu Picchu?|Peru|Mexico;England;Italy|It is in Peru.
+2|In which country would you find the Sagrada Familia church?|Spain|England;Mexico;The USA|It is in Spain.
+2|In which country would you find Chichen Itza?|Mexico|Australia;The USA;Egypt|It is in Mexico.
+@ science 1
+1|Red and yellow paint mixed together makes which colour?|Orange|Pink;Black;Brown|Red and yellow make Orange.
+1|Blue and yellow paint mixed together makes which colour?|Green|Orange;Purple;White|Blue and yellow make Green.
+1|Red and blue paint mixed together makes which colour?|Purple|Black;Green;Grey|Red and blue make Purple.
+1|Red and white paint mixed together makes which colour?|Pink|Black;Orange;Green|Red and white make Pink.
+1|Black and white paint mixed together makes which colour?|Grey|Black;Brown;Orange|Black and white make Grey.

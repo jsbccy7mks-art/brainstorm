@@ -15,10 +15,10 @@ class RealPacksTest {
     private val bank = QuestionBank(questions)
 
     @Test
-    fun everyPackReadsCleanlyAndThereAreOverAThousand() {
+    fun everyPackReadsCleanlyAndThereAreOverFiveThousand() {
         assertEquals(emptyList<String>(), errors)
         assertEquals("two questions share an id", questions.size, bank.size)
-        assertTrue("only ${bank.size} questions", bank.size >= 1000)
+        assertTrue("only ${bank.size} questions", bank.size >= 5000)
     }
 
     @Test

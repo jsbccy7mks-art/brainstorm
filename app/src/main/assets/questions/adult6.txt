@@ -1,0 +1,56 @@
+!pack adult-f
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ general 5
+2|What is a 'nocturne'?|Music about night|A night watchman;A type of owl;A moon phase|Chopin wrote many.
+2|Which month is named after the Roman god of doorways?|January|March;June;August|Janus looked both ways.
+2|Which month is named after the Roman god of war?|March|January;May;July|Mars gave it his name.
+2|Which month is named after Julius Caesar?|July|June;August;May|August honours Augustus.
+2|Which day of the week is named after Thor?|Thursday|Tuesday;Wednesday;Friday|Wednesday is Woden's.
+3|Which day of the week is named after Woden?|Wednesday|Tuesday;Thursday;Friday|Also known as Odin.
+2|What is the international distress word spoken by pilots?|Mayday|Pan-pan;Roger;Wilco|Said three times.
+2|In the NATO alphabet, what stands for the letter Q?|Quebec|Queen;Quartz;Quiet|R is Romeo.
+2|In the NATO alphabet, what stands for the letter W?|Whiskey|Walter;Wagon;William|X is X-ray.
+3|What is the plural of 'criterion'?|Criteria|Criterions;Criterias;Criterii|One criterion, two criteria.
+@ science 5
+2|What is the chemical symbol for tin?|Sn|Ti;Tn;Si|From the Latin stannum.
+2|What is the chemical symbol for silver?|Ag|Si;Au;Sv|From argentum.
+3|What is the chemical symbol for mercury?|Hg|Me;Mr;Mc|Hydrargyrum means water silver.
+3|What is the lightest metal?|Lithium|Aluminium;Magnesium;Sodium|It is so light it floats on oil.
+3|Which gas has the chemical symbol Xe?|Xenon|Argon;Krypton;Radon|Used in bright lamps.
+@ geography 5
+2|What is the capital of Portugal's Atlantic island Madeira?|Funchal|Ponta Delgada;Lisbon;Las Palmas|Famous for wine and cake.
+2|Which is the largest of the Balearic Islands?|Majorca|Minorca;Ibiza;Formentera|Palma is its capital.
+2|Which is the largest of the Canary Islands?|Tenerife|Lanzarote;Gran Canaria;Fuerteventura|Mount Teide rises there.
+2|What is the capital of Cyprus?|Nicosia|Limassol;Larnaca;Paphos|It is a divided city.
+3|What is the capital of Malta?|Valletta|Mdina;Sliema;Victoria|A compact fortress city.
+3|What is the capital of the Isle of Man?|Douglas|Peel;Ramsey;Castletown|The TT races start there.
+3|What is the capital of Jersey?|St Helier|St Peter Port;St Anne;St Aubin|St Peter Port is Guernsey's.
+3|What is the capital of Guernsey?|St Peter Port|St Helier;St Anne;St Sampson|St Helier is Jersey's.
+3|What is the capital of Andorra?|Andorra la Vella|Escaldes;La Seu;Ordino|High in the Pyrenees.
+@ food 5
+2|What is the Italian term for pasta cooked firm?|Al dente|Alfresco;Al forno;Antipasto|Firm when you bite.
+2|Which pastry is used for profiteroles?|Choux|Filo;Puff;Shortcrust|It puffs up hollow.
+2|Which French sauce is made from butter, egg and lemon?|Hollandaise|Béchamel;Velouté;Espagnole|Lovely with asparagus.
+2|What is the main ingredient of a meringue?|Egg white|Egg yolk;Flour;Butter|Whisked with sugar.
+3|What is a mix of butter and flour to thicken sauces?|Roux|Jus;Purée;Coulis|The base of béchamel.
+@ animals 5
+2|What is a male swan called?|Cob|Pen;Drake;Gander|A female is a pen.
+2|What is a female swan called?|Pen|Cob;Hen;Doe|A male is a cob.
+3|What is a group of starlings called?|A murmuration|A charm;A parliament;An exaltation|They swirl at dusk.
+3|What is a group of goldfinches called?|A charm|A murmuration;A wake;A bevy|A lovely name.
+3|What is a badger's group called?|A cete|A skulk;A crash;A kindle|Foxes form a skulk.
+@ books 5
+2|Which author created James Bond?|Ian Fleming|John le Carré;Len Deighton;Graham Greene|He wrote at his house in Jamaica.
+2|Which author created George Smiley?|John le Carré|Ian Fleming;Frederick Forsyth;Len Deighton|Smiley is a quiet spymaster.
+2|Who created Miss Marple?|Agatha Christie|Dorothy L. Sayers;P. D. James;Ngaio Marsh|Sayers created Lord Peter Wimsey.
+3|Who wrote 'The Day of the Jackal'?|Frederick Forsyth|John le Carré;Ken Follett;Jack Higgins|A plot against de Gaulle.
+3|Who wrote 'The Pillars of the Earth'?|Ken Follett|Bernard Cornwell;Wilbur Smith;Robert Harris|Building a cathedral.
+3|Who created the soldier Richard Sharpe?|Bernard Cornwell|C. S. Forester;Patrick O'Brian;Robert Harris|Sean Bean played him.
+@ history 5
+2|In which year was Britain's General Strike?|1926|1919;1931;1936|It lasted nine days.
+3|In which year did the Festival of Britain take place?|1951|1945;1953;1960|The Royal Festival Hall remains.
+@ sports 5
+2|How many players are there in a rugby league team?|13|11;15;12|Union has fifteen.
+2|What is the lowest score to finish a leg of darts from?|2|1;3;4|Double one.
+3|What is the term for three strikes in a row in bowling?|Turkey|Spare;Eagle;Hat-trick|A spare uses two balls.

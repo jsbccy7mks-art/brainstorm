@@ -1,0 +1,31 @@
+!pack tween-d
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ general 2
+1|How many days does April have?|30|28;29;31|Thirty days hath September, April...
+1|Which month comes after August?|September|July;October;June|Schools usually go back then.
+2|How many minutes are in three hours?|180|120;150;200|Three sixties.
+2|What is the last letter of the Greek alphabet?|Omega|Alpha;Delta;Sigma|Alpha is the first.
+2|Which alphabet starts Alfa, Bravo, Charlie?|Phonetic alphabet|Greek;Morse code;Braille|Pilots use it.
+2|Which code uses dots and dashes?|Morse code|Braille;Semaphore;Binary|SOS is three, three, three.
+2|Which system uses raised dots for reading by touch?|Braille|Morse;Shorthand;Sign language|Each letter is a pattern.
+2|Which signalling system uses two flags?|Semaphore|Morse;Braille;Cipher|Arms show the letters.
+3|What do the letters BSL stand for?|British Sign Language|British School League;Basic Spoken Latin;British Sound Level|Used by many deaf people.
+@ science 2
+1|What do we call a plant that has just sprouted?|Seedling|Bulb;Root;Stem|A young tree is a sapling.
+2|What do we call a young tree?|Sapling|Stump;Shrub;Twig|It has a thin trunk.
+2|Which part of a plant makes seeds?|Flower|Root;Stem;Leaf|Pollen meets the ovule.
+2|What grows underground in a daffodil, storing food?|Bulb|Seed;Pod;Cone|Plant it in autumn.
+2|What do pine trees grow their seeds in?|Cones|Pods;Berries;Shells|Conifers means cone bearers.
+3|What do we call trees that lose leaves in autumn?|Deciduous|Evergreen;Coniferous;Tropical|Oaks and beeches are.
+@ animals 2
+2|What is a young male horse called?|Colt|Filly;Calf;Kid|A young female is a filly.
+2|What is a male chicken called?|Cockerel|Drake;Gander;Hen|He crows in the morning.
+2|What is a frog's young with a tail called?|Tadpole|Elver;Fry;Grub|Legs come later.
+2|What is a young eel called?|Elver|Fry;Parr;Cygnet|They swim up rivers.
+@ geography 2
+2|Which country is north of the USA?|Canada|Mexico;Cuba;Brazil|They share a long border.
+2|Which country is south of the USA?|Mexico|Canada;Peru;Chile|The Rio Grande forms part of the border.
+2|What is the capital of Spain's neighbour Portugal?|Lisbon|Porto;Madrid;Faro|It sits on the Tagus.
+2|Which country shares the Matterhorn with Italy?|Switzerland|Austria;Spain;Norway|The mountain straddles the border.
+3|Which sea lies north of Africa?|Mediterranean|Red Sea;Baltic;Caribbean|Europe is on the far side.

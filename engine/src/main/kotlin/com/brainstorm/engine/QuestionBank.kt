@@ -13,8 +13,11 @@ object Packs {
         return java.lang.Long.toUnsignedString(h, 36)
     }
 
+    /** Compiled once: thousands of questions pass through here as the app starts. */
+    private val spaces = Regex("\\s+")
+
     fun normalise(s: String): String =
-        s.lowercase().filter { it.isLetterOrDigit() || it == ' ' || it in "+-−×÷=?%.:/£<>°²³½¼¾" }.trim().replace(Regex("\\s+"), " ")
+        s.lowercase().filter { it.isLetterOrDigit() || it == ' ' || it in "+-−×÷=?%.:/£<>°²³½¼¾" }.trim().replace(spaces, " ")
 
     /**
      * Reads one pack. Lines are:

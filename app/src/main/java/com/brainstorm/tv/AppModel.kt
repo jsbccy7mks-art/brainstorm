@@ -55,6 +55,7 @@ sealed interface Screen {
     data object Options : Screen
     data object Hall : Screen
     data object About : Screen
+    data object Update : Screen
     class Confirm(val title: String, val message: String, val yes: String, val action: () -> Unit) : Screen
     data object Game : Screen
 }
@@ -83,6 +84,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     private val audio = Audio(app)
     private val presenter = Presenter(app) { speaking -> audio.duck(speaking) }
     private val lines = Lines()
+    val updating = Updating(app)
     val bank = QuestionBank(store.loadQuestions())
     private val history = store.history()
     private val engine = GameEngine(bank, seen = { history[it].orEmpty() })
@@ -144,6 +146,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     init {
         applySettings()
         audio.music(Music.MENU)
+        updating.check(quiet = true)
     }
 
     // ---- moving between screens ------------------------------------------------------------
@@ -190,6 +193,11 @@ class AppModel(app: Application) : AndroidViewModel(app) {
                 val chosen = (screen as Screen.Seats).chosen
                 if (chosen.isEmpty()) pop() else replace(Screen.Seats(chosen.dropLast(1)))
             }
+            // Leaving part way stops the download, so the installer can never appear over a game.
+            Screen.Update -> {
+                updating.cancel()
+                pop()
+            }
             else -> pop()
         }
         return true
@@ -201,6 +209,11 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     fun openModes() = go(Screen.Modes)
     fun openHall() = go(Screen.Hall)
     fun openAbout() = go(Screen.About)
+
+    fun openUpdate() {
+        go(Screen.Update)
+        updating.check(quiet = false)
+    }
 
     /** Asks before doing something that cannot be undone. */
     fun confirm(title: String, message: String, yes: String, action: () -> Unit) =

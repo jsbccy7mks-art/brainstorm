@@ -1,0 +1,138 @@
+!pack adult-d
+!version 1
+!source Written for Brainstorm by Claude (AI), with a British slant. Reviewed by its author; not checked against outside sources.
+@ geography 5
+1|Which is the largest city in Scotland?|Glasgow|Edinburgh;Aberdeen;Dundee|Edinburgh is the capital, Glasgow is bigger.
+1|Which English city is famous for its Roman baths?|Bath|York;Chester;Lincoln|The Romans called it Aquae Sulis.
+1|Which county is Blackpool in?|Lancashire|Cumbria;Cheshire;Yorkshire|Its tower opened in 1894.
+2|Which is the longest river entirely in England?|Thames|Trent;Great Ouse;Tyne|The Severn also runs through Wales.
+2|Which is England's largest lake?|Windermere|Ullswater;Coniston Water;Derwentwater|It is in the Lake District.
+2|Which city stands on the River Mersey?|Liverpool|Hull;Bristol;Newcastle|The ferry across it is famous.
+2|Which city stands on the River Avon with a suspension bridge?|Bristol|Bath;Salisbury;Warwick|Brunel designed the bridge.
+2|Which island lies off the coast of Hampshire?|Isle of Wight|Isle of Man;Anglesey;Arran|The Solent separates it.
+2|Which is the largest island off the coast of Wales?|Anglesey|Skye;Lundy;Caldey|Two bridges cross to it.
+2|In which county is Stonehenge?|Wiltshire|Dorset;Somerset;Hampshire|It stands on Salisbury Plain.
+2|Which city is known as the Granite City?|Aberdeen|Dundee;Sheffield;Leeds|Much of it is built from grey granite.
+2|Which city is nicknamed the Steel City?|Sheffield|Sunderland;Middlesbrough;Glasgow|Stainless steel was developed there.
+3|Which is the most northerly town in England?|Berwick-upon-Tweed|Hexham;Alnwick;Carlisle|It has changed hands many times.
+3|What is the smallest city in the UK by population?|St Davids|Wells;Ripon;Ely|It is in Pembrokeshire.
+3|Which is the highest mountain in Northern Ireland?|Slieve Donard|Ben Nevis;Sawel;Cuilcagh|It is in the Mourne Mountains.
+3|Which Scottish loch holds the most fresh water in Britain?|Loch Ness|Loch Lomond;Loch Awe;Loch Tay|Lomond is larger in area.
+@ history 5
+2|Which king is said to have been shot in the eye at Hastings?|Harold|Edward;William;Canute|The Bayeux Tapestry shows the scene.
+2|Which Prime Minister resigned after the Suez Crisis?|Anthony Eden|Harold Macmillan;Clement Attlee;Alec Douglas-Home|He left office in 1957.
+2|In which year did decimal currency arrive in the UK?|1971|1966;1968;1975|Out went shillings.
+2|Which year saw the Coronation of Elizabeth II?|1953|1951;1952;1957|She had acceded in 1952.
+2|Which year was the miners' strike that lasted twelve months?|1984|1972;1979;1990|It ran into 1985.
+2|Who was Prime Minister during the Falklands War?|Margaret Thatcher|James Callaghan;John Major;Edward Heath|The war was in 1982.
+3|Which politician founded the Metropolitan Police in 1829?|Robert Peel|Disraeli;Gladstone;Palmerston|He was Home Secretary at the time.
+3|Which was Henry VIII's flagship, raised in 1982?|Mary Rose|Golden Hind;Victory;Revenge|You can see it in Portsmouth.
+3|In which year was the first penny post stamp issued?|1840|1801;1865;1890|The Penny Black.
+3|Who was Prime Minister when the Great Reform Act passed in 1832?|Earl Grey|Wellington;Melbourne;Peel|The tea is named after him.
+@ screen 5
+1|Which soap is set in the London borough of Walford?|EastEnders|Coronation Street;Emmerdale;Hollyoaks|It began in 1985.
+1|Which soap is set in Weatherfield?|Coronation Street|EastEnders;Emmerdale;Brookside|It has run since 1960.
+1|Which ITV quiz has contestants take on a 'Chaser'?|The Chase|Pointless;Tipping Point;The Weakest Link|Contestants try to outrun a quizzer.
+1|Which sitcom features Del Boy and Rodney?|Only Fools and Horses|Steptoe and Son;Porridge;Minder|They run Trotters Independent Traders.
+1|Which sitcom is set in a Torquay hotel?|Fawlty Towers|Hi-de-Hi!;Crossroads;Benidorm|John Cleese plays Basil.
+1|Which programme has bakers in a big tent?|Bake Off|MasterChef;Ready Steady Cook;Saturday Kitchen|Soggy bottoms are frowned upon.
+2|Which sitcom is set in the parish of Dibley?|The Vicar of Dibley|Father Ted;Rev.;Keeping Up Appearances|Dawn French stars.
+2|Who is Mr Bean played by?|Rowan Atkinson|Rik Mayall;Hugh Laurie;Lee Evans|He also played Blackadder.
+2|Which comedy follows staff at Grace Brothers store?|Are You Being Served?|The IT Crowd;Open All Hours;Hi-de-Hi!|I'm free!
+2|Which sitcom features a corner shop run by Arkwright?|Open All Hours|Still Game;Bread;On the Buses|Ronnie Barker starred.
+2|Which war-time comedy stars the Home Guard?|Dad's Army|'Allo 'Allo!;It Ain't Half Hot Mum;M*A*S*H|Captain Mainwaring is in charge.
+2|Who presented 'Blind Date' from 1985?|Cilla Black|Anne Robinson;Davina McCall;Noel Edmonds|A lorra lorra laughs.
+2|Which drama follows a midwife team in 1950s Poplar?|Call the Midwife|Heartbeat;The Royal;Casualty|It is based on Jennifer Worth's memoirs.
+2|Which series is set on the estate of the Crawley family?|Downton Abbey|Upstairs, Downstairs;Poldark;Bridgerton|Julian Fellowes created it.
+3|Which was the first programme shown on Channel 4?|Countdown|Brookside;The Tube;The Big Breakfast|It went out in November 1982.
+3|Who created the children's show 'Bagpuss'?|Oliver Postgate|Gerry Anderson;Nick Park;Eric Thompson|He worked with Peter Firmin.
+@ music 5
+1|Which band sang about a 'Yellow Submarine'?|The Beatles|The Kinks;The Monkees;The Who|Ringo takes the lead vocal.
+2|Which Manchester band has brothers Liam and Noel?|Oasis|Blur;The Verve;Pulp|The Gallaghers fell out and reunited.
+2|Which band was led by Damon Albarn in the 1990s?|Blur|Oasis;Suede;Pulp|They battled Oasis for number one.
+2|Which singer is known as the Modfather?|Paul Weller|Ray Davies;Noel Gallagher;Sting|He fronted The Jam.
+2|Who sang 'Rocket Man' and 'Your Song'?|Elton John|Rod Stewart;David Bowie;Billy Joel|He was born Reginald Dwight.
+2|Which alter ego did David Bowie adopt in 1972?|Ziggy Stardust|Major Tom;Sgt. Pepper;Aladdin Sane|He came with the Spiders from Mars.
+2|Which girl group included Scary and Sporty?|Spice Girls|All Saints;Girls Aloud;Sugababes|Wannabe was their first single.
+2|Which boy band did Robbie Williams leave in 1995?|Take That|Boyzone;Westlife;East 17|He returned years later.
+2|Which Welsh singer is known as The Voice?|Tom Jones|Shakin' Stevens;Max Boyce;Bryn Terfel|It's Not Unusual was his first big hit.
+3|Which was the first video shown on MTV in 1981?|Video Killed the Radio Star|Bohemian Rhapsody;Thriller;Money for Nothing|It was by the Buggles.
+3|Which festival is held at Worthy Farm?|Glastonbury|Reading;Isle of Wight;Download|It is in Somerset.
+@ food 5
+1|What is a traditional Cornish pasty's usual meat?|Beef|Pork;Lamb;Chicken|With potato, swede and onion.
+2|Which town gives its name to a famous almond tart?|Bakewell|Eccles;Chelsea;Banbury|It is in Derbyshire.
+2|Which small town gives its name to currant-filled cakes?|Eccles|Bakewell;Pontefract;Kendal|It is near Manchester.
+2|What is Pontefract famous for making?|Liquorice|Mint cake;Toffee;Fudge|Little black cakes.
+2|What is Kendal famous for making?|Mint cake|Liquorice;Sausages;Gingerbread|Climbers carried it.
+2|What is in a traditional Welsh cawl?|Lamb and leeks|Fish and rice;Beef and beans;Pork and apple|It is a hearty broth.
+2|What goes into 'bubble and squeak'?|Leftover vegetables|Seafood;Offal;Fruit and custard|Fried until crisp.
+2|What are 'bangers' in bangers and mash?|Sausages|Meatballs;Burgers;Pies|Served with gravy.
+2|Which fruit is in a traditional Eton mess?|Strawberries|Apples;Plums;Bananas|With cream and meringue.
+3|What is the main ingredient of laverbread?|Seaweed|Oats;Barley;Potato|It is a Welsh delicacy.
+3|What is in 'toad in the hole'?|Sausages in batter|Frogs' legs;Eggs in bread;Pork in pastry|No toads involved.
+@ general 5
+1|What is the UK's largest denomination Bank of England note?|50 pounds|20 pounds;100 pounds;10 pounds|Alan Turing is on the current one.
+2|Who appears on the current Bank of England £20 note?|J. M. W. Turner|Winston Churchill;Jane Austen;Adam Smith|Churchill is on the fiver.
+2|Which author appears on the Bank of England £10 note?|Jane Austen|Charles Dickens;Virginia Woolf;George Eliot|It was issued in 2017.
+2|What is the official London home of the Prime Minister?|10 Downing Street|11 Downing Street;Chequers;Lambeth Palace|Number 11 goes to the Chancellor.
+2|What is the Prime Minister's country house called?|Chequers|Chevening;Balmoral;Sandringham|It is in Buckinghamshire.
+2|What is the title of the government's finance minister?|Chancellor|Home Secretary;Speaker;Lord President|Formally of the Exchequer.
+2|Who keeps order in the House of Commons?|The Speaker|The Prime Minister;Black Rod;The Lord Chief Justice|Order! Order!
+2|Which flower is the emblem of Wales, along with the leek?|Daffodil|Rose;Thistle;Shamrock|Worn on St David's Day.
+2|What is the national flower of Scotland?|Thistle|Heather;Bluebell;Daffodil|A prickly emblem.
+2|On what date is St David's Day?|1 March|17 March;23 April;30 November|He is patron saint of Wales.
+2|On what date is St George's Day?|23 April|1 March;17 March;30 November|It is linked with Shakespeare too.
+2|On what date is St Andrew's Day?|30 November|1 March;23 April;25 January|Burns Night is 25 January.
+2|On what date is Burns Night?|25 January|30 November;31 December;1 March|Haggis is addressed in verse.
+3|What is the Scottish name for New Year's Eve?|Hogmanay|Beltane;Lammas;Candlemas|First-footing follows midnight.
+3|What are the four London Inns of Court for?|Barristers|Doctors;Accountants;Architects|Every barrister joins one.
+@ sports 5
+1|Which half marathon runs from Newcastle to South Shields?|Great North Run|Great South Run;Bath Half;Royal Parks Half|It is one of the biggest in the world.
+2|Which river hosts the Oxford and Cambridge Boat Race?|Thames|Cam;Cherwell;Severn|From Putney to Mortlake.
+2|Which racecourse hosts the Derby?|Epsom|Ascot;Aintree;Newmarket|It is run on the Downs.
+2|Where is the Cheltenham Gold Cup run?|Cheltenham|Ascot;Goodwood;York|It is the highlight of the Festival.
+2|Which horse won three Grand Nationals in the 1970s?|Red Rum|Desert Orchid;Arkle;Shergar|He won in 1973, 1974 and 1977.
+2|Which pair won Olympic ice dance gold to 'Bolero'?|Torvill and Dean|Curry and Cousins;Fear and Gibson;Kerr and Dodd|Sarajevo, 1984.
+2|Which Briton won the Wimbledon men's title in 2013?|Andy Murray|Tim Henman;Greg Rusedski;Fred Perry|The first British man since Perry in 1936.
+3|Which golf course is known as the Home of Golf?|St Andrews|Muirfield;Carnoustie;Royal Troon|It is in Fife.
+3|Which city hosted the 2022 Commonwealth Games?|Birmingham|Manchester;Glasgow;Gold Coast|Perry the bull was the mascot.
+@ football 5
+2|Which club plays at St James' Park in the north-east?|Newcastle United|Sunderland;Middlesbrough;Hartlepool United|They wear black and white stripes.
+2|Which club plays at Villa Park?|Aston Villa|Birmingham City;Wolves;West Brom|It is in Birmingham.
+2|Which club is nicknamed the Hammers?|West Ham United|Millwall;Luton Town;Hull City|Bubbles is their anthem.
+2|Which club is nicknamed the Foxes?|Leicester City|Norwich City;Wolves;Derby County|Norwich are the Canaries.
+2|Which club is nicknamed the Magpies?|Newcastle United|Notts Forest;Swansea City;Burnley|Black and white, like the bird.
+3|Who managed Manchester United for more than 26 years?|Alex Ferguson|Matt Busby;Ron Atkinson;Louis van Gaal|He retired in 2013.
+3|Who is the Premier League's all-time top scorer?|Alan Shearer|Wayne Rooney;Harry Kane;Andrew Cole|He scored 260.
+@ books 5
+2|Which author wrote 'The Hitchhiker's Guide to the Galaxy'?|Douglas Adams|Terry Pratchett;Arthur C. Clarke;Iain Banks|The answer is 42.
+2|Who created the detective Inspector Rebus?|Ian Rankin|Val McDermid;Colin Dexter;Peter Robinson|The books are set in Edinburgh.
+2|Who created Inspector Morse?|Colin Dexter|P. D. James;Ruth Rendell;R. D. Wingfield|Morse works in Oxford.
+2|Who wrote 'Bridget Jones's Diary'?|Helen Fielding|Jilly Cooper;Sophie Kinsella;Nick Hornby|It began as a newspaper column.
+2|Who wrote 'High Fidelity' and 'About a Boy'?|Nick Hornby|Tony Parsons;David Nicholls;Irvine Welsh|Fever Pitch was his first.
+3|Who wrote 'Wolf Hall'?|Hilary Mantel|Philippa Gregory;Sarah Waters;Ali Smith|It follows Thomas Cromwell.
+3|Which Brontë wrote 'The Tenant of Wildfell Hall'?|Anne|Charlotte;Emily;Branwell|She also wrote Agnes Grey.
+@ science 5
+2|Which Briton discovered penicillin?|Alexander Fleming|Joseph Lister;Edward Jenner;Howard Florey|He noticed mould in 1928.
+2|Which Cambridge physicist wrote 'A Brief History of Time'?|Stephen Hawking|Brian Cox;Roger Penrose;Carl Sagan|It sold millions.
+2|Who is credited with the first working jet engine in Britain?|Frank Whittle|R. J. Mitchell;Barnes Wallis;Geoffrey de Havilland|Mitchell designed the Spitfire.
+2|Who designed the Spitfire?|R. J. Mitchell|Frank Whittle;Barnes Wallis;Sydney Camm|Camm designed the Hurricane.
+3|Who invented the bouncing bomb?|Barnes Wallis|R. J. Mitchell;Robert Watson-Watt;Frank Whittle|Used in the Dambusters raid.
+3|Who led the development of British radar?|Robert Watson-Watt|Barnes Wallis;Alan Turing;J. J. Thomson|It proved vital in 1940.
+3|Who discovered the electron in 1897?|J. J. Thomson|Ernest Rutherford;James Chadwick;Niels Bohr|Chadwick found the neutron.
+3|Who discovered the neutron?|James Chadwick|J. J. Thomson;Rutherford;Enrico Fermi|He did it in 1932.
+@ landmarks 5
+1|Where do the Crown Jewels live?|Tower of London|Buckingham Palace;Windsor Castle;Westminster Abbey|Yeoman Warders guard the Tower.
+2|In which city is the Royal Pavilion with onion domes?|Brighton|Bath;Blackpool;Southend|Built for the Prince Regent.
+2|In which county is Canterbury Cathedral?|Kent|Sussex;Essex;Surrey|The cathedral is in Kent.
+2|Which London landmark has four lions at its base?|Nelson's Column|The Cenotaph;The Monument;Marble Arch|It stands in Trafalgar Square.
+2|What is the London Eye?|An observation wheel|A telescope;A camera museum;A theatre|It opened to the public in 2000.
+3|Which London column marks the Great Fire?|The Monument|Nelson's Column;Cleopatra's Needle;The Cenotaph|Wren helped design it.
+3|Which stately home was Churchill's birthplace?|Blenheim Palace|Chatsworth;Chequers;Castle Howard|It is in Oxfordshire.
+3|Which castle is the King's Scottish holiday home?|Balmoral|Stirling;Glamis;Inveraray|It is in Aberdeenshire.
+@ everyday 5
+1|What does the flashing amber light at a pelican crossing mean?|Give way to people|Speed up;Stop at once;Road closed|Go if the crossing is clear.
+2|What is the national speed limit for cars on motorways?|70 mph|60 mph;80 mph;50 mph|Lower limits are often signed.
+2|What is the usual speed limit in a built-up area?|30 mph|20 mph;40 mph;50 mph|Some places now use 20.
+2|What does ISA stand for in saving?|Individual Savings Account|Interest Saving Agreement;Income Safe Account;Insured Savings Asset|Interest is tax free.
+2|What does the BBC's middle letter stand for?|Broadcasting|British;Bulletin;Bureau|British Broadcasting Corporation.

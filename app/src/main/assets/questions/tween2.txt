@@ -1,0 +1,205 @@
+!pack tween-b
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ science 2
+1|Which gas do plants give out in daylight?|Oxygen|Carbon dioxide;Methane;Hydrogen|It is what we breathe in.
+1|What is the process plants use to make food?|Photosynthesis|Digestion;Respiration;Evaporation|Light, water and carbon dioxide go in.
+1|Which part of the body does digestion start in?|Mouth|Stomach;Liver;Intestine|Saliva begins breaking food down.
+1|What carries blood away from the heart?|Arteries|Veins;Nerves;Tendons|Veins bring it back.
+1|How many senses are usually counted?|5|3;4;7|Sight, hearing, smell, taste and touch.
+1|What kind of animal is one without a backbone?|Invertebrate|Vertebrate;Mammal;Reptile|Worms and insects are examples.
+1|What is the force that slows things rubbing together?|Friction|Gravity;Upthrust;Magnetism|It also warms your hands when you rub them.
+1|Which material lets electricity pass through easily?|Copper|Rubber;Wood;Plastic|Wires are often copper.
+2|What is table salt mostly made of?|Sodium chloride|Calcium carbonate;Sodium bicarbonate;Glucose|Its formula is NaCl.
+2|Which organ cleans your blood and makes urine?|Kidneys|Lungs;Pancreas;Appendix|Most people have two.
+2|Roughly how many bones does an adult have?|206|106;306;406|Babies start with more, which then fuse.
+2|What are the tiny building blocks of living things?|Cells|Atoms only;Organs;Tissues only|Your body has trillions of them.
+2|Which part of a plant cell does photosynthesis?|Chloroplast|Nucleus;Cell wall;Vacuole|It holds the green chlorophyll.
+2|What is the change from gas to liquid called?|Condensation|Evaporation;Melting;Sublimation|It forms drops on a cold window.
+2|Which state of matter has no fixed shape or volume?|Gas|Solid;Liquid;Crystal|Gas spreads to fill its container.
+2|What unit is force measured in?|Newton|Watt;Volt;Joule|Named after Isaac Newton.
+2|What unit is electrical power measured in?|Watt|Newton;Pascal;Hertz|A kilowatt is 1,000 watts.
+2|What travels faster, light or sound?|Light|Sound;Both the same;It depends on colour|That is why you see lightning first.
+2|Which colour is not one of light's three primaries?|Yellow|Red;Green;Blue|Screens mix red, green and blue.
+2|What is the boiling point of water in Fahrenheit?|212|100;180;232|It is 100 degrees Celsius.
+2|Which vitamin does sunlight help your skin make?|Vitamin D|Vitamin A;Vitamin C;Vitamin K|It helps keep bones strong.
+2|Which part of the eye controls how much light gets in?|Iris|Retina;Cornea;Eyelash|It changes the size of the pupil.
+3|Which blood cells carry oxygen?|Red blood cells|White blood cells;Platelets;Stem cells|Haemoglobin gives them their colour.
+3|What is the most common gas in the air?|Nitrogen|Oxygen;Carbon dioxide;Argon|It is about 78 per cent.
+3|What is molten rock called before it erupts?|Magma|Lava;Ash;Pumice|Above ground it is called lava.
+3|Which type of rock often contains fossils?|Sedimentary|Igneous;Metamorphic;Volcanic glass|It forms from settled layers.
+@ space 2
+1|Which planet can come nearest to Earth?|Venus|Mars;Mercury;Jupiter|At its closest it is about 24 million miles away.
+1|What is a shooting star really?|A meteor|A falling star;A comet;A satellite|A speck of rock burning up.
+2|What is the large red storm on Jupiter called?|Great Red Spot|Red Eye Sea;Mars Patch;Crimson Ring|It has raged for centuries.
+2|What holds the planets in orbit around the Sun?|Gravity|Magnetism;Solar wind;Friction|The Sun's pull keeps them circling.
+2|What is a group of stars making a pattern called?|Constellation|Galaxy;Nebula;Cluster bomb|Orion is a famous one.
+3|Who was the first Briton in space?|Helen Sharman|Tim Peake;Piers Sellers;Michael Foale|She visited the Mir station in 1991.
+3|About how long does sunlight take to reach Earth?|8 minutes|8 seconds;8 hours;8 days|You see the Sun as it was 8 minutes ago.
+3|What is the name of Mars's larger moon?|Phobos|Deimos;Titan;Europa|Deimos is the smaller one.
+3|Which planet has the moon Titan?|Saturn|Jupiter;Neptune;Uranus|Titan has a thick atmosphere.
+@ geography 2
+1|What is the highest mountain above sea level?|Everest|K2;Kilimanjaro;Mont Blanc|It is in the Himalayas.
+1|Which country has the largest land area?|Russia|Canada;China;USA|It spans eleven time zones.
+1|What is the imaginary line around the Earth's middle?|Equator|Prime Meridian;Tropic;Date Line|It splits north from south.
+2|Which river flows through Paris?|Seine|Loire;Rhône;Thames|Notre-Dame sits on an island in it.
+2|Which mountain range separates France and Spain?|Pyrenees|Alps;Apennines;Carpathians|Andorra is tucked among them.
+2|Which ocean lies between Africa and Australia?|Indian|Atlantic;Pacific;Arctic|India gives it its name.
+2|Which country is also a continent?|Australia|Greenland;India;Brazil|It is the smallest continent.
+2|In which country is the city of Barcelona?|Spain|Italy;Portugal;France|It is in Catalonia.
+2|In which country is the city of Venice?|Italy|Greece;Croatia;Spain|Canals are its streets.
+2|Which river flows through Egypt's capital?|Nile|Tigris;Euphrates;Jordan|Cairo sits on its banks.
+2|What is the largest island in the world?|Greenland|Great Britain;Madagascar;Borneo|Australia counts as a continent.
+2|Which country is the Amazon rainforest mostly in?|Brazil|Peru;Colombia;Mexico|About 60 per cent is Brazilian.
+2|Which is the largest city in the USA?|New York|Los Angeles;Washington;Chicago|Washington is the capital, not the biggest.
+2|What is the capital of the USA?|Washington, D.C.|New York;Boston;Los Angeles|The White House is there.
+2|Which English county is at the far south-west tip?|Cornwall|Devon;Kent;Norfolk|Land's End is there.
+3|Which strait separates England from France?|Strait of Dover|Strait of Gibraltar;Bering Strait;Menai Strait|It is about 21 miles wide.
+3|Which country has the most islands?|Sweden|Indonesia;Greece;Japan|It counts over 200,000.
+3|What is the capital of Switzerland's neighbour Austria?|Vienna|Salzburg;Bern;Munich|It sits on the Danube.
+3|Which US state is made up of islands?|Hawaii|Alaska;Florida;Maine|It is in the Pacific.
+@ history 2
+1|Who built the pyramids at Giza?|Ancient Egyptians|Romans;Vikings;Aztecs|They were royal tombs.
+1|Which people from Scandinavia raided Britain?|Vikings|Romans;Normans;Spartans|Their longships were fast.
+1|What did the Romans build that ran very straight?|Roads|Castles;Pyramids;Windmills|Some modern roads still follow them.
+1|Which queen reigned from 1837 to 1901?|Victoria|Elizabeth I;Anne;Mary|The Victorian age is named after her.
+1|In what year did the First World War start?|1914|1918;1939;1945|It ended in 1918.
+1|What was the name of the ship that sank in 1912?|Titanic|Mary Rose;Endeavour;Victory|It hit an iceberg.
+2|In which year did the Battle of Hastings happen?|1066|1215;1415;1588|William of Normandy won.
+2|Which famous document was sealed in 1215?|Magna Carta|Domesday Book;Bill of Rights;Doomsday Scroll|King John agreed to it.
+2|Which fire in 1666 destroyed much of London?|Great Fire|Blitz;Gunpowder Plot;Peasants' Fire|It began in Pudding Lane.
+2|Who tried to blow up Parliament in 1605?|Guy Fawkes|Dick Turpin;Oliver Cromwell;Robin Hood|We remember it on 5 November.
+2|Which queen faced the Spanish Armada?|Elizabeth I|Mary I;Victoria;Anne|The Armada came in 1588.
+2|Who was Prime Minister for most of the Second World War?|Churchill|Chamberlain;Attlee;Lloyd George|He took office in 1940.
+2|Which nurse was called the Lady with the Lamp?|Florence Nightingale|Mary Seacole;Edith Cavell;Grace Darling|She served in the Crimean War.
+2|Who was the first Tudor king?|Henry VII|Henry VIII;Richard III;Edward VI|He won at Bosworth in 1485.
+2|Which ancient people held the first Olympic Games?|Greeks|Romans;Egyptians;Persians|They were held at Olympia.
+2|What did ancient Egyptians write with picture symbols?|Hieroglyphs|Runes;Cuneiform;Latin|The Rosetta Stone helped decode them.
+2|Who sailed to the Americas in 1492?|Columbus|Cook;Magellan;Drake|He was looking for a route to Asia.
+3|Who was the first man to reach the South Pole?|Roald Amundsen|Robert Scott;Ernest Shackleton;Edmund Hillary|He got there in 1911.
+3|Who first climbed Everest with Tenzing Norgay?|Edmund Hillary|George Mallory;Chris Bonington;Ranulph Fiennes|They reached the top in 1953.
+3|Which wall in Germany came down in 1989?|Berlin Wall|Hamburg Wall;Iron Gate;Munich Wall|It had divided the city since 1961.
+3|Which war was fought between the houses of York and Lancaster?|Wars of the Roses|Civil War;Hundred Years' War;Crimean War|White rose against red rose.
+@ animals 2
+1|What is the largest bird of prey in Britain?|White-tailed eagle|Golden eagle;Buzzard;Red kite|Its wingspan can pass two metres.
+1|Which animal is famous for its black mask and ringed tail?|Raccoon|Badger;Skunk;Possum|It washes food in water.
+2|What do we call animals that carry young in a pouch?|Marsupials|Mammoths;Rodents;Primates|Kangaroos and koalas are examples.
+2|Which mammal lays eggs?|Platypus|Bat;Dolphin;Kangaroo|Echidnas lay eggs too.
+2|What is the fastest bird in a dive?|Peregrine falcon|Golden eagle;Swift;Ostrich|It can pass 150 miles per hour.
+2|Which big cat cannot roar but can purr?|Cheetah|Lion;Tiger;Leopard|Its voice box is built differently.
+2|What is a female sheep called?|Ewe|Ram;Doe;Sow|A male is a ram.
+2|What is a male goose called?|Gander|Drake;Cob;Cock|A female is just a goose.
+2|What is a male duck called?|Drake|Gander;Stag;Buck|Drakes are often brighter coloured.
+2|Which sea creature has three hearts and blue blood?|Octopus|Starfish;Jellyfish;Seal|It is very clever too.
+2|Where do emperor penguins live?|Antarctica|Arctic;Greenland;Iceland|Fathers keep the egg warm.
+3|What is a rabbit's young called?|Kit|Cub;Leveret;Pup|A young hare is a leveret.
+3|Which animal has fingerprints very like ours?|Koala|Sloth;Panda;Otter|Even experts can be fooled.
+3|What is the only UK snake with a venomous bite?|Adder|Grass snake;Smooth snake;Slow worm|A slow worm is actually a lizard.
+@ sports 2
+1|Which sport has a Grand National?|Horse racing|Motor racing;Rowing;Athletics|It is run at Aintree.
+2|How long is a marathon, roughly?|26 miles|10 miles;13 miles;42 miles|The exact figure is 26.2.
+2|What is the highest score with one dart?|60|50;40;100|Treble twenty.
+2|In which sport is the Ashes played?|Cricket|Rugby;Hockey;Golf|England plays Australia.
+2|What colour is the leader's jersey in the Tour de France?|Yellow|Green;Red;White|It is called the maillot jaune.
+2|How many events are in a heptathlon?|7|5;8;10|Hepta means seven.
+3|How many events are in a decathlon?|10|7;8;12|Deca means ten.
+3|In snooker, how many points is the black ball worth?|7|5;6;8|It is the most valuable colour.
+3|What is a score of one under par on a golf hole?|Birdie|Eagle;Bogey;Albatross|An eagle is two under.
+@ football 2
+1|Which team plays home games at Old Trafford?|Manchester United|Manchester City;Liverpool;Everton|It is called the Theatre of Dreams.
+1|Which team plays at Anfield?|Liverpool|Everton;Arsenal;Leeds|Fans sing from the Kop.
+2|How often is the men's World Cup held?|Every 4 years|Every 2 years;Every year;Every 6 years|The first was in 1930.
+2|Who won the Women's Euro in 2022?|England|Germany;Spain;France|The Lionesses beat Germany at Wembley.
+2|What is three goals by one player in a match called?|Hat-trick|Treble chance;Triple;Brace|A brace is two.
+2|From how far out is a penalty kick taken?|12 yards|10 yards;18 yards;6 yards|That is about 11 metres.
+3|Which club is nicknamed the Gunners?|Arsenal|Chelsea;Tottenham;West Ham|The badge shows a cannon.
+3|Which club is nicknamed the Toffees?|Everton|Burnley;Fulham;Watford|They play on Merseyside.
+@ books 2
+1|In Harry Potter, what sport is played on brooms?|Quidditch|Gobstones;Quodpot;Skittles|The Golden Snitch ends the match.
+1|Which Roald Dahl book has Oompa-Loompas?|Charlie and the Chocolate Factory|The Twits;The Witches;Matilda|They work in the factory.
+2|Who is Harry Potter's owl?|Hedwig|Errol;Crookshanks;Scabbers|A snowy owl.
+2|Which boy travels inside a giant peach?|James|Charlie;George;Danny|Roald Dahl wrote the story.
+2|In 'The Jungle Book', what is Baloo?|A bear|A panther;A tiger;A snake|Bagheera is the panther.
+2|Which detective lives at 221B Baker Street?|Sherlock Holmes|Hercule Poirot;Miss Marple;Father Brown|Dr Watson shares the rooms.
+2|Which playwright wrote 'Romeo and Juliet'?|Shakespeare|Dickens;Chaucer;Marlowe|He was born in Stratford-upon-Avon.
+2|What is a book of maps called?|Atlas|Almanac;Thesaurus;Anthology|Named after a Greek Titan.
+2|Which book helps you find words with similar meanings?|Thesaurus|Atlas;Glossary;Index|It lists synonyms.
+3|What is a person's life story written by someone else?|Biography|Autobiography;Novel;Diary|Auto means written yourself.
+@ general 2
+1|How many sides does a pentagon have?|5|6;7;8|Penta means five.
+1|How many weeks are in a year?|52|48;50;54|Plus a day or two.
+1|What do the letters UK stand for?|United Kingdom|Union of Kings;United Kingdoms;Upper Kingdom|Four nations make it up.
+2|What is the Roman numeral for 100?|C|M;D;L|C for centum.
+2|Which gem is green?|Emerald|Ruby;Sapphire;Diamond|Rubies are red.
+2|Which gem is deep red?|Ruby|Emerald;Sapphire;Opal|Sapphires are usually blue.
+2|What is a 25th anniversary known as?|Silver|Golden;Ruby;Diamond|Golden is the 50th.
+2|What is a 50th anniversary known as?|Golden|Silver;Ruby;Pearl|Silver is the 25th.
+3|What is the word for a word that reads the same backwards?|Palindrome|Anagram;Synonym;Acronym|Level and noon are examples.
+3|What is a word made by rearranging letters called?|Anagram|Palindrome;Antonym;Rhyme|Listen and silent match.
+3|Which shape has one side and one edge when twisted?|Möbius strip|Cylinder;Torus;Prism|Twist a paper strip and join it.
+@ tech 2
+1|What does 'www' stand for?|World Wide Web|World Web Window;Wide Wire Web;Web World Wide|It was invented in the late 1980s.
+1|Which part of a computer do you type on?|Keyboard|Monitor;Mouse;Speaker|Most UK ones are QWERTY.
+2|What does Wi-Fi let devices do?|Connect without wires|Charge faster;Print in colour;Save batteries|It uses radio waves.
+2|Which company makes Windows?|Microsoft|Apple;Google;IBM|Bill Gates co-founded it.
+2|What is a program that shows web pages called?|Browser|Router;Server;Firewall|Chrome and Safari are browsers.
+2|What is a secret string you type to log in?|Password|Username;Hashtag;Cookie|Never share it.
+3|What do computers count in, using only 0 and 1?|Binary|Decimal;Morse;Hex|Each digit is a bit.
+@ food 2
+1|Which country is paella from?|Spain|Italy;Greece;Mexico|It began in Valencia.
+1|Which food is the main ingredient of hummus?|Chickpeas|Lentils;Peas;Beans|Tahini is mixed in.
+2|Which fruit is guacamole mostly made from?|Avocado|Lime;Mango;Pear|It comes from Mexico.
+2|Which country is sushi from?|Japan|China;Thailand;Korea|It uses vinegared rice.
+2|Which pudding is often served with roast beef?|Yorkshire pudding|Bread pudding;Spotted dick;Trifle|It is made from batter.
+2|Which spice comes from a crocus flower?|Saffron|Paprika;Turmeric;Cumin|It is very expensive.
+2|Which cheese is usually on a Margherita pizza?|Mozzarella|Cheddar;Stilton;Feta|Red, white and green, like Italy's flag.
+3|What is haggis traditionally cooked in?|Sheep's stomach|Banana leaf;Clay pot;Bread loaf|It is a Scottish favourite.
+@ music 2
+1|How many musicians are in a quartet?|4|2;3;5|A trio has three.
+2|How many keys does a standard piano have?|88|66;76;100|52 white and 36 black.
+2|Who was the lead singer of Queen?|Freddie Mercury|David Bowie;Elton John;Mick Jagger|He wrote Bohemian Rhapsody.
+2|What is the symbol at the start of treble music called?|Treble clef|Bass drum;Sharp;Time step|It curls round the G line.
+3|Which composer went deaf but kept writing?|Beethoven|Mozart;Bach;Vivaldi|His Ninth Symphony came after.
+3|What does 'allegro' tell a musician?|Play quickly|Play softly;Stop;Play slowly|It is Italian for lively.
+@ gaming 2
+1|In which game do you build with blocks and mine?|Minecraft|Tetris;Pac-Man;FIFA|Its first world is the Overworld.
+2|Which game has falling shapes you fit into rows?|Tetris|Snake;Pong;Frogger|It was made in the 1980s.
+2|Which yellow character eats dots and avoids ghosts?|Pac-Man|Kirby;Sonic;Crash|The ghosts chase him.
+2|In chess, which piece moves only diagonally?|Bishop|Rook;Knight;King|It stays on one colour.
+2|How many squares are on a chessboard?|64|36;49;81|Eight by eight.
+2|In Monopoly UK, which is the dearest property?|Mayfair|Park Lane;Bond Street;Strand|Land there with a hotel and pay up.
+2|In chess, what is it called when the king cannot escape check?|Checkmate|Stalemate;Castling;Gambit|The game ends at once.
+3|Which company made the Switch console?|Nintendo|Sony;Valve;Atari|It works on the TV or in your hands.
+@ screen 2
+1|Which family lives at 742 Evergreen Terrace?|The Simpsons|The Griffins;The Flintstones;The Incredibles|Homer, Marge and the children.
+2|Which film has a clownfish searching for his son?|Finding Nemo|Shark Tale;Luca;Ponyo|Marlin crosses the ocean.
+2|Which time traveller flies in a police box?|The Doctor|Sherlock;Merlin;Mr Bean|The TARDIS is bigger inside.
+2|Who voices the genie in the 1992 'Aladdin'?|Robin Williams|Will Smith;Eddie Murphy;Jim Carrey|Will Smith played it in the remake.
+2|Which British bear travels from Peru?|Paddington|Rupert;Pooh;Baloo|He is found at a railway station.
+2|Which show features Wallace and his dog?|Wallace and Gromit|Shaun the Sheep only;Pingu;Morph|Cheese is a favourite.
+3|Which studio made 'Chicken Run'?|Aardman|Pixar;Disney;Ghibli|They are based in Bristol.
+@ landmarks 2
+1|In which city is Big Ben?|London|Edinburgh;Dublin;York|The name really means the bell.
+1|In which city is the Eiffel Tower?|Paris|Rome;Brussels;Lyon|It opened in 1889.
+2|Which famous Indian building is white marble?|Taj Mahal|Red Fort;Golden Temple;Qutb Minar|Built as a tomb for a queen.
+2|Which bridge in London opens for tall ships?|Tower Bridge|London Bridge;Westminster Bridge;Millennium Bridge|It is often mistaken for London Bridge.
+2|What is the official name of the tower that holds Big Ben?|Elizabeth Tower|Victoria Tower;Albert Tower;George Tower|It was renamed in 2012.
+2|Which large statue stands near Gateshead?|Angel of the North|The Kelpies;Nelson's Column;Eros|Its wings span 54 metres.
+2|What are the giant horse heads in Scotland called?|The Kelpies|The Unicorns;The Clydesdales;The Selkies|They stand near Falkirk.
+3|Where is the ancient city of Petra?|Jordan|Egypt;Turkey;Israel|It is carved into rose-red rock.
+@ everyday 2
+2|Which number do you call for non-emergency police in the UK?|101|999;111;118|111 is for non-emergency health advice.
+2|Which number gives non-emergency health advice in the UK?|111|101;999;123|999 is for emergencies.
+2|What is the minimum voting age in UK general elections?|18|16;17;21|Scotland lets 16-year-olds vote for Holyrood.
+2|What colour is a British one pound coin's outer ring?|Gold colour|Silver colour;Copper;Black|The centre is silver coloured.
+2|Which coin has twelve sides?|One pound|Two pound;Fifty pence;Twenty pence|The new shape arrived in 2017.
+2|How many sides does a fifty pence coin have?|7|5;8;10|It is a curved heptagon.
+3|Which way do you drive on UK roads?|On the left|On the right;In the middle;Either side|So do Japan and Australia.
+@ christmas 2
+2|Which country traditionally sends Trafalgar Square's tree?|Norway|Sweden;Finland;Denmark|A thank you for wartime help.
+2|What are the gifts of the three wise men?|Gold, myrrh, incense|Silver, silk, spice;Wine, bread, oil;Gold, silk, salt|Frankincense is a kind of incense.
+3|Who wrote the story of the Grinch?|Dr. Seuss|Roald Dahl;Raymond Briggs;A. A. Milne|Raymond Briggs drew The Snowman.
+3|What is given on the sixth day of Christmas in the carol?|Geese a-laying|Swans a-swimming;Maids a-milking;French hens|Swans come on the seventh day.
+@ halloween 2
+2|What do some people bob for at Halloween?|Apples|Pears;Plums;Sweets in cups|No hands allowed.
+3|Which creature is said to fear garlic?|Vampire|Werewolf;Ghost;Zombie|Werewolves fear silver.

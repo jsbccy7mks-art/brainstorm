@@ -1,3 +1,11 @@
+## 0.3.0
+
+- Over 5,000 questions: more than three times as many.
+- New flags and more picture puzzles.
+- Updates from inside the game, from this version on.
+- Faster picking with the bigger question bank.
+- Saved players, scores and games carry over.
+
 ## 0.2.0
 
 - Three new ways to play: Quickfire, Last Brain Standing and Total Chaos.

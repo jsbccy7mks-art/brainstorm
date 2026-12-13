@@ -1,0 +1,81 @@
+!pack pictures-b
+!version 1
+!source Questions and artwork made for Brainstorm by Claude (AI). Reviewed by its author.
+@ maths 0
+1|How many bananas can you see?|2|3;4;5|Count them: there are 2.|count:obj_banana:2
+1|How many cups can you see?|3|2;4;5|Count them: there are 3.|count:obj_cup:3
+1|How many houses can you see?|2|3;4;5|Count them: there are 2.|count:obj_house:2
+1|How many footballs can you see?|1|2;3;4|Count them: there is 1.|count:obj_football:1
+2|How many rockets can you see?|5|4;6;7|Count them: there are 5.|count:obj_rocket:5
+2|How many drums can you see?|4|3;5;6|Count them: there are 4.|count:obj_drum:4
+3|How many keys can you see?|7|6;8;9|Count them: there are 7.|count:obj_key:7
+3|How many bicycles can you see?|5|4;6;7|Count them: there are 5.|count:obj_bicycle:5
+@ maths 1
+1|How many guitars are there?|8|7;9;10|There are 8.|count:obj_guitar:8
+2|How many footballs are there?|11|10;12;13|There are 11.|count:obj_football:11
+2|How many cups are there?|13|12;14;15|There are 13.|count:obj_cup:13
+3|How many houses are there?|15|14;16;17|There are 15.|count:obj_house:15
+3|How many bananas are there?|18|17;19;20|There are 18.|count:obj_banana:18
+@ maths 2
+1|How many corners do all these shapes have altogether?|18|15;21;20|6 shapes with 3 corners each.|count:shape_triangle:6
+2|How many corners do all these shapes have altogether?|32|28;36;34|8 shapes with 4 corners each.|count:shape_square:8
+2|How many corners do all these shapes have altogether?|24|18;30;26|4 shapes with 6 corners each.|count:shape_hexagon:4
+3|How many corners do all these shapes have altogether?|45|40;50;47|9 shapes with 5 corners each.|count:shape_pentagon:9
+@ maths 3
+1|How many wheels are there altogether?|14|12;16;15|7 times 2.|count:obj_bicycle:7
+2|How many wheels are there altogether?|24|22;26;25|12 times 2.|count:obj_bicycle:12
+3|How many wheels are there altogether?|36|32;40;37|9 times 4.|count:obj_car:9
+@ maths 1
+1|What time does the clock show?|8 o'clock|7 o'clock;9 o'clock;4 o'clock|The clock shows 8 o'clock.|clock:8:00
+2|What time does the clock show?|Half past 2|Half past 3;2 o'clock;Half past 1|The clock shows half past 2.|clock:2:30
+3|What time does the clock show?|Quarter to 5|Quarter past 4;Quarter to 4;Quarter past 5|The clock shows quarter to 5.|clock:4:45
+@ maths 2
+1|What time does the clock show?|Quarter past 10|Quarter to 10;Half past 10;Quarter past 3|The clock shows quarter past 10.|clock:10:15
+2|What time does the clock show?|20 past 5|20 to 5;25 past 4;5 past 4|The clock shows 20 past 5.|clock:5:20
+3|What time does the clock show?|20 to 8|20 past 7;20 to 7;25 to 8|The clock shows 20 to 8.|clock:7:40
+@ maths 3
+2|What time does the clock show?|25 to 12|25 past 11;25 to 11;5 to 7|The clock shows 25 to 12.|clock:11:35
+3|What time does the clock show?|10 to 2|10 past 1;10 to 1;10 past 10|The clock shows 10 to 2.|clock:1:50
+@ everyday 0
+1|Which one is the apple?|@obj_apple=Apple|@obj_car=Car;@obj_key=Key;@obj_drum=Drum|Crunchy.
+1|Which one is the banana?|@obj_banana=Banana|@obj_cup=Cup;@obj_clock=Clock;@obj_tree=Tree|Yellow and curved.
+1|Which one is the umbrella?|@obj_umbrella=Umbrella|@obj_guitar=Guitar;@obj_balloon=Balloon;@obj_key=Key|It keeps you dry.
+1|Which one is the key?|@obj_key=Key|@obj_apple=Apple;@obj_house=House;@obj_drum=Drum|It opens locks.
+2|Which one is the scissors?|@obj_scissors=Scissors|@obj_cup=Cup;@obj_football=Football;@obj_glasses=Glasses|Snip snip.
+2|Which one is the light bulb?|@obj_lightbulb=Light bulb|@obj_rocket=Rocket;@obj_balloon=Balloon;@obj_clock=Clock|It lights a room.
+2|Which one is the guitar?|@obj_guitar=Guitar|@obj_drum=Drum;@obj_bicycle=Bicycle;@obj_umbrella=Umbrella|It has strings.
+1|Which one is the rocket?|@obj_rocket=Rocket|@obj_car=Car;@obj_house=House;@obj_cup=Cup|Blast off!
+@ logic 1
+1|What made this shadow?|Bicycle|Wheelbarrow;Scooter;Pram|It is the outline of a bicycle.|sil:obj_bicycle
+1|What made this shadow?|Guitar|Spoon;Racket;Banjo case|It is the outline of a guitar.|sil:obj_guitar
+2|What made this shadow?|Umbrella|Mushroom;Parachute;Lamp|It is the outline of a umbrella.|sil:obj_umbrella
+2|What made this shadow?|Scissors|Pliers;Tongs;Glasses|It is a pair of scissors.|sil:obj_scissors
+2|What made this shadow?|Snail|Turtle;Slug;Frog|It is the outline of a snail.|sil:animal_snail
+3|What made this shadow?|Snake|Worm;Eel;Rope|It is the outline of a snake.|sil:animal_snake
+@ animals 2
+1|Which creature is this a close-up of?|Zebra|Tiger;Panda;Badger|Zoomed right in on a zebra.|zoom:animal_zebra
+1|Which creature is this a close-up of?|Giraffe|Leopard;Cheetah;Deer|Zoomed right in on a giraffe.|zoom:animal_giraffe
+2|Which creature is this a close-up of?|Bee|Wasp;Tiger;Ladybird|Zoomed right in on a bee.|zoom:animal_bee
+2|Which creature is this a close-up of?|Butterfly|Parrot;Fish;Peacock|Zoomed right in on a butterfly.|zoom:animal_butterfly
+2|Which creature is this a close-up of?|Owl|Cat;Eagle;Hawk|Zoomed right in on a owl.|zoom:animal_owl
+3|Which creature is this a close-up of?|Turtle|Snail;Crocodile;Armadillo|Zoomed right in on a turtle.|zoom:animal_turtle
+3|Which creature is this a close-up of?|Snail|Shell;Turtle;Armadillo|Zoomed right in on a snail.|zoom:animal_snail
+@ landmarks 1
+1|In which country would you see this?|France|Spain;Italy;Germany|The Eiffel Tower is in Paris.|land_eiffel
+1|In which country would you see this?|Egypt|Mexico;India;China|The pyramids stand at Giza.|land_pyramids
+2|In which country would you see this?|England|France;America;Italy|The clock tower is in London.|land_bigben
+2|In which country would you see this?|USA|France;Brazil;Canada|It stands in New York Harbour.|land_liberty
+@ landmarks 2
+1|In which country would you see this?|Australia|Canada;Denmark;Japan|The Sydney Opera House.|land_opera
+2|In which country would you see this?|India|Iran;Turkey;Pakistan|The Taj Mahal is at Agra.|land_tajmahal
+2|In which country would you see this?|Italy|Greece;Spain;Turkey|The Colosseum is in Rome.|land_colosseum
+2|In which country would you see this?|Japan|China;Nepal;Peru|Mount Fuji.|land_fuji
+3|In which country would you see this?|Egypt|Iraq;Greece;Sudan|The Sphinx guards Giza.|land_sphinx
+@ landmarks 1
+1|What is this landmark called?|Eiffel Tower|Big Ben;Tower Bridge;Blackpool Tower|This is the Eiffel Tower.|land_eiffel
+2|What is this landmark called?|Tower Bridge|London Bridge;Forth Bridge;Golden Gate|This is the Tower Bridge.|land_towerbridge
+2|What is this landmark called?|Stonehenge|Hadrian's Wall;Easter Island;The Sphinx|Stonehenge stands in Wiltshire.|land_stonehenge
+3|What is this landmark called?|Tower of Pisa|Big Ben;Eiffel Tower;Blackpool Tower|This is the Tower of Pisa.|land_pisa
+@ landmarks 3
+1|What is this called?|The Sphinx|The Pharaoh;The Griffin;The Colossus|A lion's body and a human head.|land_sphinx
+2|In which city is this building?|Sydney|Melbourne;Auckland;Singapore|The sails stand beside the harbour.|land_opera

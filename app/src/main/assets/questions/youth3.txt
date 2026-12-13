@@ -1,0 +1,83 @@
+!pack youth-c
+!version 1
+!source Written for Brainstorm by Claude (AI). Reviewed by its author; not checked against outside sources.
+@ science 4
+1|Which gas in the upper air shields us from UV rays?|Ozone|Argon;Methane;Neon|The ozone layer.
+2|Which gas is the main cause of human-made global warming?|Carbon dioxide|Oxygen;Nitrogen;Helium|Burning fossil fuels releases it.
+2|What is the name for animals and plants in one habitat?|Community|Population;Species;Biome only|One species is a population.
+2|Which type of radiation is stopped by paper?|Alpha|Beta;Gamma;X-rays|Gamma needs thick lead.
+2|The term 'half-life' is used about what?|Radioactive decay|Cooking time;Cell division;Orbit length|Time for half to decay.
+3|Which scientist is linked with the laws of planetary motion?|Kepler|Faraday;Darwin;Pasteur|There are three laws.
+3|Which scientist discovered electromagnetic induction?|Faraday|Newton;Kelvin;Hooke|It underpins generators.
+3|What is the unit of radioactivity?|Becquerel|Tesla;Weber;Henry|One decay per second.
+3|Which unit measures magnetic flux density?|Tesla|Ohm;Farad;Lux|Named after Nikola Tesla.
+@ maths 4
+1|What is the value of 7 x 8 - 6?|50|14;56;44|Multiply first.
+2|What is 3 + 4 x 2?|11|14;10;9|Multiply before adding.
+2|What is the median of 3, 9, 4, 1 and 8?|4|3;5;8|Sort them: 1, 3, 4, 8, 9.
+2|What is the volume of a cube of side 3 cm?|27 cubic cm|9 cubic cm;18 cubic cm;81 cubic cm|3 x 3 x 3.
+3|What is the sum of interior angles of a hexagon?|720 degrees|540 degrees;360 degrees;900 degrees|Four triangles' worth.
+3|What is the solution of 2x + 5 = 17?|6|5;7;11|Take 5, then halve.
+@ history 4
+2|Who was the British PM at the start of the First World War?|Asquith|Lloyd George;Balfour;Bonar Law|Lloyd George took over in 1916.
+2|Which conflict did Britain and Argentina fight in 1982?|Falklands War|Gulf War;Suez Crisis;Korean War|It lasted about ten weeks.
+2|Which ministry ran Britain's wartime food rationing?|Ministry of Food|Ministry of War;Home Office;Board of Trade only|Coupons controlled supplies.
+3|Which monarch dissolved the monasteries?|Henry VIII|Henry VII;Mary I;James I|It began in the 1530s.
+3|Which 1381 rising was led partly by Wat Tyler?|Peasants' Revolt|Jacobite rising;Peterloo;Chartist march|A poll tax sparked it.
+3|Which 1819 Manchester rally was broken up by cavalry?|Peterloo|Waterloo;Bloody Sunday;Jarrow March|Reformers were calling for votes.
+3|Which 1936 march went from Tyneside to London?|Jarrow March|Peterloo;Long March;Salt March|Workers protested at unemployment.
+@ geography 4
+2|What is the capital of South Korea?|Seoul|Busan;Pyongyang;Incheon|Pyongyang is in the north.
+2|Which strait lies between Spain and Morocco?|Gibraltar|Dover;Bosphorus;Hormuz|The gateway to the Mediterranean.
+2|Which strait splits Istanbul between two continents?|Bosphorus|Gibraltar;Dardanelles;Malacca|Europe one side, Asia the other.
+3|Which is the largest country in South America?|Brazil|Argentina;Peru;Colombia|It borders most of the others.
+3|Which mountains are said to divide Europe from Asia?|Urals|Alps;Carpathians;Caucasus Minor|They run through Russia.
+@ general 4
+2|What is the currency used by most EU countries?|Euro|Franc;Mark;Pound|It arrived as cash in 2002.
+2|What does 'UNESCO' chiefly look after?|Heritage and learning|Banking;Weather;Air travel|It lists World Heritage Sites.
+2|Which organisation is known by the letters WHO?|World Health Organization|World Heritage Office;Western Hemisphere Order;World Housing Office|It is part of the UN.
+2|How many permanent members has the UN Security Council?|5|3;7;10|China, France, Russia, UK and USA.
+3|In which city is the UN headquarters?|New York|Geneva;London;Brussels|Geneva has a large office too.
+3|In which city is the European Parliament's official seat?|Strasbourg|Geneva;The Hague;Vienna|It also meets in Brussels.
+3|In which city is the International Court of Justice?|The Hague|Geneva;Brussels;Vienna|It sits in the Peace Palace.
+@ books 4
+2|Which novel begins at Gateshead with an orphan girl?|Jane Eyre|Emma;Villette;Rebecca|Charlotte Brontë wrote it.
+2|Who wrote 'Emma' and 'Persuasion'?|Jane Austen|George Eliot;Elizabeth Gaskell;Fanny Burney|Six novels made her name.
+3|Who wrote 'Oliver Twist' and 'Bleak House'?|Dickens|Thackeray;Trollope;Wilkie Collins|He first wrote in instalments.
+3|Which American wrote 'The Old Man and the Sea'?|Hemingway|Steinbeck;Faulkner;Melville|Melville wrote Moby-Dick.
+3|Who wrote 'Moby-Dick'?|Herman Melville|Mark Twain;Nathaniel Hawthorne;Jack London|A captain hunts a white whale.
+@ tech 4
+2|What is the name of Google's parent company?|Alphabet|Meta;Amazon;Oracle|Google sits under Alphabet.
+2|What does 'IP address' identify?|A device on a network|A software licence;A screen size;A battery type|IP means Internet Protocol.
+3|Which layer of hardware is mainly used for graphics?|GPU|PSU;SSD;NIC|Graphics processing unit.
+3|Which storage has no moving parts?|SSD|Hard disk;DVD drive;Tape|Solid state drive.
+@ sports 4
+2|Which sport awards the Calcutta Cup?|Rugby union|Cricket;Golf;Polo|England and Scotland play for it.
+2|In which city do the Australian Open tennis matches happen?|Melbourne|Sydney;Brisbane;Perth|Held each January.
+3|How many players are on an Australian rules team?|18|11;13;15|The oval pitch is huge.
+3|In which sport is the America's Cup?|Sailing|Golf;Tennis;Rowing|It is very old.
+@ football 4
+2|Which city do AC Milan and Inter share?|Milan|Turin;Rome;Naples|They share the San Siro.
+2|Which Spanish clubs play 'El Clásico'?|Barcelona and Real Madrid|Seville and Betis;Atlético and Getafe;Valencia and Levante|Always a big occasion.
+3|Which country won the 2022 men's World Cup?|Argentina|France;Croatia;Brazil|Messi lifted it in Qatar.
+3|Which country won the 2023 Women's World Cup?|Spain|England;Australia;Sweden|England were runners-up.
+@ music 4
+2|Which musical features the Von Trapp family?|The Sound of Music|Oliver!;Cabaret;Evita|Set in Austria.
+3|Which musical is about an Argentine leader's wife?|Evita|Chicago;Cats;Rent|Lloyd Webber and Rice wrote it.
+3|Who composed the musical 'The Phantom of the Opera'?|Lloyd Webber|Sondheim;Lionel Bart;Elton John|Lionel Bart wrote Oliver!
+@ screen 4
+2|Which film series features the DeLorean time machine?|Back to the Future|Terminator;Men in Black;Ghostbusters|Great Scott!
+3|Which film won Britain's Colin Firth an Oscar?|The King's Speech|Love Actually;Kingsman;A Single Man|He played George VI.
+@ space 4
+2|What is the name of our star?|The Sun|Sirius;Vega;Polaris|Sol in Latin.
+3|Which planet's day is longer than its year?|Venus|Mercury;Mars;Uranus|It spins very slowly.
+3|Which planet has the Solar System's tallest volcano?|Mars|Venus;Earth;Jupiter|Olympus Mons.
+@ animals 4
+2|Which animals belong to the class Aves?|Birds|Fish;Reptiles;Insects|Avian means bird-like.
+3|What do we call an animal with no fixed body temperature?|Ectotherm|Endotherm;Herbivore;Marsupial|Reptiles bask to warm up.
+@ food 4
+2|Which grain is used to make traditional risotto?|Rice|Wheat;Barley;Oats|Arborio is one type.
+3|Which fermented food is made from cabbage in Korea?|Kimchi|Miso;Tofu;Tempeh|Often spicy.
+@ landmarks 4
+2|Which country is home to the Christ the Redeemer statue?|Brazil|Portugal;Mexico;Peru|It overlooks Rio.
+2|In which city is the Kremlin?|Moscow|Kyiv;Minsk;St Petersburg|Beside Red Square.

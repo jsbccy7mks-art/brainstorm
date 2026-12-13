@@ -45,6 +45,12 @@ def check_image(spec, arts, where, errors):
         errors.append(f"{where}: bad picture '{spec}'")
 
 
+def plain(answer):
+    """An answer as the game compares it: emoji and capitals make no difference."""
+    kept = "".join(c for c in answer.casefold() if c.isalnum() or c in "+-−×÷=?%.:/£<>°²³½¼¾ ")
+    return " ".join(kept.split())
+
+
 def words(text):
     return set(re.findall(r"[a-z0-9]+", text.lower()))
 
@@ -55,9 +61,13 @@ def main():
     for path in sorted(glob.glob(os.path.join(PACKS, "*.txt"))):
         name = os.path.basename(path)
         category = band = None
+        explained = True
         for number, raw in enumerate(open(path, encoding="utf-8"), 1):
             line = raw.strip()
             where = f"{name}:{number}"
+            # Questions brought in from a public bank carry no explanation.
+            if line == "# no explanations":
+                explained = False
             if not line or line.startswith("#") or line.startswith("!"):
                 continue
             if line.startswith("@ "):
@@ -84,18 +94,18 @@ def main():
                     check_image(o[1:].split("=")[0], arts, where, errors)
             if image:
                 check_image(image, arts, where, errors)
-            if not explanation:
+            if explained and not explanation:
                 errors.append(f"{where}: no explanation")
             if len(text) > MAX_QUESTION.get(band, 140):
                 errors.append(f"{where}: question too long for this age ({len(text)})")
             for x in labels:
                 if len(x) > MAX_OPTION.get(band, 36):
                     errors.append(f"{where}: answer too long for this age: {x}")
-            key = (" ".join(sorted(words(text))), right.casefold(), image)
+            key = (" ".join(sorted(words(text))), plain(labels[0]), image)
             if key in seen:
                 errors.append(f"{where}: repeats {seen[key]}")
             seen[key] = where
-            everything.append((where, words(text), labels[0].casefold(), image, text, category))
+            everything.append((where, words(text), plain(labels[0]), image, text, category))
 
     by_answer = {}
     for q in everything:
