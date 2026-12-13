@@ -4,6 +4,7 @@
 - New flags and more picture puzzles.
 - Updates from inside the game, from this version on.
 - Faster picking with the bigger question bank.
+- Fixed the bottom buttons in Settings being slightly cut off.
 - Saved players, scores and games carry over.
 
 ## 0.2.0
